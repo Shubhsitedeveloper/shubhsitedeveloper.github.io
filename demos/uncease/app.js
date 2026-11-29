@@ -43,7 +43,7 @@ $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
 }));
 
 /* ---------- section progress ---------- */
-const secs = { hero: $('#hero'), flav: $('#flavours'), line: $('#lineup'), mom: $('#moments'), energy: $('#energy') };
+const secs = { hero: $('#hero'), flav: $('#flavours'), line: $('#lineup'), mom: $('#moments') };
 const about = $('#about');
 let geo = {};
 function measure() {
@@ -54,7 +54,7 @@ function measure() {
   geo.freeze = about.offsetTop + about.offsetHeight * .3; // last frame stays, nothing visible changes
   geo.hide = about.offsetTop + about.offsetHeight;       // canvas fully covered
 }
-const Pt = { hero: 0, flav: 0, line: 0, mom: 0, energy: 0, end: 0 };
+const Pt = { hero: 0, flav: 0, line: 0, mom: 0, end: 0 };
 const Pd = { ...Pt };
 function readScroll(y) {
   for (const k in secs) Pt[k] = clamp((y - geo[k].top) / geo[k].len);
@@ -65,7 +65,7 @@ function readScroll(y) {
 const D = {
   kick: $('.hero__kick'), hindi: $('.hindi'), bl: $('.hero__bl'), br: $('.hero__br'), stamp: $('.stamp'), pop: $('.hero__pop'), cue: $('.hero__cue'),
   titles: $$('.flav__t'), descs: $$('.flav__d'), rail: $$('.flav__rail li'), idx: $('.flav__idx'),
-  lineHead: $('.line__head'), lineNames: $('.line__names'), rows: $$('.mom__row'), momList: $('.mom__list'), energy: $('.energy__col'), nav: $('.nav'), wa: $('.wa')
+  lineHead: $('.line__head'), lineNames: $('.line__names'), rows: $$('.mom__row'), momList: $('.mom__list'), nav: $('.nav'), wa: $('.wa')
 };
 let intro = FILM ? 1 : 0; // hero entrance 0..1
 // write a style only when its value changed: once scroll settles, no style writes = no recalcs
@@ -78,7 +78,7 @@ const css = (el, k, v) => {
 const txt = (el, v) => { if (el.textContent !== v) el.textContent = v; };
 const setO = (el, o, y = 0, s = 1) => { css(el, 'opacity', o.toFixed(3)); css(el, 'transform', `translate3d(0,${y.toFixed(1)}px,0) scale(${s.toFixed(4)})`); css(el, 'visibility', o < .005 ? 'hidden' : 'visible'); };
 function domUpdate(P) {
-  const h = P.hero, f = P.flav, l = P.line, m = P.mom, e = P.energy;
+  const h = P.hero, f = P.flav, l = P.line, m = P.mom;
   const out = 1 - sstep(.38, .52, h);
   const I = (d) => eio(clamp(intro * 1.6 - d));
   setO(D.kick, out * I(.1), (1 - I(.1)) * 14);
@@ -94,9 +94,10 @@ function domUpdate(P) {
   css(D.pop, 'letterSpacing', `${((1 - sstep(.56, .72, h)) * .12).toFixed(3)}em`);
 
   // flavours
-  const q = clamp((f - .05) / .9) * 4;
-  const qi = Math.min(3, Math.floor(q)); const qf = q - qi;
-  const qEff = q >= 4 ? 4 : qi + sstep(.5, .95, qf);
+  const NL = D.titles.length - 1;
+  const q = clamp((f - .05) / .9) * NL;
+  const qi = Math.min(NL - 1, Math.floor(q)); const qf = q - qi;
+  const qEff = q >= NL ? NL : qi + sstep(.5, .95, qf);
   const fIn = sstep(0, .05, f) * (1 - sstep(.97, 1, f) * 0);
   D.titles.forEach((t, i) => {
     const d = i - qEff; const o = clamp(1 - Math.abs(d) * 1.8) * fIn;
@@ -108,7 +109,7 @@ function domUpdate(P) {
   D.descs.forEach((t, i) => { const d = i - qEff; const o = clamp(1 - Math.abs(d) * 2.6) * fIn; css(t, 'opacity', o.toFixed(3)); css(t, 'visibility', o < .005 ? 'hidden' : 'visible'); css(t, 'transform', `translate3d(0,${(d * 16).toFixed(1)}px,0)`); });
   const cur = Math.round(qEff);
   txt(D.idx, String(cur + 1).padStart(2, '0'));
-  D.rail.forEach((li, i) => { css(li, '--f', clamp(f * 5 - i).toFixed(3)); if (li.classList.contains('is-on') !== (i === cur)) li.classList.toggle('is-on', i === cur); });
+  D.rail.forEach((li, i) => { css(li, '--f', clamp(f * (NL + 1) - i).toFixed(3)); if (li.classList.contains('is-on') !== (i === cur)) li.classList.toggle('is-on', i === cur); });
 
   // lineup
   const lo = sstep(.2, .45, l) * (1 - sstep(.0, .25, m));
@@ -118,8 +119,6 @@ function domUpdate(P) {
   css(D.rows[0], 'transform', `translate3d(${(-m * 45 + 5).toFixed(2)}%,0,0)`);
   css(D.rows[1], 'transform', `translate3d(${(m * 45 - 40).toFixed(2)}%,0,0)`);
   setO(D.momList, sstep(.25, .45, m) * (1 - sstep(.85, 1, m)));
-  // energy
-  setO(D.energy, sstep(.3, .5, e), (1 - sstep(.3, .5, e)) * 40);
   const solid = h > .02 || Pt.end > 0;
   if (D.nav.classList.contains('is-solid') !== solid) D.nav.classList.toggle('is-solid', solid);
 }

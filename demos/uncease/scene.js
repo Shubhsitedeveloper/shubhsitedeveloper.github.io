@@ -1,4 +1,4 @@
-// UNCEASE — WebGL stage. Procedural bottle, cans, labels and rain-glass backdrop.
+// UNCEASE — WebGL stage. Bottle modelled on the real 300ml UNCEASE bottle, real scanned labels, rain-glass backdrop.
 // Everything is driven by section progress values (P) so the film is deterministic.
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
@@ -7,13 +7,13 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
+// label: real print scans (assets/labels/*.webp). neck: rect of the wolf + flames inside the label oval (0..1 of label)
 export const FLAVOURS = [
-  { key: 'blueberry', name: 'BLUEBERRY', c1: '#2346b8', c2: '#0f1f63', c3: '#4f74e6', tint: '#1b2f86' },
-  { key: 'cranberry', name: 'CRANBERRY', c1: '#c4202b', c2: '#6d0d14', c3: '#ee4a46', tint: '#7d1018' },
-  { key: 'peach', name: 'PEACH', c1: '#ee6b2f', c2: '#a7321a', c3: '#ffb27a', tint: '#8f3a14' },
-  { key: 'apple', name: 'GREEN APPLE', c1: '#73ad2f', c2: '#365c12', c3: '#a9d65a', tint: '#3d6413' },
-  { key: 'five', name: 'FLAVOUR 05', c1: '#cc1f86', c2: '#6a0b45', c3: '#f25bb2', tint: '#6e0e49' },
+  { key: 'cranberry', name: 'CRANBERRY', label: 'cranberry', c1: '#b80d18', c2: '#640710', c3: '#ee4a46', tint: '#7d1018' },
+  { key: 'peach', name: 'PEACH', label: 'peach', c1: '#ec5a25', c2: '#a7321a', c3: '#ffb27a', tint: '#8f3a14' },
+  { key: 'apple', name: 'GREEN APPLE', label: 'apple', c1: '#6f7c0c', c2: '#353d06', c3: '#b5c84a', tint: '#3a4a0e' },
 ];
+const WOLF_RECT = [0.395, 0.255, 0.625, 0.79];
 
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -23,14 +23,15 @@ const eout = t => 1 - Math.pow(1 - t, 3);
 const seg = (v, a, b) => clamp((v - a) / (b - a));
 
 /* ---------------- bottle profile ---------------- */
+// measured from the client's photo of the real bottle (300ml longneck, wide conical neck)
 const PROFILE = [
-  [0.0, 0.0], [0.27, 0.0], [0.322, 0.012], [0.341, 0.05], [0.346, 0.13], [0.346, 1.2],
-  [0.342, 1.29], [0.326, 1.38], [0.285, 1.49], [0.228, 1.6], [0.172, 1.7], [0.143, 1.79],
-  [0.134, 1.92], [0.129, 2.12], [0.13, 2.22], [0.146, 2.245], [0.153, 2.285], [0.147, 2.325],
-  [0.12, 2.335], [0.105, 2.33]
+  [0.0, 0.0], [0.24, 0.0], [0.266, 0.012], [0.276, 0.05], [0.278, 0.12], [0.278, 1.17],
+  [0.274, 1.24], [0.264, 1.29], [0.24, 1.36], [0.207, 1.41], [0.188, 1.46], [0.18, 1.5],
+  [0.174, 1.64], [0.164, 1.88], [0.153, 2.12], [0.149, 2.18], [0.152, 2.195], [0.159, 2.21],
+  [0.16, 2.228], [0.153, 2.242], [0.13, 2.247], [0.11, 2.243]
 ];
 function profileCurve() {
-  const pts = PROFILE.map(p => new THREE.Vector2(p[0] * .9, p[1]));
+  const pts = PROFILE.map(p => new THREE.Vector2(p[0], p[1]));
   const c = new THREE.SplineCurve(pts);
   return c.getPoints(220);
 }
@@ -47,7 +48,7 @@ function radiusAt(y) {
       if (a.y > 0.1) best = r;
     }
   }
-  return best ?? 0.34;
+  return best ?? 0.278;
 }
 function bandPoints(y0, y1, off, n = 48) {
   const pts = [];
@@ -208,32 +209,6 @@ export function paintNeck(f, wolf, mode, W, H) {
   return cv;
 }
 
-function paintCan(c, wolf, W, H) {
-  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
-  const ctx = cv.getContext('2d'); const k = W / 2048; ctx.scale(k, k); const w = 2048, h = H / k;
-  const g = ctx.createLinearGradient(0, 0, 0, h);
-  g.addColorStop(0, c.c2); g.addColorStop(.45, c.c1); g.addColorStop(1, c.c2);
-  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-  // diagonal speed slashes
-  ctx.save(); ctx.globalAlpha = .18; ctx.fillStyle = c.c3;
-  for (let i = 0; i < 9; i++) { ctx.beginPath(); const x = i * 260 - 200; ctx.moveTo(x, h); ctx.lineTo(x + 120, h); ctx.lineTo(x + 520, 0); ctx.lineTo(x + 400, 0); ctx.fill(); }
-  ctx.restore();
-  ctx.fillStyle = goldGrad(ctx, 0, 0, w, 0);
-  ctx.fillRect(0, 60, w, 14); ctx.fillRect(0, h - 74, w, 14);
-  const cx = w / 2;
-  const ww = 420, wh = ww * wolf.height / wolf.width;
-  ctx.drawImage(wolf, cx - ww / 2, 120, ww, wh);
-  ctx.textAlign = 'center';
-  ctx.font = '400 150px Anton, Impact, sans-serif'; ctx.fillStyle = '#fbf7ef'; ctx.fillText('UNCEASE', cx, 120 + wh + 140);
-  ctx.font = '700 64px Cinzel, serif'; ctx.fillStyle = '#f6dc8a'; ctx.fillText('ENERGY DRINK', cx, 120 + wh + 225);
-  // back side repeat, small vertical wordmark
-  ctx.save(); ctx.translate(140, h / 2); ctx.rotate(-Math.PI / 2); ctx.font = '400 120px Anton, Impact, sans-serif';
-  ctx.fillStyle = 'rgba(255,255,255,.16)'; ctx.fillText('UNCEASE', 0, 40); ctx.restore();
-  ctx.save(); ctx.translate(w - 140, h / 2); ctx.rotate(Math.PI / 2); ctx.font = '400 120px Anton, Impact, sans-serif';
-  ctx.fillStyle = 'rgba(255,255,255,.16)'; ctx.fillText('UNCEASE', 0, 40); ctx.restore();
-  return cv;
-}
-
 function dropletNormalMap(size, count, seed) {
   const cv = document.createElement('canvas'); cv.width = cv.height = size;
   const ctx = cv.getContext('2d'); const img = ctx.createImageData(size, size); const d = img.data;
@@ -267,10 +242,37 @@ function canvasTex(cv, renderer, srgb = true) {
   t.needsUpdate = true; return t;
 }
 
+// neck sleeve, as on the real bottle: flavour colour, the wolf + flames cut from the label, UNCEASE under it
+function paintNeckFromLabel(f, img, W, H) {
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d'); const k = W / 1024; ctx.scale(k, k); const w = 1024, h = H / k;
+  const g = ctx.createLinearGradient(0, 0, w, 0);
+  g.addColorStop(0, f.c2); g.addColorStop(.32, f.c1); g.addColorStop(.68, f.c1); g.addColorStop(1, f.c2);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = goldGrad(ctx, 0, 0, w, 0);
+  ctx.fillRect(0, 0, w, 7); ctx.fillRect(0, h - 7, w, 7);
+  // wolf + flames, soft-masked so the oval background melts into the sleeve colour
+  const [u0, v0, u1, v1] = WOLF_RECT; const sw = (u1 - u0) * img.width, sh = (v1 - v0) * img.height;
+  const dh = h * .66, dw = dh * sw / sh;
+  const t = document.createElement('canvas'); t.width = Math.ceil(dw); t.height = Math.ceil(dh); const tc = t.getContext('2d');
+  tc.drawImage(img, u0 * img.width, v0 * img.height, sw, sh, 0, 0, dw, dh);
+  tc.globalCompositeOperation = 'destination-in';
+  const m = tc.createRadialGradient(dw / 2, dh * .52, dh * .3, dw / 2, dh * .52, dh * .56);
+  m.addColorStop(0, '#000'); m.addColorStop(1, 'rgba(0,0,0,0)'); tc.fillStyle = m; tc.fillRect(0, 0, dw, dh);
+  ctx.drawImage(t, w / 2 - dw / 2, h * .03);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.font = '400 92px Anton, Impact, sans-serif';
+  ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillText('UNCEASE', w / 2 + 4, h * .86 + 4);
+  ctx.fillStyle = '#fbf7ef'; ctx.fillText('UNCEASE', w / 2, h * .86);
+  ctx.font = '700 26px Cinzel, serif'; ctx.fillStyle = '#f6dc8a'; ctx.fillText('FRUIT BEER', w / 2, h * .955);
+  return cv;
+}
+function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.decoding = 'async'; i.onload = () => res(i); i.onerror = () => rej(new Error('image failed: ' + src)); i.src = src; }); }
+
 /* ---------------- label material with noise dissolve ---------------- */
 function makeLabelMat(mapA, mr, nrm, low) {
   const m = new THREE.MeshStandardMaterial({
-    map: mapA, roughnessMap: mr, metalnessMap: mr, roughness: 1, metalness: 1,
+    map: mapA, roughnessMap: mr, metalnessMap: mr, roughness: mr ? 1 : .38, metalness: mr ? 1 : .05,
     normalMap: low ? null : nrm, normalScale: new THREE.Vector2(.25, .25), envMapIntensity: 1.1
   });
   m.userData.u = { uMap2: { value: mapA }, uMix: { value: 0 } };
@@ -402,13 +404,14 @@ export async function createStage(canvas, opts = {}) {
     document.fonts.load('400 100px Anton'), document.fonts.load('700 40px Cinzel'),
     document.fonts.load('italic 600 26px Cinzel'), document.fonts.load('600 20px Archivo')
   ]).catch(() => {});
-  const wolf = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = opts.wolf; });
+  const base = opts.base || '';
+  const [wolf, ...labels] = await Promise.all([loadImg(opts.wolf), ...FLAVOURS.map(f => loadImg(`${base}assets/labels/${f.label}${lowTier ? '-sm' : ''}.webp`))]);
 
   const LW = lowTier ? 1024 : 2048;
-  const bodyMR = canvasTex(paintBody(FLAVOURS[0], wolf, 'mr', LW, LW * 960 / 2048), renderer, false);
-  const neckMR = canvasTex(paintNeck(FLAVOURS[0], wolf, 'mr', LW / 2, LW / 2 * 488 / 1024), renderer, false);
-  const bodyTex = FLAVOURS.map(f => canvasTex(paintBody(f, wolf, 'c', LW, LW * 960 / 2048), renderer));
-  const neckTex = FLAVOURS.map(f => canvasTex(paintNeck(f, wolf, 'c', LW / 2, LW / 2 * 488 / 1024), renderer));
+  const imgTex = img => { const t = new THREE.Texture(img); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true; return t; };
+  const bodyMR = null, neckMR = null;
+  const bodyTex = labels.map(imgTex);
+  const neckTex = FLAVOURS.map((f, i) => canvasTex(paintNeckFromLabel(f, labels[i], LW / 2, Math.round(LW / 2 / 1.85)), renderer));
   const nrm = canvasTex(dropletNormalMap(lowTier ? 512 : 1024, lowTier ? 500 : 1500, 11), renderer, false);
   nrm.wrapS = nrm.wrapT = THREE.RepeatWrapping; nrm.repeat.set(2, 3);
 
@@ -431,15 +434,18 @@ export async function createStage(canvas, opts = {}) {
 
   /* bottle parts */
   const glassGeo = new THREE.LatheGeometry(PROFILE_PTS, lowTier ? 48 : 96);
-  const liquidPts = PROFILE_PTS.filter(p => p.y < 1.98 && p.y > 0.03).map(p => new THREE.Vector2(Math.max(0, p.x - 0.022), p.y));
+  const liquidPts = PROFILE_PTS.filter(p => p.y < 2.04 && p.y > 0.03).map(p => new THREE.Vector2(Math.max(0, p.x - 0.022), p.y));
   liquidPts.unshift(new THREE.Vector2(0, 0.04)); liquidPts.push(new THREE.Vector2(0, liquidPts[liquidPts.length - 1].y));
   const liquidGeo = new THREE.LatheGeometry(liquidPts, lowTier ? 32 : 64);
-  const bodyGeo = new THREE.LatheGeometry(bandPoints(0.3, 0.94, 0.005), lowTier ? 48 : 96, -Math.PI * .62, Math.PI * 1.24);
-  const neckGeo = new THREE.LatheGeometry(bandPoints(1.66, 2.08, 0.005, 40), lowTier ? 40 : 80, -Math.PI * .9, Math.PI * 1.8);
+  // body label: real label is ~2:1 and sits low on the body (photo: 0.21 → 0.86 of a 2.3 tall bottle)
+  const LB0 = 0.21, LB1 = 0.86, bodyArc = Math.min(Math.PI * 1.75, (LB1 - LB0) * 2.0 / (radiusAt(.5) + .004));
+  const bodyGeo = new THREE.LatheGeometry(bandPoints(LB0, LB1, 0.004), lowTier ? 56 : 112, -bodyArc / 2, bodyArc);
+  // neck sleeve: conical, from the top of the shoulder up the neck
+  const neckGeo = new THREE.LatheGeometry(bandPoints(1.5, 2.0, 0.004, 40), lowTier ? 40 : 80, -Math.PI * .95, Math.PI * 1.9);
 
   // cap
   const capGroupGeo = (() => {
-    const g = new THREE.CylinderGeometry(0.138, 0.149, 0.075, 63, 2, true);
+    const g = new THREE.CylinderGeometry(0.156, 0.166, 0.075, 63, 2, true);
     const pos = g.attributes.position; const v = new THREE.Vector3();
     for (let i = 0; i < pos.count; i++) {
       v.fromBufferAttribute(pos, i);
@@ -449,17 +455,31 @@ export async function createStage(canvas, opts = {}) {
     }
     g.computeVertexNormals(); return g;
   })();
-  const capTopGeo = new THREE.CircleGeometry(0.139, 48); capTopGeo.rotateX(-Math.PI / 2); capTopGeo.translate(0, .0375, 0);
+  const capTopGeo = new THREE.CircleGeometry(0.157, 48); capTopGeo.rotateX(-Math.PI / 2); capTopGeo.translate(0, .0375, 0);
 
   const glassMat = lowTier
-    ? new THREE.MeshPhysicalMaterial({ color: '#3a1606', roughness: .08, metalness: 0, transparent: true, opacity: .55, depthWrite: false, clearcoat: 1, clearcoatRoughness: .1, normalMap: nrm, normalScale: new THREE.Vector2(.5, .5), envMapIntensity: 1.6 })
+    ? new THREE.MeshPhysicalMaterial({ color: '#4a1c06', roughness: .08, metalness: 0, transparent: true, opacity: .55, depthWrite: false, clearcoat: 1, clearcoatRoughness: .1, normalMap: nrm, normalScale: new THREE.Vector2(.5, .5), envMapIntensity: 1.6 })
     : new THREE.MeshPhysicalMaterial({
       color: '#ffffff', transmission: 1, thickness: .55, roughness: .06, ior: 1.5, metalness: 0,
-      attenuationColor: new THREE.Color('#4a1a05'), attenuationDistance: .3, clearcoat: 1, clearcoatRoughness: .05,
+      attenuationColor: new THREE.Color('#8a3a0c'), attenuationDistance: .6, clearcoat: 1, clearcoatRoughness: .05,
       normalMap: nrm, normalScale: new THREE.Vector2(.55, .55), clearcoatNormalMap: nrm, clearcoatNormalScale: new THREE.Vector2(.8, .8),
       specularIntensity: 1, envMapIntensity: 1.4
     });
-  const liquidMat = new THREE.MeshStandardMaterial({ color: '#1e0a02', roughness: .2, metalness: 0, emissive: '#3a1404', emissiveIntensity: .25 });
+  // amber liquid seen through amber glass (as in the photo): lit amber where you look straight through, dark at the edges
+  const liquidMat = new THREE.ShaderMaterial({
+    uniforms: { uCore: { value: new THREE.Color('#8c3a0e') }, uEdge: { value: new THREE.Color('#1c0702') }, uHi: { value: new THREE.Color('#c0601c') } },
+    vertexShader: `varying vec3 vN; varying vec3 vV; varying float vY;
+      void main(){ vec4 mv = modelViewMatrix * vec4(position,1.); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); vY = position.y; gl_Position = projectionMatrix*mv; }`,
+    fragmentShader: `uniform vec3 uCore, uEdge, uHi; varying vec3 vN; varying vec3 vV; varying float vY;
+      void main(){ float f = clamp(dot(normalize(vN), normalize(vV)), 0., 1.);
+        vec3 c = mix(uEdge, uCore, pow(f, 1.6));
+        c = mix(c, uHi, smoothstep(.75, 1., f) * .35 * smoothstep(.2, 1.2, vY));
+        c *= .78 + .22 * smoothstep(0., 1.6, vY);
+        gl_FragColor = vec4(c, 1.);
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
+      }`
+  });
   const capMat = new THREE.MeshStandardMaterial({ color: '#cfd3d8', metalness: 1, roughness: .28 });
   const capTopMat = new THREE.MeshStandardMaterial({ color: '#c3141c', metalness: .6, roughness: .32 });
 
@@ -473,7 +493,7 @@ export async function createStage(canvas, opts = {}) {
     const neck = new THREE.Mesh(neckGeo, nm);
     const cap = new THREE.Group();
     cap.add(new THREE.Mesh(capGroupGeo, capMat), new THREE.Mesh(capTopGeo, capTopMat));
-    cap.position.y = 2.33 + .02;
+    cap.position.y = 2.225;
     const capHome = cap.position.y;
     g.add(liquid, body, neck, glass, cap);
     g.userData = { body, neck, cap, capHome, bm, nm };
@@ -481,7 +501,8 @@ export async function createStage(canvas, opts = {}) {
   }
 
   const main = makeBottle(0); scene.add(main);
-  const line = [0, 1, 2, 3].map(i => { const b = makeBottle(i); scene.add(b); b.visible = false; return b; });
+  const N = FLAVOURS.length;
+  const line = FLAVOURS.slice(0, N - 1).map((_, i) => { const b = makeBottle(i); scene.add(b); b.visible = false; return b; });
 
   /* letters UNCEASE */
   const letters = new THREE.Group(); scene.add(letters);
@@ -548,23 +569,6 @@ export async function createStage(canvas, opts = {}) {
   const sprMat = new THREE.PointsMaterial({ size: .05, map: sprite, transparent: true, depthWrite: false, color: '#fff3d6', opacity: 1, blending: THREE.AdditiveBlending });
   const spray = new THREE.Points(sprGeo, sprMat); spray.frustumCulled = false; scene.add(spray);
 
-  /* cans */
-  const canProfile = [[0, 0], [.2, 0], [.27, .02], [.31, .06], [.325, .12], [.325, 1.12], [.31, 1.2], [.27, 1.27], [.262, 1.3], [.27, 1.31], [.26, 1.32], [0, 1.31]].map(p => new THREE.Vector2(p[0], p[1]));
-  const canShellGeo = new THREE.LatheGeometry(canProfile, 64);
-  const canBodyGeo = new THREE.CylinderGeometry(.327, .327, 1.0, 96, 1, true, Math.PI, Math.PI * 2); canBodyGeo.translate(0, .62, 0);
-  const metal = new THREE.MeshStandardMaterial({ color: '#c9ccd2', metalness: 1, roughness: .22 });
-  const CANS = [
-    { c1: '#c5161f', c2: '#5e0509', c3: '#ff5b3b' },
-    { c1: '#6fae1f', c2: '#23430a', c3: '#c8ef62' }
-  ];
-  const cans = CANS.map(c => {
-    const g = new THREE.Group();
-    const tex = canvasTex(paintCan(c, wolf, LW, LW / 2), renderer);
-    const mat = new THREE.MeshStandardMaterial({ map: tex, metalness: .65, roughness: .3, normalMap: lowTier ? null : nrm, normalScale: new THREE.Vector2(.35, .35), envMapIntensity: 1.3 });
-    g.add(new THREE.Mesh(canShellGeo, metal), new THREE.Mesh(canBodyGeo, mat));
-    g.visible = false; scene.add(g); return g;
-  });
-
   /* post */
   let composer = null, bloom = null;
   if (!lowTier) {
@@ -590,7 +594,6 @@ export async function createStage(canvas, opts = {}) {
   const brights = FLAVOURS.map(f => new THREE.Color(f.c1));
   const heroTint = new THREE.Color('#3a2608');
   const lineTint = new THREE.Color('#2b1d0c');
-  const canTintA = new THREE.Color('#5b0b0f'), canTintB = new THREE.Color('#2a4a0b');
   let lastBodyPair = [-1, -1];
 
   function visW(z) { return 2 * z * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * aspect; }
@@ -599,16 +602,17 @@ export async function createStage(canvas, opts = {}) {
   function update(P, time) {
     const narrow = aspect < .8;
     const mid = aspect < 1.2;
-    const h = P.hero, f = P.flav, l = P.line, m = P.mom, e = P.energy, z = P.end;
+    const h = P.hero, f = P.flav, l = P.line, m = P.mom, z = P.end;
     bgU.uTime.value = time;
 
     /* --- flavour index --- */
-    const q = clamp((f - .05) / .9) * 4;
-    const qi = Math.min(3, Math.floor(q)), qf = q - qi;
-    const mix = q >= 4 ? 1 : sstep(.5, .95, qf);
-    const qEff = q >= 4 ? 4 : qi + mix;
-    const fromI = q >= 4 ? 3 : qi, toI = Math.min(4, fromI + 1);
-    const mixV = q >= 4 ? 1 : mix;
+    const NL = N - 1;
+    const q = clamp((f - .05) / .9) * NL;
+    const qi = Math.min(NL - 1, Math.floor(q)), qf = q - qi;
+    const mix = q >= NL ? 1 : sstep(.5, .95, qf);
+    const qEff = q >= NL ? NL : qi + mix;
+    const fromI = q >= NL ? NL - 1 : qi, toI = Math.min(NL, fromI + 1);
+    const mixV = q >= NL ? 1 : mix;
 
     /* --- main bottle --- */
     const fin = eio(seg(f, 0, .1));
@@ -624,25 +628,25 @@ export async function createStage(canvas, opts = {}) {
 
     // lineup
     const L = eio(seg(l, 0, .55));
-    const sp = narrow ? .78 : .95;
-    const lineZ = Math.max(9.5, (sp * 4 + 1.2) / (2 * Math.tan(THREE.MathUtils.degToRad(14)) * aspect));
+    const sp = narrow ? 1.0 : 1.3;
+    const lineZ = Math.max(narrow ? 8.5 : 7.8, (sp * (N - 1) + 1.4) / (2 * Math.tan(THREE.MathUtils.degToRad(14)) * aspect));
     camZ = lerp(camZ, lineZ, L);
     camY = lerp(camY, 1.85, L);
-    const slots = [-2, -1, 0, 1, 2].map(i => i * sp);
-    bx = lerp(bx, slots[4], L); by = lerp(by, 0, L);
+    const slots = FLAVOURS.map((_, i) => (i - (N - 1) / 2) * sp);
+    bx = lerp(bx, slots[N - 1], L); by = lerp(by, 0, L);
     rot = lerp(rot, Math.PI * 8 + Math.sin(time * .6) * .08 - .25, L);
 
     // moments: group orbit + drift up
     const M = eio(seg(m, 0, 1));
     camY = lerp(camY, 1.9, M);
-    // exit for energy
-    const X = eio(seg(e, 0, .3));
-    const groupY = -X * 5.5;
+    // bottles leave upward as the about section arrives
+    const X = eio(seg(z, .55, 1));
+    const groupY = X * 5.5;
 
     main.position.set(bx, by + groupY, 0);
     main.rotation.set(0, rot, Math.sin(time * .5) * .02);
     main.scale.setScalar(bs);
-    main.visible = groupY > -5.4;
+    main.visible = groupY < 5.4;
 
     // labels
     const ud = main.userData;
@@ -701,7 +705,7 @@ export async function createStage(canvas, opts = {}) {
     // lineup bottles
     line.forEach((b, i) => {
       const t = eout(seg(l, .08 + i * .07, .5 + i * .07));
-      b.visible = t > 0 && groupY > -5.4;
+      b.visible = t > 0 && groupY < 5.4;
       b.position.set(slots[i], lerp(-4.5, 0, t) + groupY, 0);
       b.rotation.set(0, lerp(Math.PI * 2, 0, t) - .25 + Math.sin(time * .6 + i) * .06, 0);
       b.scale.setScalar(bs);
@@ -728,10 +732,8 @@ export async function createStage(canvas, opts = {}) {
       cTint.lerp(heroTint, 1 - sstep(0, .08, f));
     }
     cTint.lerp(lineTint, L * .85);
-    cA.copy(canTintA).lerp(canTintB, sstep(.55, .85, e));
-    cTint.lerp(cA, sstep(.15, .4, e));
     bgU.uTint.value.copy(cTint);
-    bgU.uRain.value = lerp(1, .4, sstep(0, .1, f)) + L * .25 + sstep(.1, .4, e) * .3;
+    bgU.uRain.value = lerp(1, .4, sstep(0, .1, f)) + L * .25;
     bgU.uDim.value = 1 - z * .55;
 
     // rim colour
@@ -740,19 +742,6 @@ export async function createStage(canvas, opts = {}) {
     rimR.color.copy(cB).lerp(new THREE.Color('#d6a843'), L * .6);
     rimR.position.set(bx + 2.4, 1.4, -1.4);
     rimL.position.set(bx - 2.2, 2.2, -1.6);
-
-    // cans
-    const C = eio(seg(e, .15, .55));
-    const out = eio(seg(z, 0, .6));
-    const cansX = lerp(4.5, narrow ? 0 : (mid ? .6 : 1.0), C);
-    cans.forEach((c, i) => {
-      c.visible = C > 0 && out < 1;
-      const off = i === 0 ? -.28 : .38;
-      c.position.set(cansX + off * (narrow ? .8 : 1), (i === 0 ? .25 : .05) + out * 5 + (narrow ? -.95 : 0), i === 0 ? .25 : -.45);
-      c.rotation.set(i === 0 ? .08 : -.06, -1.2 + e * Math.PI * 2.4 + i * .9 + Math.sin(time * .7 + i) * .05, i === 0 ? -.16 : .12);
-      c.scale.setScalar(narrow ? 1.05 : 1.25);
-    });
-    if (e > .15) { camZ = lerp(camZ, narrow ? 10.5 : 7.4, sstep(.15, .5, e)); camY = lerp(camY, .9, sstep(.15, .5, e)); camX = lerp(camX, 0, sstep(.15, .5, e)); }
 
     // pearls + ice orbit
     const pearlShow = 0;
@@ -763,10 +752,10 @@ export async function createStage(canvas, opts = {}) {
       p.position.set(bx + Math.cos(a) * u.R * (narrow ? .7 : 1), u.y + Math.sin(time * .8 + u.ph) * .08 + by - (1 - pearlShow) * 3, Math.sin(a) * u.R * .7);
       p.scale.setScalar(u.s * pearlShow);
     });
-    const iceShow = (1 - sstep(.55, .8, h) * (1 - sstep(.0, .1, f))) * (1 - sstep(.1, .5, l)) + sstep(.25, .5, e) * (1 - z);
+    const iceShow = (1 - sstep(.55, .8, h) * (1 - sstep(.0, .1, f))) * (1 - sstep(.1, .5, l)) * (1 - z);
     ices.forEach((c, i) => {
       const u = c.userData; const a = u.a + time * u.sp;
-      const cx = e > .25 ? cansX : bx;
+      const cx = bx;
       c.visible = iceShow > .02;
       c.position.set(cx + Math.cos(a) * u.R * (narrow ? .7 : 1), u.y + Math.sin(time * .7 + u.ph) * .1 - .1, -.6 - Math.abs(Math.sin(a)) * u.R * .8);
       c.rotation.set(u.rx + time * .2, u.ry + time * .25, 0);
@@ -795,11 +784,11 @@ export async function createStage(canvas, opts = {}) {
   }
 
   // warm-up: compile every shader and upload every texture now (behind the loader),
-  // so nothing stutters the first time the line-up or cans scroll into view
+  // so nothing stutters the first time the line-up scrolls into view
   {
     const saved = [];
     scene.traverse(o => { saved.push([o, o.visible]); o.visible = true; });
-    [...bodyTex, ...neckTex, bodyMR, neckMR, nrm].forEach(t => renderer.initTexture(t));
+    [...bodyTex, ...neckTex, bodyMR, neckMR, nrm].filter(Boolean).forEach(t => renderer.initTexture(t));
     let job = null;
     try { job = renderer.compileAsync && renderer.extensions.has('KHR_parallel_shader_compile') ? renderer.compileAsync(scene, camera) : (renderer.compile(scene, camera), null); } catch (e) { console.warn(e); }
     saved.forEach(([o, v]) => { o.visible = v; });
@@ -808,7 +797,7 @@ export async function createStage(canvas, opts = {}) {
 
   // product-shot mode (used to render transparent PNGs)
   function studio(kind, i = 0) {
-    [bg, letters, spray, bubbles, main, ...ices, ...line, ...cans].forEach(o => { o.visible = false; });
+    [bg, letters, spray, bubbles, main, ...ices, ...line].forEach(o => { o.visible = false; });
     renderer.setClearColor(0x000000, 0);
     const ud = main.userData;
     if (kind === 'bottle') {
@@ -819,10 +808,6 @@ export async function createStage(canvas, opts = {}) {
       ud.cap.position.set(0, ud.capHome, 0); ud.cap.rotation.set(0, 0, 0);
       rimR.color.set(FLAVOURS[i].c1); rimR.position.set(2.4, 1.4, -1.4); rimL.position.set(-2.2, 2.2, -1.6);
       camera.position.set(0, 1.2, 5.4); camera.lookAt(0, 1.2, 0);
-    } else {
-      cans.forEach((c, k) => { c.visible = true; c.position.set(k ? .42 : -.3, k ? .02 : .2, k ? -.45 : .2); c.rotation.set(k ? -.05 : .06, k ? -.4 : .2, k ? .1 : -.12); c.scale.setScalar(1.25); });
-      rimR.color.set('#d6a843'); rimR.position.set(2.4, 1.4, -1.4);
-      camera.position.set(0, .85, 6.2); camera.lookAt(.05, .85, 0);
     }
     renderer.render(scene, camera);
   }
