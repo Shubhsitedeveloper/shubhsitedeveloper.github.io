@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Total Technical Services | Refrigeration &amp; Air Conditioning, Wirral</title>
+<meta name="description" content="Refrigeration and air conditioning specialists based in Wirral, Merseyside. Commercial, industrial and marine refrigeration, air conditioning, compressor rebuilds and service contracts across the North West and Clwyd.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#061320">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23061320'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%237cc4ff' stroke-width='6' stroke-dasharray='8 5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width:799px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width:800px)" fetchpriority="high">
+<style>
+:root{
+  --ink:#061320; --ink-2:#0a1d2f; --ink-3:#10293f; --line-d:rgba(190,225,255,.13);
+  --frost:#eef6fb; --frost-2:#dde9f2; --line:#c9d8e4; --text:#0a1824; --muted:#4f6474; --muted-d:#9fb7c9;
+  --blue:#2f7fe0; --blue-2:#5aa6ff; --ice:#9fd8ff; --ice-2:#d6f0ff; --hot:#ff6a3d;
+  --ribbon:32px; --nav:62px; --gut:16px; --wrap:1240px; --r:16px;
+  --ease:cubic-bezier(.16,1,.3,1); --ease-io:cubic-bezier(.65,0,.35,1);
+  --display:"Big Shoulders Display",system-ui,sans-serif; --body:"Manrope",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 12px);-webkit-text-size-adjust:100%;background:var(--ink)}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--ink);color:#e8f2fa;font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:var(--ice);color:var(--ink)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:.92;letter-spacing:-.01em;font-weight:900;text-transform:uppercase}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.ph{display:inline-block;background:#ffe45c;color:#3b3000;border-radius:5px;padding:0 .4em;font:800 .66rem/1.6 var(--body);letter-spacing:.06em;text-transform:uppercase;vertical-align:middle}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:#fff;color:#000;padding:.7rem 1rem;border-radius:8px}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:6px}
+.tn{font-variant-numeric:tabular-nums}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:90;background:#fff;color:#0a1824;font-size:.72rem;line-height:1.2;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 10px}
+.ribbon a{color:var(--blue);font-weight:800;text-underline-offset:2px}
+.r-long{display:none}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:80;height:var(--nav);border-bottom:1px solid transparent;transition:background-color .4s,border-color .4s}
+.nav.solid{background:rgba(6,19,32,.82);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-color:var(--line-d)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{font:900 1.3rem/.9 var(--display);letter-spacing:.04em;text-transform:uppercase;display:block}
+.brand small{display:block;font:700 .58rem/1.2 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--muted-d);margin-top:3px}
+.nav-links{display:none;gap:30px;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.92rem;color:#cfe2f1;position:relative;padding:10px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--ice);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:50px;padding:0 1.35rem;border-radius:999px;font-weight:800;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),background-color .3s,box-shadow .35s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-ice{background:var(--ice);color:var(--ink);box-shadow:0 14px 34px -14px rgba(159,216,255,.8)}
+.btn-ice:hover{transform:translateY(-2px);background:#c4e8ff}
+.btn-ghost{background:rgba(255,255,255,.07);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.12)}
+.btn-hot{background:var(--hot);color:#1d0700}
+.btn-hot:hover{transform:translateY(-2px)}
+.nav .btn{min-height:44px;padding:0 1rem;font-size:.86rem}
+.nav .n-long{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-3}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.14);animation:heroZoom 2.4s var(--ease) .05s forwards}
+@keyframes heroZoom{to{transform:scale(1.02)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  linear-gradient(180deg,rgba(6,19,32,.72) 0%,rgba(6,19,32,.25) 30%,rgba(6,19,32,.55) 58%,rgba(6,19,32,.97) 90%),
+  linear-gradient(90deg,rgba(6,19,32,.75),rgba(6,19,32,0) 70%)}
+#air{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none;opacity:0;animation:fadeIn 1.6s ease .9s forwards}
+@keyframes fadeIn{to{opacity:1}}
+.fan{position:absolute;z-index:-1;width:min(118vw,560px);aspect-ratio:1;right:-44vw;top:calc(var(--ribbon) + var(--nav) + 10px);pointer-events:none;opacity:.5}
+.fan-spin{width:100%;height:100%;will-change:transform}
+.fan svg{width:100%;height:100%;overflow:visible}
+.fan .pt{transform-box:view-box;transform-origin:200px 200px;opacity:0;transform:rotate(-40deg) scale(.2);animation:petal 1.3s var(--ease) forwards;animation-delay:calc(.25s + var(--i)*.07s)}
+@keyframes petal{to{opacity:1;transform:none}}
+.hero-inner{width:100%;padding:calc(var(--ribbon) + var(--nav) + 40px) 0 calc(112px + env(safe-area-inset-bottom))}
+.live{display:inline-flex;align-items:center;gap:.6rem;min-height:36px;padding:0 .9rem 0 .75rem;border-radius:999px;background:rgba(255,106,61,.14);box-shadow:inset 0 0 0 1px rgba(255,106,61,.45);color:#ffd2c3;font-weight:700;font-size:.8rem;text-decoration:none;margin-bottom:1.3rem}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 0 rgba(255,106,61,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(255,106,61,0)}100%{box-shadow:0 0 0 0 rgba(255,106,61,0)}}
+.hero h1{font-size:clamp(3.6rem,19vw,5.4rem);line-height:.84;letter-spacing:-.005em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 .cold{color:var(--ice)}
+@keyframes rise{to{transform:none}}
+.hero-lead{margin-top:1.2rem;max-width:34rem;color:#cfe0ee;font-size:1.04rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.6rem}
+.fade-up{opacity:0;transform:translateY(24px);animation:fu 1s var(--ease) forwards}
+.d1{animation-delay:.5s}.d2{animation-delay:.65s}.d3{animation-delay:.8s}
+@keyframes fu{to{opacity:1;transform:none}}
+.hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:1.6rem;font-size:.82rem;color:var(--muted-d)}
+.hero-meta span{display:inline-flex;align-items:center;gap:.45rem}
+.hero-meta svg{width:16px;height:16px;color:var(--ice)}
+.cue{display:none}
+
+/* ticker */
+.ticker{border-block:1px solid var(--line-d);background:var(--ink-2);overflow:hidden;padding:18px 0}
+.ticker-track{display:flex;gap:44px;width:max-content;animation:tick 38s linear infinite}
+.ticker span{font:800 1.5rem/1 var(--display);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;display:inline-flex;align-items:center;gap:44px;color:#d7ebfa}
+.ticker span::after{content:"";width:10px;height:10px;border-radius:2px;background:var(--ice);transform:rotate(45deg);opacity:.8}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* generic section */
+.pad{padding:96px 0}
+.h2{font-size:clamp(2.8rem,13vw,4.4rem)}
+.h2 em{font-style:normal;color:var(--blue-2)}
+.lede{margin-top:1.1rem;color:var(--muted-d);font-size:1.04rem;max-width:36rem}
+[data-r]{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+[data-r].in{opacity:1;transform:none}
+.mask{display:block;overflow:hidden}
+.mask>span{display:block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.in .mask>span,.mask.in>span{transform:none}
+.in .mask:nth-child(2)>span{transition-delay:.1s}
+.in .mask:nth-child(3)>span{transition-delay:.2s}
+
+/* intro */
+.intro{padding:104px 0 72px}
+.intro-quote{font:800 clamp(2rem,9vw,3.6rem)/1 var(--display);text-transform:uppercase;letter-spacing:.005em}
+.intro-quote .w{opacity:.16;transition:opacity .5s}
+.intro-quote .w.on{opacity:1}
+.intro-quote .w.hi.on{color:var(--ice)}
+.intro-cols{display:grid;gap:22px;margin-top:40px;color:var(--muted-d)}
+.intro-cols p{max-width:34rem}
+.intro-cols strong{color:#fff}
+
+/* sectors - stacking cards */
+.sectors{padding:40px 0 80px}
+.sec-head{margin-bottom:36px}
+.stack{display:grid;gap:18px}
+.card{position:sticky;top:calc(var(--ribbon) + var(--nav) + 14px);border-radius:22px;overflow:hidden;min-height:74svh;display:flex;align-items:flex-end;isolation:isolate;background:var(--ink-3);box-shadow:0 -20px 50px -20px rgba(0,0,0,.6);transform-origin:50% 0;will-change:transform}
+.card:nth-child(2){top:calc(var(--ribbon) + var(--nav) + 26px)}
+.card:nth-child(3){top:calc(var(--ribbon) + var(--nav) + 38px)}
+.card:nth-child(4){top:calc(var(--ribbon) + var(--nav) + 50px)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,19,32,.15) 0%,rgba(6,19,32,.5) 40%,rgba(6,19,32,.96) 82%)}
+.card-dim{position:absolute;inset:0;background:#020a12;opacity:0;z-index:1;pointer-events:none}
+.card-body{padding:26px 22px 26px;position:relative;z-index:2}
+.card .tag{display:inline-flex;align-items:center;gap:.5rem;font:700 .74rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ice);margin-bottom:.8rem}
+.card .tag svg{width:18px;height:18px}
+.card h3{font-size:clamp(2.6rem,12vw,4.6rem)}
+.card p{margin-top:.8rem;color:#d3e3ef;max-width:34rem}
+.card ul{list-style:none;padding:0;margin:1.1rem 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-size:.8rem;font-weight:700;padding:.45rem .8rem;border-radius:999px;background:rgba(255,255,255,.09);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+
+/* pull-down signature */
+.pull{position:relative;height:340vh;background:var(--ink)}
+.pull-stage{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate}
+.pull-warm,.pull-cold{position:absolute;inset:0;z-index:-2}
+.pull-warm{background:radial-gradient(120% 80% at 30% 20%,#3a2116 0%,#1a1012 45%,#0b0a10 100%)}
+.pull-cold{background:radial-gradient(120% 80% at 70% 30%,#1d5d8f 0%,#0b2a47 45%,#04101c 100%);opacity:0}
+#frost{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.pull-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--ribbon) + var(--nav) + 10px) calc(var(--gut) + 24px) 110px var(--gut);max-width:var(--wrap);margin:0 auto}
+.pull-k{font:700 .76rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted-d)}
+.temp{font:900 clamp(7.5rem,46vw,15rem)/.8 var(--display);letter-spacing:-.02em;margin:.2em 0 .06em;display:flex;align-items:flex-start;color:#fff}
+.temp sup{font-size:.34em;line-height:1;margin-top:.12em;margin-left:.05em;color:var(--ice)}
+.stage-name{font:800 clamp(1.6rem,7vw,2.6rem)/1 var(--display);text-transform:uppercase;color:var(--ice);min-height:1.1em}
+.pull-copy{margin-top:1rem;max-width:30rem;color:#cfe0ee}
+.scale{position:absolute;right:var(--gut);top:calc(var(--ribbon) + var(--nav) + 30px);bottom:120px;width:10px;border-radius:10px;background:rgba(255,255,255,.12);overflow:hidden}
+.scale i{position:absolute;inset:0;background:linear-gradient(180deg,#ff9a6b,#ffd2a8 25%,#d6f0ff 55%,#5aa6ff);transform:scaleY(0);transform-origin:top}
+.pull-note{position:absolute;left:var(--gut);bottom:96px;font-size:.72rem;color:rgba(214,240,255,.55)}
+
+/* contracts */
+.light{background:var(--frost);color:var(--text)}
+.light .lede{color:var(--muted)}
+.light .h2 em{color:var(--blue)}
+.plans{margin-top:40px;border-top:1px solid var(--line)}
+.plan{border-bottom:1px solid var(--line)}
+.plan button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;background:none;border:0;padding:22px 0;cursor:pointer;text-align:left;min-height:64px}
+.plan button span{font:900 clamp(2rem,9vw,3.2rem)/1 var(--display);text-transform:uppercase;transition:color .3s,transform .5s var(--ease)}
+.plan button:hover span{color:var(--blue);transform:translateX(6px)}
+.plan button i{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center;transition:transform .5s var(--ease),background-color .3s}
+.plan button i svg{width:18px;height:18px}
+.plan.open button i{transform:rotate(45deg);background:var(--ice)}
+.plan-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.plan.open .plan-body{grid-template-rows:1fr}
+.plan-body>div{overflow:hidden}
+.plan-body p{padding:0 0 24px;max-width:38rem;color:var(--muted)}
+.facts{display:grid;gap:12px;margin-top:44px}
+.fact{background:#fff;border-radius:var(--r);padding:22px;box-shadow:0 10px 30px -18px rgba(10,40,70,.35)}
+.fact b{display:block;font:900 1.9rem/1 var(--display);text-transform:uppercase;color:var(--text)}
+.fact p{margin-top:.5rem;color:var(--muted);font-size:.95rem}
+
+/* products */
+.prod-grid{display:grid;gap:40px}
+.prod-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line-d)}
+.prod-list li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid var(--line-d);font:800 clamp(1.6rem,7.4vw,2.4rem)/1 var(--display);text-transform:uppercase;color:#d9ebf8;opacity:0;transform:translateX(-30px);transition:opacity .8s var(--ease),transform .9s var(--ease),color .3s}
+.prod-list.in li{opacity:1;transform:none}
+.prod-list li small{font:600 .74rem/1 var(--body);letter-spacing:.1em;color:var(--muted-d);text-transform:uppercase}
+.prod-list li:hover{color:var(--ice)}
+.brands{display:grid;gap:12px;margin-top:28px}
+.brandcard{border-radius:var(--r);padding:20px 22px;background:var(--ink-2);box-shadow:inset 0 0 0 1px var(--line-d)}
+.brandcard b{font:900 1.5rem/1 var(--display);text-transform:uppercase;color:var(--ice)}
+.brandcard p{margin-top:.4rem;color:var(--muted-d);font-size:.92rem}
+
+/* coverage */
+.cover{background:var(--ink-2);overflow:hidden}
+.cover-grid{display:grid;gap:36px;align-items:center}
+.map{position:relative;width:100%;max-width:560px;margin:0 auto}
+.map svg{width:100%;height:auto;overflow:visible}
+.map .ring{fill:none;stroke:rgba(159,216,255,.22);stroke-width:1;transform-box:fill-box;transform-origin:center;transform:scale(.2);opacity:0;transition:transform 1.6s var(--ease),opacity 1.2s}
+.map.in .ring{transform:none;opacity:1}
+.map .route{fill:none;stroke:var(--ice);stroke-width:1.6;stroke-dasharray:4 6;opacity:.75}
+.map .route-draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset 1.8s var(--ease)}
+.map.in .route-draw{stroke-dashoffset:0}
+.map .pin{fill:var(--ice)}
+.map .base{fill:var(--hot)}
+.map .pulse{fill:none;stroke:var(--hot);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2.6s var(--ease) infinite}
+@keyframes pulse{0%{transform:scale(.4);opacity:1}100%{transform:scale(3.2);opacity:0}}
+.map text{font:700 13px var(--body);fill:#d6ecfb}
+.map text.lg{font:900 18px var(--display);letter-spacing:.06em;fill:#fff;text-transform:uppercase}
+.map .lbl{opacity:0;transition:opacity .8s}
+.map.in .lbl{opacity:1}
+.map-note{text-align:center;font-size:.72rem;color:var(--muted-d);margin-top:8px}
+.cover-points{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.cover-points li{display:flex;gap:12px;align-items:flex-start;color:#cfe0ee}
+.cover-points svg{width:20px;height:20px;flex:none;color:var(--ice);margin-top:3px}
+
+/* standards */
+.std-row{display:grid;gap:12px;margin-top:40px}
+.std{display:flex;gap:16px;align-items:center;padding:20px;border-radius:var(--r);background:#fff;box-shadow:0 10px 30px -18px rgba(10,40,70,.35)}
+.std .seal{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--ice);font:900 1.05rem/1 var(--display);text-align:center;letter-spacing:.02em}
+.std b{display:block;font:900 1.35rem/1 var(--display);text-transform:uppercase}
+.std p{font-size:.9rem;color:var(--muted);margin-top:.3rem}
+
+/* emergency */
+.sos{position:relative;overflow:hidden;background:var(--hot);color:#1d0700;padding:80px 0}
+.sos h2{font-size:clamp(3rem,15vw,6rem);line-height:.84}
+.sos p{margin-top:1rem;max-width:30rem;font-weight:600}
+.sos .num{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;font:900 clamp(2.2rem,11vw,4rem)/1 var(--display);text-decoration:none;color:#1d0700;min-height:44px}
+.sos .num svg{width:.7em;height:.7em}
+.sos-clock{position:absolute;right:-90px;top:-60px;width:300px;height:300px;opacity:.2}
+.sos-clock .hand{transform-origin:150px 150px;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* contact */
+.contact-grid{display:grid;gap:40px}
+.people{display:grid;gap:12px;margin-top:30px}
+.person{padding:20px 22px;border-radius:var(--r);background:var(--ink-2);box-shadow:inset 0 0 0 1px var(--line-d)}
+.person b{display:block;font:900 1.5rem/1 var(--display);text-transform:uppercase}
+.person small{display:block;color:var(--muted-d);font-size:.8rem;margin-top:.3rem}
+.person a{display:flex;align-items:center;gap:.6rem;min-height:44px;text-decoration:none;color:#d9ecfa;font-weight:600;font-size:.95rem;word-break:break-word}
+.person a:hover{color:var(--ice)}
+.person a svg{width:18px;height:18px;flex:none;color:var(--ice)}
+.addr{display:flex;gap:12px;margin-top:22px;color:var(--muted-d);font-size:.95rem}
+.addr svg{width:20px;height:20px;flex:none;color:var(--ice);margin-top:2px}
+form{background:var(--frost);color:var(--text);border-radius:22px;padding:24px 20px}
+form h3{font-size:2.2rem}
+form .sub{color:var(--muted);font-size:.92rem;margin-top:.4rem}
+.fgrid{display:grid;gap:14px;margin-top:22px}
+label{display:block;font-weight:700;font-size:.82rem;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:50px;border-radius:12px;border:1px solid var(--line);background:#fff;padding:12px 14px;font-size:16px;color:var(--text);transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(47,127,224,.18)}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;margin-top:18px;background:var(--ink);color:#fff}
+form .btn:hover{background:var(--ink-3)}
+.sent{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#dff3ff;color:#06324f;font-weight:700}
+.sent.show{display:block;animation:fu .6s var(--ease)}
+
+/* footer */
+footer{padding:56px 0 calc(110px + env(safe-area-inset-bottom));border-top:1px solid var(--line-d);color:var(--muted-d);font-size:.88rem}
+.foot{display:grid;gap:26px}
+.foot b{color:#fff}
+.foot a{color:#d9ecfa;text-decoration:none}
+.foot a:hover{color:var(--ice)}
+.fine{margin-top:34px;font-size:.76rem;color:#7f97aa}
+.fine a{color:var(--ice)}
+
+/* mobile action bar */
+.bar-m{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:75;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;padding:6px;border-radius:20px;background:rgba(6,19,32,.86);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 18px 40px -12px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.1);transform:translateY(140%);transition:transform .6s var(--ease)}
+.bar-m.show{transform:none}
+.bar-m a{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:50px;border-radius:14px;text-decoration:none;font-weight:800;font-size:.86rem;color:#fff;background:rgba(255,255,255,.07)}
+.bar-m a.call{background:var(--ice);color:var(--ink)}
+.bar-m a.sos-b{color:#ffcdb9}
+.bar-m svg{width:18px;height:18px}
+
+@media (min-width:600px){
+  .r-long{display:inline}.r-short{display:none}
+  .facts{grid-template-columns:1fr 1fr}
+  .std-row{grid-template-columns:1fr 1fr}
+  .brands{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  :root{--gut:40px;--nav:76px;--ribbon:34px}
+  .ribbon{font-size:.8rem}
+  .nav-links{display:flex}
+  .nav .n-long{display:inline}.nav .n-short{display:none}
+  .fan{width:min(58vw,780px);right:-14vw;top:50%;margin-top:-32vw;margin-top:min(-31vw,-410px)}
+  .hero-inner{padding-bottom:96px}
+  .fan{opacity:.8}
+  .hero h1{font-size:clamp(5rem,min(9.4vw,15vh),9.6rem)}
+  .hero-lead{font-size:1.16rem}
+  .cue{display:flex;position:absolute;right:var(--gut);bottom:40px;align-items:center;gap:10px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-d)}
+  .cue i{width:1px;height:46px;background:linear-gradient(var(--ice),transparent);animation:cue 2s var(--ease) infinite;transform-origin:top}
+  @keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+  .pad{padding:150px 0}
+  .intro{padding:170px 0 110px}
+  .intro-cols{grid-template-columns:1fr 1fr;gap:60px}
+  .sec-head{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:end;margin-bottom:56px}
+  .card{min-height:78vh}
+  .card-body{padding:56px;max-width:860px}
+  .temp{font-size:clamp(10rem,24vw,22rem)}
+  .pull-in{padding-left:var(--gut);padding-right:calc(var(--gut) + 40px)}
+  .scale{width:14px}
+  .pull-note{bottom:40px}
+  .split{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+  .facts{grid-template-columns:repeat(3,1fr);margin-top:72px}
+  .prod-grid{grid-template-columns:1fr 1.15fr;gap:90px;align-items:start}
+  .prod-side{position:sticky;top:140px}
+  .cover-grid{grid-template-columns:1fr 1.1fr;gap:70px}
+  .std-row{grid-template-columns:repeat(4,1fr)}
+  .std{flex-direction:column;align-items:flex-start;padding:26px}
+  .sos{padding:130px 0}
+  .sos-clock{width:520px;height:520px;right:-60px;top:-80px}
+  .contact-grid{grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+  form{padding:40px}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fgrid .full{grid-column:1/-1}
+  .foot{grid-template-columns:1.4fr 1fr 1fr}
+  footer{padding-bottom:56px}
+  .bar-m{display:none}
+}
+@media (hover:none){.btn:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  .ticker-track{animation:none}
+  .hero-bg img{transform:none}
+  .fan .pt,.fade-up,.hero h1 .ln>span,[data-r],.mask>span,.prod-list li{opacity:1;transform:none}
+  .intro-quote .w{opacity:1}
+  .pull{height:auto}
+  .pull-stage{position:relative;height:auto;min-height:100svh}
+  .pull-in{position:relative}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" role="note"><span><span class="r-long">Concept preview made for Total Technical Services Ltd by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span><span class="r-short">Concept preview made for Total Technical Services Ltd by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span></span></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="petal" d="M200 200 C 230 178 272 140 276 98 C 278 76 262 66 246 72 C 216 84 192 140 200 200 Z"/>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4.9 7l14.2 10M4.9 17 19.1 7M9 4l3 2 3-2M9 20l3-2 3 2"/></g></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20c2 1 4 1 6 0s4-1 6 0 4 1 6 0M4 17l-1-5h18l-2 5M6 12V7h12v5M10 7V4h4v3"/></g></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.6 4.6A2 2 0 1 1 11 8H2M12.6 19.4A2 2 0 1 0 14 16H2M17.7 7.7A2.5 2.5 0 1 1 19.5 12H2"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Total Technical Services, home">
+      <svg viewBox="0 0 400 400" aria-hidden="true"><g id="mini"></g></svg>
+      <span><b>Total Technical</b><small>Refrigeration &amp; Air Con</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#sectors">Services</a>
+      <a href="#contracts">Contracts</a>
+      <a href="#equipment">Equipment</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-ice" href="tel:+441516475277"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="n-long">0151 647 5277</span><span class="n-short">Call</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-bg"><picture><source media="(min-width:800px)" srcset="assets/hero.webp"><img src="assets/hero-m.webp" alt="Stainless steel pipework and a blue fan motor in an industrial plant" width="800" height="533" fetchpriority="high"></picture></div>
+  <canvas id="air" aria-hidden="true"></canvas>
+  <div class="fan" aria-hidden="true"><div class="fan-spin" id="fanSpin"><svg viewBox="0 0 400 400"><g id="bigfan"></g></svg></div></div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <a class="live fade-up" href="tel:+447947634384"><i></i>24-hour emergency call-out</a>
+      <h1><span class="ln"><span>Keep it</span></span><span class="ln"><span class="cold">cold.</span></span><span class="ln"><span>Keep it running.</span></span></h1>
+      <p class="hero-lead fade-up d1">Refrigeration and air conditioning specialists for kitchens, industry and ships. Based in Wirral since 2005, covering the North West of England and Clwyd.</p>
+      <div class="hero-cta fade-up d2">
+        <a class="btn btn-ice" href="tel:+441516475277"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 0151 647 5277</a>
+        <a class="btn btn-ghost" href="#contact">Request a service visit</a>
+      </div>
+      <div class="hero-meta fade-up d3">
+        <span><svg aria-hidden="true"><use href="#i-check"/></svg>No call-out fee</span>
+        <span><svg aria-hidden="true"><use href="#i-check"/></svg>ISO 9001 certified</span>
+        <span><svg aria-hidden="true"><use href="#i-check"/></svg>F-Gas certified</span>
+      </div>
+    </div>
+  </div>
+  <div class="cue" aria-hidden="true"><i></i>Scroll</div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span>Ice makers</span><span>Bottle chillers</span><span>Cold storage</span><span>Blast freezers</span><span>Compressor overhaul</span><span>Cellar cooling</span><span>Heat recovery</span><span>Office air con</span><span>Marine refrigeration</span>
+  <span>Ice makers</span><span>Bottle chillers</span><span>Cold storage</span><span>Blast freezers</span><span>Compressor overhaul</span><span>Cellar cooling</span><span>Heat recovery</span><span>Office air con</span><span>Marine refrigeration</span>
+</div></div>
+
+<section class="intro">
+  <div class="wrap">
+    <p class="intro-quote" id="quote">Once the call is made, your problem is being dealt with. Promptly, professionally, and with the right spares already on the van.</p>
+    <div class="intro-cols">
+      <p data-r>Our engineers are trade qualified, have completed an approved refrigerant handling course and are registered with ACRIB. Every vehicle is purpose fitted with the specialist equipment needed to <strong>get your business back up to speed</strong>.</p>
+      <p data-r>A wide supplier network means competitive rates and, usually, a <strong>next-day service on almost all equipment and spares</strong>. Whether it is a repair on existing kit or the supply of something new, we will work to your requirements.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sectors" id="sectors">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" data-r><span class="mask"><span>Four kinds</span></span><span class="mask"><span>of <em>cold.</em></span></span></h2>
+      <p class="lede" data-r>From a bottle cooler behind the bar to a ship's cold store at Birkenhead docks, it is the same job: keep it at temperature and keep it working.</p>
+    </div>
+    <div class="stack" id="stack">
+      <article class="card">
+        <img src="assets/kitchen.webp" alt="Chefs working in a busy commercial kitchen" loading="lazy" width="1000" height="1500">
+        <div class="card-dim"></div>
+        <div class="card-body">
+          <span class="tag"><svg aria-hidden="true"><use href="#i-snow"/></svg>Commercial</span>
+          <h3>Built for the first call.</h3>
+          <p>Our vans carry a wide stock of commercial spares to back our "1st Call" repair ethic. No call-out fee, charged on a half-hour basis with a one-hour minimum.</p>
+          <ul><li>Display fridges</li><li>Ice makers</li><li>Bottle chillers</li><li>Coldrooms</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/workshop.webp" alt="Engineer welding in a workshop" loading="lazy" width="1000" height="667">
+        <div class="card-dim"></div>
+        <div class="card-body">
+          <span class="tag"><svg aria-hidden="true"><use href="#i-gear"/></svg>Industrial</span>
+          <h3>Petro-chem and food.</h3>
+          <p>Many years of work in the petro-chemical and food industries. On-site and off-site compressor rebuilds, carried out in our own well-equipped workshop.</p>
+          <ul><li>Compressor rebuilds</li><li>Chillers</li><li>Heat exchangers</li><li>Heat recovery</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/marine.webp" alt="Container ship moored beneath dockside cranes" loading="lazy" width="1400" height="933">
+        <div class="card-dim"></div>
+        <div class="card-body">
+          <span class="tag"><svg aria-hidden="true"><use href="#i-ship"/></svg>Marine</span>
+          <h3>Onboard, day or night.</h3>
+          <p>Close to the ports of Liverpool and Birkenhead, and a short drive from Heysham and Holyhead. Onboard refrigeration and air conditioning, plus most types of marine engine spares.</p>
+          <ul><li>Ship refrigeration</li><li>Marine air con</li><li>Engine spares</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/office.webp" alt="Bright modern meeting room with ceiling air vents" loading="lazy" width="1000" height="668">
+        <div class="card-dim"></div>
+        <div class="card-body">
+          <span class="tag"><svg aria-hidden="true"><use href="#i-wind"/></svg>Air conditioning</span>
+          <h3>Quiet, reliable comfort.</h3>
+          <p>Supply and installation from compact wall-mounted office units to large systems for complete buildings. Conference room, development lab or general office, we find the cost-effective answer.</p>
+          <ul><li>Wall-mounted units</li><li>Whole-building systems</li><li>Lintern agents</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="pull" id="pull" aria-label="Refrigeration illustration">
+  <div class="pull-stage">
+    <div class="pull-warm"></div>
+    <div class="pull-cold" id="cold"></div>
+    <canvas id="frost" aria-hidden="true"></canvas>
+    <div class="pull-in">
+      <p class="pull-k">Holding temperature</p>
+      <p class="temp tn" aria-live="off"><span id="tnum">21</span><sup>°C</sup></p>
+      <p class="stage-name" id="tname">Room temperature</p>
+      <p class="pull-copy">Chillers, coldrooms, blast freezers and cold storage. When the job is keeping it cold, we keep it there.</p>
+    </div>
+    <div class="scale" aria-hidden="true"><i id="tbar"></i></div>
+    <p class="pull-note">Illustration of a pull-down, not live data.</p>
+  </div>
+</section>
+
+<section class="light pad" id="contracts">
+  <div class="wrap split">
+    <div>
+      <h2 class="h2" data-r><span class="mask"><span>A contract</span></span><span class="mask"><span>that <em>fits.</em></span></span></h2>
+      <p class="lede" data-r>Our service contracts are flexible. Whatever your needs, there is an agreement that will satisfy them.</p>
+    </div>
+    <div class="plans" data-r>
+      <div class="plan open"><button aria-expanded="true"><span>All inclusive</span><i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></button><div class="plan-body"><div><p>Planned maintenance, parts and labour covered under one agreement. <span class="ph">sample</span></p></div></div></div>
+      <div class="plan"><button aria-expanded="false"><span>Labour inclusive</span><i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></button><div class="plan-body"><div><p>Engineer time covered, with parts quoted as they are needed. <span class="ph">sample</span></p></div></div></div>
+      <div class="plan"><button aria-expanded="false"><span>Bi-yearly</span><i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></button><div class="plan-body"><div><p>Two scheduled service visits a year to keep equipment running efficiently. <span class="ph">sample</span></p></div></div></div>
+      <div class="plan"><button aria-expanded="false"><span>Call-out only</span><i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></button><div class="plan-body"><div><p>No commitment. Call when you need us, with no call-out fee and half-hour charging after the first hour.</p></div></div></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="facts">
+      <div class="fact" data-r><b>No call-out fee</b><p>You pay for the work, charged on a half-hour basis with a minimum charge of one hour.</p></div>
+      <div class="fact" data-r><b>Next-day spares</b><p>Our supplier network can usually provide next-day service on almost all equipment and spares.</p></div>
+      <div class="fact" data-r><b>Our own workshop</b><p>On-site and off-site compressor rebuilds, handled in our own workshop facility.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="equipment">
+  <div class="wrap prod-grid">
+    <div class="prod-side">
+      <h2 class="h2" data-r><span class="mask"><span>Supply,</span></span><span class="mask"><span>service,</span></span><span class="mask"><span><em>repair.</em></span></span></h2>
+      <p class="lede" data-r>Equipment from the world's leading manufacturers. This is just a fraction of what we can source. Call for prices and repair quotes.</p>
+      <div class="brands">
+        <div class="brandcard" data-r><b>Lintern</b><p>Official UK agents for the Lintern range of air conditioning products.</p></div>
+        <div class="brandcard" data-r><b>Irinox</b><p>Irinox products available to order.</p></div>
+      </div>
+    </div>
+    <ul class="prod-list" id="plist">
+      <li>Ice makers <small>Supply &amp; repair</small></li>
+      <li>Stainless units <small>Supply</small></li>
+      <li>Display fridges <small>Supply &amp; repair</small></li>
+      <li>Bottle chillers <small>Supply &amp; repair</small></li>
+      <li>Irinox products <small>Blast chilling</small></li>
+      <li>Cold storage <small>Coldrooms</small></li>
+      <li>Compressors <small>Rebuild &amp; supply</small></li>
+      <li>Marine engine parts <small>Supply</small></li>
+      <li>Tools &amp; safety <small>Equipment</small></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cover pad" id="coverage">
+  <div class="wrap cover-grid">
+    <div>
+      <h2 class="h2" data-r><span class="mask"><span>From the</span></span><span class="mask"><span><em>Wirral</em></span></span><span class="mask"><span>outwards.</span></span></h2>
+      <p class="lede" data-r>Based in Merseyside, we offer a very prompt service to almost all areas of the North West of England and Clwyd.</p>
+      <ul class="cover-points">
+        <li data-r><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Based at Argyle Industrial Estate, Wirral</span></li>
+        <li data-r><svg aria-hidden="true"><use href="#i-ship"/></svg><span>Close to the ports of Liverpool and Birkenhead</span></li>
+        <li data-r><svg aria-hidden="true"><use href="#i-clock"/></svg><span>A short drive to Heysham and Holyhead</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="map" id="map">
+        <svg viewBox="0 0 460 420" role="img" aria-label="Schematic map: Wirral base with routes to Liverpool, Birkenhead, Heysham, Holyhead and Clwyd">
+          <circle class="ring" cx="250" cy="250" r="60"/>
+          <circle class="ring" cx="250" cy="250" r="120" style="transition-delay:.15s"/>
+          <circle class="ring" cx="250" cy="250" r="185" style="transition-delay:.3s"/>
+          <path class="route route-draw" d="M250 250 Q 260 160 285 70" style="--len:200"/>
+          <path class="route route-draw" d="M250 250 Q 140 230 40 270" style="--len:230;transition-delay:.2s"/>
+          <path class="route route-draw" d="M250 250 Q 215 290 200 330" style="--len:100;transition-delay:.4s"/>
+          <path class="route route-draw" d="M250 250 L 282 240" style="--len:40;transition-delay:.5s"/>
+          <circle class="pin" cx="285" cy="70" r="6"/>
+          <circle class="pin" cx="40" cy="270" r="6"/>
+          <circle class="pin" cx="200" cy="330" r="6"/>
+          <circle class="pin" cx="282" cy="240" r="5"/>
+          <circle class="pulse" cx="250" cy="250" r="10"/>
+          <circle class="base" cx="250" cy="250" r="9"/>
+          <g class="lbl">
+            <text class="lg" x="222" y="282">Wirral</text>
+            <text x="298" y="74">Heysham</text>
+            <text x="28" y="300">Holyhead</text>
+            <text x="212" y="345">Clwyd</text>
+            <text x="292" y="238">Liverpool</text>
+            <text x="262" y="214">Birkenhead</text>
+          </g>
+        </svg>
+      </div>
+      <p class="map-note">Schematic, not to scale.</p>
+    </div>
+  </div>
+</section>
+
+<section class="light pad" id="standards">
+  <div class="wrap">
+    <h2 class="h2" data-r><span class="mask"><span>Certified,</span></span><span class="mask"><span><em>registered.</em></span></span></h2>
+    <p class="lede" data-r>Health, safety and the environment are managed at every level of the company.</p>
+    <div class="std-row">
+      <div class="std" data-r><span class="seal">ISO<br>9001</span><div><b>Quality</b><p>Certified by World Certification Services (WCS).</p></div></div>
+      <div class="std" data-r><span class="seal">ISO<br>14001</span><div><b>Environment</b><p>Environmental management accreditation.</p></div></div>
+      <div class="std" data-r><span class="seal">F‑GAS</span><div><b>F-Gas</b><p>Company F-Gas certification.</p></div></div>
+      <div class="std" data-r><span class="seal">ACRIB</span><div><b>Refrigerant handling</b><p>Engineers on the ACRIB Refrigerant Handling Register.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sos" aria-label="24-hour emergency call-out">
+  <svg class="sos-clock" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="140" fill="none" stroke="#1d0700" stroke-width="10"/><g stroke="#1d0700" stroke-width="8" stroke-linecap="round"><path d="M150 22v24M150 254v24M22 150h24M254 150h24"/></g><path class="hand" d="M150 150V60" stroke="#1d0700" stroke-width="10" stroke-linecap="round"/><circle cx="150" cy="150" r="12" fill="#1d0700"/></svg>
+  <div class="wrap">
+    <h2 data-r><span class="mask"><span>Cold store</span></span><span class="mask"><span>down at 2am?</span></span></h2>
+    <p data-r>Our 24-hour emergency call-out line. Day or night, call and the problem is being dealt with.</p>
+    <a class="num tn" href="tel:+447947634384" data-r><svg aria-hidden="true"><use href="#i-phone"/></svg>07947 634 384</a>
+  </div>
+</section>
+
+<section class="pad" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 class="h2" data-r><span class="mask"><span>Talk to</span></span><span class="mask"><span>an <em>engineer.</em></span></span></h2>
+      <p class="lede" data-r>Advice or information on any aspect of refrigeration and air conditioning. Our experienced technicians are happy to help.</p>
+      <div class="people">
+        <div class="person" data-r><b>Enquiries</b><small>Gill Dennis, Service Coordinator</small>
+          <a href="tel:+447746611375"><svg aria-hidden="true"><use href="#i-phone"/></svg>07746 611 375</a>
+          <a href="mailto:gill@totaltechnical.co.uk"><svg aria-hidden="true"><use href="#i-mail"/></svg>gill@totaltechnical.co.uk</a></div>
+        <div class="person" data-r><b>Technical</b><small>Jon Balkham</small>
+          <a href="tel:+447947634384"><svg aria-hidden="true"><use href="#i-phone"/></svg>07947 634 384</a>
+          <a href="mailto:jon@totaltechnical.co.uk"><svg aria-hidden="true"><use href="#i-mail"/></svg>jon@totaltechnical.co.uk</a></div>
+        <div class="person" data-r><b>Office</b><small>Total Technical Services Ltd</small>
+          <a href="tel:+441516475277"><svg aria-hidden="true"><use href="#i-phone"/></svg>0151 647 5277</a></div>
+      </div>
+      <p class="addr" data-r><svg aria-hidden="true"><use href="#i-pin"/></svg><span>68 Appin Road, Argyle Industrial Estate, Wirral CH41 9HH</span></p>
+    </div>
+    <form id="form" data-r novalidate>
+      <h3>Request a visit</h3>
+      <p class="sub">Tell us what is not keeping cold and we will call you back.</p>
+      <div class="fgrid">
+        <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-biz">Business</label><input id="f-biz" name="business" autocomplete="organization"></div>
+        <div><label for="f-tel">Phone</label><input id="f-tel" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div><label for="f-kind">Equipment</label>
+          <select id="f-kind" name="kind"><option>Refrigeration</option><option>Air conditioning</option><option>Marine / onboard</option><option>Compressor rebuild</option><option>Service contract</option><option>Equipment supply</option></select></div>
+        <div class="full"><label for="f-msg">What is happening?</label><textarea id="f-msg" name="message" placeholder="e.g. Bottle cooler behind the bar is not getting below 10°C"></textarea></div>
+      </div>
+      <button class="btn" type="submit">Send request</button>
+      <p class="sent" id="sent" role="status">This is a preview. On the live site this goes straight to your inbox.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><b>Total Technical Services Ltd</b><br>Refrigeration &amp; Air Conditioning Specialists<br>68 Appin Road, Argyle Ind. Est., Wirral CH41 9HH<br>Company no. 05584898</div>
+      <div><b>Call</b><br><a href="tel:+441516475277">Office 0151 647 5277</a><br><a href="tel:+447947634384">24h 07947 634 384</a></div>
+      <div><b>Email</b><br><a href="mailto:jon@totaltechnical.co.uk">jon@totaltechnical.co.uk</a><br><a href="mailto:gill@totaltechnical.co.uk">gill@totaltechnical.co.uk</a></div>
+    </div>
+    <p class="fine">Concept preview made for Total Technical Services Ltd by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website. Photos: Unsplash. Items tagged <span class="ph">sample</span> are placeholders for the owner to confirm.</p>
+  </div>
+</footer>
+
+<nav class="bar-m" id="bar" aria-label="Quick contact">
+  <a class="call" href="tel:+441516475277"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a class="sos-b" href="tel:+447947634384"><svg aria-hidden="true"><use href="#i-clock"/></svg>24h line</a>
+  <a href="mailto:jon@totaltechnical.co.uk"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+</nav>
+
+<script>
+(function(){
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var NS = 'http://www.w3.org/2000/svg';
+  // Pinwheel mark (redrawn after their swirl logo)
+  var cols = ['#0d4fbf','#1660d0','#1f72de','#2f84e8','#4596ef','#5ca8f4','#76b9f7','#91c9fa','#acd8fc','#c7e6fe'];
+  function fan(g, big){
+    for (var i=0;i<10;i++){
+      var u = document.createElementNS(NS,'use');
+      u.setAttribute('href','#petal');
+      u.setAttribute('fill',cols[i]);
+      u.setAttribute('stroke', big ? 'rgba(214,240,255,.55)' : '#061320');
+      u.setAttribute('stroke-width', big ? '1.5' : '6');
+      if (big) u.setAttribute('fill-opacity','.72');
+      var w = document.createElementNS(NS,'g');
+      w.setAttribute('transform','rotate('+(i*36)+' 200 200)');
+      if (big){ var p = document.createElementNS(NS,'g'); p.setAttribute('class','pt'); p.style.setProperty('--i',i); p.appendChild(u); w.appendChild(p); }
+      else w.appendChild(u);
+      g.appendChild(w);
+    }
+  }
+  fan(document.getElementById('mini'), false);
+  fan(document.getElementById('bigfan'), true);
+
+  // nav + bar
+  var nav = document.getElementById('nav'), bar = document.getElementById('bar');
+  // fan spin follows scroll velocity
+  var fanEl = document.getElementById('fanSpin'), ang = 0, lastY = window.scrollY, vel = 0;
+  function onScroll(){
+    var y = window.scrollY;
+    nav.classList.toggle('solid', y > 40);
+    bar.classList.toggle('show', y > window.innerHeight*0.5);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Airflow canvas in hero
+  var cv = document.getElementById('air'), ctx = cv.getContext('2d'), W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2), parts=[], heroVisible=true;
+  function size(){ W = cv.clientWidth; H = cv.clientHeight; cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  function spawn(p, init){ p.x = init ? Math.random()*W : W*0.55 + Math.random()*W*0.5; p.y = Math.random()*H; p.l = 0; p.max = 120+Math.random()*180; p.s = .6+Math.random()*1.4; p.a = .15+Math.random()*.4; return p; }
+  function initParts(){ parts=[]; var n = W<700 ? 60 : 130; for (var i=0;i<n;i++) parts.push(spawn({},true)); }
+  function field(x,y,t){ return Math.PI + Math.sin(y*0.006 + t*0.0004)*0.6 + Math.cos(x*0.004 - t*0.0003)*0.35; }
+
+  var t0 = performance.now();
+  function frame(t){
+    // fan
+    var y = window.scrollY; vel += ((y - lastY) - vel)*0.15; lastY = y;
+    if (!RM){ ang += 0.12 + Math.min(Math.abs(vel),80)*0.09; fanEl.style.transform = 'translateY('+(y*0.25)+'px) rotate('+ang+'deg)'; }
+    if (heroVisible && !RM){
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.fillStyle = 'rgba(0,0,0,.09)'; ctx.fillRect(0,0,W,H);
+      ctx.globalCompositeOperation = 'source-over';
+      var boost = 1 + Math.min(Math.abs(vel),60)*0.04;
+      for (var i=0;i<parts.length;i++){
+        var p = parts[i], a = field(p.x,p.y,t), sp = p.s*boost*1.6;
+        var nx = p.x + Math.cos(a)*sp, ny = p.y + Math.sin(a)*sp;
+        ctx.strokeStyle = 'rgba(200,235,255,'+(p.a*Math.sin(Math.PI*p.l/p.max))+')';
+        ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(nx,ny); ctx.stroke();
+        p.x = nx; p.y = ny; p.l++;
+        if (p.l > p.max || p.x < -10 || p.y < -10 || p.y > H+10) spawn(p,false);
+      }
+    }
+    pull();
+    requestAnimationFrame(frame);
+  }
+  size(); initParts();
+  new IntersectionObserver(function(e){ heroVisible = e[0].isIntersecting; }).observe(document.querySelector('.hero'));
+
+  // reveals
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.18, rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('[data-r],#plist,#map').forEach(function(el){ io.observe(el); });
+  document.querySelectorAll('#plist li').forEach(function(li,i){ li.style.transitionDelay = (i*0.06)+'s'; });
+
+  // intro quote word light-up on scroll
+  var q = document.getElementById('quote');
+  var hi = ['dealt','promptly,','professionally,','spares'];
+  q.innerHTML = q.textContent.split(' ').map(function(w){ return '<span class="w'+(hi.indexOf(w.toLowerCase())>-1?' hi':'')+'">'+w+'</span>'; }).join(' ');
+  var words = q.querySelectorAll('.w');
+  function quote(){
+    var r = q.getBoundingClientRect(), vh = window.innerHeight;
+    var p = Math.max(0, Math.min(1, (vh*0.85 - r.top) / (r.height + vh*0.35)));
+    var n = Math.round(p*words.length*1.15);
+    for (var i=0;i<words.length;i++) words[i].classList.toggle('on', i < n || RM);
+  }
+
+  // stacking cards scale back
+  var cards = [].slice.call(document.querySelectorAll('#stack .card'));
+  function stack(){
+    for (var i=0;i<cards.length-1;i++){
+      var nx = cards[i+1].getBoundingClientRect(), vh = window.innerHeight;
+      var p = Math.max(0, Math.min(1, 1 - (nx.top - 120) / (vh*0.8)));
+      cards[i].style.transform = 'scale('+(1 - p*0.06)+')';
+      cards[i].querySelector('.card-dim').style.opacity = (p*0.55).toFixed(3);
+    }
+  }
+
+  // Pull-down signature: temperature drops, frost grows
+  var pullSec = document.getElementById('pull'), fc = document.getElementById('frost'), fx = fc.getContext('2d');
+  var tnum = document.getElementById('tnum'), tname = document.getElementById('tname'), tbar = document.getElementById('tbar'), cold = document.getElementById('cold');
+  var segs = [], FW=0, FH=0, lastP = -1;
+  function rnd(s){ return function(){ s = (s*9301+49297)%233280; return s/233280; }; }
+  function buildFrost(){
+    FW = fc.clientWidth; FH = fc.clientHeight; fc.width = FW*dpr; fc.height = FH*dpr; fx.setTransform(dpr,0,0,dpr,0,0);
+    segs = []; var R = rnd(7), seeds = FW < 700 ? 9 : 16;
+    function grow(x,y,a,len,depth,t){
+      if (depth > 4 || len < 4) return;
+      var x2 = x + Math.cos(a)*len, y2 = y + Math.sin(a)*len;
+      segs.push({x:x,y:y,x2:x2,y2:y2,t:t,w:Math.max(.5,2.2-depth*.45)});
+      var steps = 3;
+      for (var k=1;k<=steps;k++){
+        var f = k/(steps+1), bx = x+(x2-x)*f, by = y+(y2-y)*f, bl = len*(0.45-depth*0.04)*(0.7+R()*0.5);
+        grow(bx,by,a+Math.PI/3,bl,depth+1,t+f*0.12+0.05);
+        grow(bx,by,a-Math.PI/3,bl,depth+1,t+f*0.12+0.05);
+      }
+      grow(x2,y2,a+(R()-.5)*0.3,len*0.7,depth+1,t+0.12);
+    }
+    for (var i=0;i<seeds;i++){
+      var side = i%4, x, y, a, base = Math.min(FW,FH);
+      if (side===0){ x = R()*FW; y = 0; a = Math.PI/2; }
+      else if (side===1){ x = FW; y = R()*FH; a = Math.PI; }
+      else if (side===2){ x = R()*FW; y = FH; a = -Math.PI/2; }
+      else { x = 0; y = R()*FH; a = 0; }
+      grow(x,y,a+(R()-.5)*0.8, base*(0.12+R()*0.1), 0, R()*0.35);
+    }
+    lastP = -1;
+  }
+  var stages = [[16,'Room temperature'],[6,'Chilled'],[0,'Ice'],[-10,'Deep chill'],[-99,'Frozen storage']];
+  function pull(){
+    quote(); stack();
+    var r = pullSec.getBoundingClientRect(), vh = window.innerHeight;
+    if (r.bottom < -50 || r.top > vh + 50) return;
+    var p = RM ? 1 : Math.max(0, Math.min(1, -r.top / (r.height - vh)));
+    if (Math.abs(p - lastP) < 0.002) return;
+    lastP = p;
+    var e = p<.5 ? 2*p*p : 1-Math.pow(-2*p+2,2)/2;
+    var temp = Math.round(21 - e*39);
+    tnum.textContent = temp;
+    for (var i=0;i<stages.length;i++){ if (temp > stages[i][0] || i===stages.length-1){ if (tname.textContent !== stages[i][1]) tname.textContent = stages[i][1]; break; } }
+    tbar.style.transform = 'scaleY('+e.toFixed(3)+')';
+    cold.style.opacity = e.toFixed(3);
+    fx.clearRect(0,0,FW,FH);
+    fx.strokeStyle = 'rgba(220,242,255,.55)'; fx.lineCap = 'round';
+    var lim = e*1.05;
+    for (var j=0;j<segs.length;j++){ var s = segs[j]; if (s.t > lim) continue; var f = Math.min(1,(lim - s.t)/0.08);
+      fx.lineWidth = s.w; fx.beginPath(); fx.moveTo(s.x,s.y); fx.lineTo(s.x+(s.x2-s.x)*f, s.y+(s.y2-s.y)*f); fx.stroke(); }
+  }
+  buildFrost();
+  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){ size(); initParts(); buildFrost(); }, 150); });
+  requestAnimationFrame(frame);
+
+  // contracts accordion
+  document.querySelectorAll('.plan button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var pl = b.parentNode, open = pl.classList.contains('open');
+      document.querySelectorAll('.plan').forEach(function(x){ x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded','false'); });
+      if (!open){ pl.classList.add('open'); b.setAttribute('aria-expanded','true'); }
+    });
+  });
+
+  // form: preview only, sends nothing
+  document.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var s = document.getElementById('sent'); s.classList.remove('show'); void s.offsetWidth; s.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>

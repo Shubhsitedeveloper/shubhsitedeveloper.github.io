@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lydian Stone Brewing Company | Nano Brewery in York Haven &amp; Hanover, PA</title>
+<meta name="description" content="Small-batch, handcrafted, non-pasteurized beer from Keith and Maria Stevenson. Taprooms at 685 York Haven Road, York Haven and 108 E. Chestnut Street, Hanover, Pennsylvania.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Lydian Stone Brewing Company">
+<meta property="og:description" content="Ten years of small-batch beer. Two taprooms: York Haven and downtown Hanover, PA.">
+<meta property="og:image" content="assets/pour.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0b0a'/%3E%3Cpath d='M14 40 C24 30 38 26 52 22' stroke='%23e0ab45' stroke-width='7' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wdth,wght@62..125,400;62..125,500;62..125,600;62..125,700;62..125,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/pour.webp">
+<style>
+:root{
+  --stone:#0c0b0a; --stone-2:#151311; --stone-3:#201d1a; --cream:#f3ead9; --cream-2:#e9dcc3; --paper:#f7f1e5;
+  --ink:#16130f; --ink-2:#5e5447; --muted:#ab9f8c; --line:rgba(243,234,217,.13); --line-l:#ddcfb4;
+  --gold:#dba646; --gold-2:#f4cd78; --gold-3:#a8752212;
+  --gut:20px; --wrap:1240px; --ribbon:32px; --nav:62px; --bar:0px;
+  --ease:cubic-bezier(.16,1,.3,1); --ease-2:cubic-bezier(.65,0,.35,1);
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif; --sans:"Archivo",system-ui,-apple-system,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 10px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--stone);color:var(--cream);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:var(--bar)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:.95;letter-spacing:-.01em;margin:0}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.eyebrow{font:600 .72rem/1 var(--sans);font-stretch:118%;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.ph{display:inline-block;background:#fff3b0;color:#4d3d00;border-radius:5px;padding:.15em .45em;font:700 .62rem/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;vertical-align:middle;white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--gold);color:var(--ink);padding:.7rem 1rem;border-radius:8px;font-weight:700}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--gold-2);outline-offset:3px;border-radius:6px}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:70;background:#000;color:#d8ccb6;font-size:.74rem;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 12px;line-height:1.2;border-bottom:1px solid #2a251f}
+.ribbon a{color:var(--gold-2);font-weight:600;text-decoration:none}
+.ribbon a:hover{text-decoration:underline}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:60;height:var(--nav);transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(12,11,10,.82);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-color:var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{font:400 1.45rem/1 var(--serif);letter-spacing:.01em}
+.brand small{display:block;font:600 .56rem/1 var(--sans);font-stretch:125%;letter-spacing:.3em;color:var(--muted);margin-top:3px}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{text-decoration:none;font-size:.88rem;font-weight:500;padding:12px 12px;border-radius:999px;position:relative;color:#e6dbc6}
+.nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:48px;padding:0 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;transition:transform .25s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn-gold{background:linear-gradient(180deg,var(--gold-2),var(--gold));color:#1d1406;box-shadow:0 10px 30px -10px rgba(219,166,70,.7),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-ghost{background:rgba(243,234,217,.06);color:var(--cream);box-shadow:inset 0 0 0 1px rgba(243,234,217,.28)}
+.btn-ghost:hover{background:rgba(243,234,217,.12)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn svg{width:18px;height:18px}
+.nav .btn{min-height:44px;padding:0 1.1rem;font-size:.86rem}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.14);opacity:0;transition:transform 2.6s var(--ease),opacity 1.2s ease}
+.loaded .hero-media img{transform:scale(1.02);opacity:1}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(12,11,10,.55) 0%,rgba(12,11,10,.1) 30%,rgba(12,11,10,.55) 62%,var(--stone) 100%),
+  radial-gradient(120% 80% at 0% 100%,rgba(12,11,10,.92),transparent 60%)}
+.hero .wrap{width:100%;padding-top:calc(var(--ribbon) + var(--nav) + 40px);padding-bottom:clamp(48px,9vh,96px)}
+.hero .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.hero .eyebrow{line-height:1.6}
+.hero .eyebrow i{display:block;flex:none;width:34px;height:1px;background:var(--gold)}
+.fizz{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.fizz i{position:absolute;bottom:-12px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff8e0,rgba(244,205,120,.55) 45%,rgba(244,205,120,0) 72%);opacity:0;animation:fizz var(--d) linear var(--dl) infinite}
+@keyframes fizz{0%{transform:translate3d(0,0,0);opacity:0}12%{opacity:.9}100%{transform:translate3d(var(--w),-92svh,0);opacity:0}}
+.hero h1{font-size:min(clamp(3.4rem,13.4vw,9.6rem),15.5vh);max-width:11ch;line-height:.9}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);transition:transform 1.25s var(--ease)}
+.hero h1 em{font-style:italic;color:var(--gold-2);position:relative;display:inline-block}
+.loaded .hero h1 .ln>span{transform:none}
+.loaded .hero h1 .ln:nth-child(2)>span{transition-delay:.12s}
+.loaded .hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
+/* touchstone streak wipe */
+.streak{position:absolute;left:-4%;right:-6%;bottom:-.02em;height:.32em;overflow:hidden;z-index:-1;transform:translateX(-101%);transition:transform 1.1s var(--ease-2) 1.05s}
+.streak svg{width:100%;height:100%;display:block;transform:translateX(101%);transition:transform 1.1s var(--ease-2) 1.05s}
+.loaded .streak,.loaded .streak svg{transform:none}
+.hero-sub{max-width:34rem;margin-top:26px;font-size:clamp(1rem,1.3vw,1.14rem);color:#ddd1bb;opacity:0;transform:translateY(16px);transition:opacity 1s ease .7s,transform 1s var(--ease) .7s}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;transform:translateY(16px);transition:opacity 1s ease .85s,transform 1s var(--ease) .85s}
+.loaded .hero-sub,.loaded .hero-cta{opacity:1;transform:none}
+.hero-facts{display:flex;gap:0;margin-top:clamp(26px,4.5vh,44px);border-top:1px solid var(--line);opacity:0;transition:opacity 1s ease 1.2s}
+.loaded .hero-facts{opacity:1}
+.hero-facts div{flex:1;padding:18px 18px 0 0}
+.hero-facts div+div{padding-left:18px;border-left:1px solid var(--line)}
+.hero-facts b{display:block;font:400 clamp(2rem,4.2vw,3.2rem)/1 var(--serif);color:var(--cream)}
+.hero-facts span{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.scroll-cue{position:absolute;right:var(--gut);bottom:40px;writing-mode:vertical-rl;font:600 .66rem/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:none;align-items:center;gap:12px}
+.scroll-cue::after{content:"";width:1px;height:60px;background:linear-gradient(var(--gold),transparent);animation:cue 2.2s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+
+/* reveals */
+[data-rv]{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform 1.1s var(--ease)}
+[data-rv].in{opacity:1;transform:none}
+[data-rv="2"]{transition-delay:.12s}[data-rv="3"]{transition-delay:.24s}
+.mask-img{overflow:hidden;border-radius:4px}
+.mask-img img{transform:scale(1.18);transition:transform 1.6s var(--ease)}
+.mask-img.in img{transform:scale(1)}
+
+/* touchstone signature */
+.touch{position:relative;height:340vh;background:radial-gradient(90% 60% at 50% 40%,#1b1815,var(--stone) 70%)}
+.touch-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;max-width:var(--wrap);margin:0 auto;padding:calc(var(--ribbon) + var(--nav)) var(--gut) 20px;gap:40px}
+.touch-copy{position:relative;min-height:340px}
+.chap{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .8s var(--ease)}
+.chap.on{opacity:1;transform:none}
+.chap h2{font-size:clamp(2.5rem,5.4vw,4.6rem);margin:16px 0 20px}
+.chap h2 em{color:var(--gold-2)}
+.chap p{color:#cfc3ad;max-width:30rem;font-size:1.04rem}
+.touch-meter{position:absolute;left:0;bottom:-40px;display:flex;gap:8px}
+.touch-meter i{width:34px;height:3px;background:var(--line);position:relative;overflow:hidden;border-radius:2px}
+.touch-meter i b{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left}
+.touch-vis{position:relative;height:min(74svh,620px);display:grid;place-items:center}
+.touch-vis svg{width:100%;height:100%;overflow:visible}
+#stoneG,#glassG{transform-box:fill-box;transform-origin:center}
+.bub{animation:bub 2.6s linear infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:0}15%{opacity:.85}100%{transform:translateY(-330px);opacity:0}}
+
+/* story */
+.story{padding:clamp(90px,14vh,160px) 0}
+.story-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(30px,6vw,90px);align-items:start}
+.story h2{font-size:clamp(2.6rem,6vw,5.2rem);margin:18px 0 26px}
+.story h2 em{color:var(--gold-2)}
+.story .lede{font-size:1.1rem;color:#d7ccb6;max-width:32rem}
+.quote{margin:40px 0 0;padding:26px 0 0;border-top:1px solid var(--line)}
+.quote p{font:italic 400 clamp(1.5rem,2.6vw,2.1rem)/1.2 var(--serif);color:var(--cream)}
+.quote cite{display:block;margin-top:14px;font:600 .76rem/1.4 var(--sans);font-style:normal;color:var(--muted);letter-spacing:.06em}
+.timeline{position:relative;padding-left:34px}
+.timeline .rail{position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.timeline .rail b{position:absolute;inset:0;background:linear-gradient(var(--gold-2),var(--gold));transform:scaleY(0);transform-origin:top}
+.tl{position:relative;padding:0 0 38px}
+.tl:last-child{padding-bottom:0}
+.tl::before{content:"";position:absolute;left:-34px;top:10px;width:13px;height:13px;border-radius:50%;background:var(--stone);box-shadow:inset 0 0 0 1px var(--muted);transition:background .4s,box-shadow .4s,transform .4s var(--ease)}
+.tl.lit::before{background:var(--gold);box-shadow:0 0 0 6px rgba(219,166,70,.16);transform:scale(1.1)}
+.tl .yr{font:400 clamp(2.2rem,4vw,3.2rem)/1 var(--serif);color:var(--muted);transition:color .4s}
+.tl.lit .yr{color:var(--gold-2)}
+.tl h3{font:700 1.02rem/1.3 var(--sans);margin:8px 0 6px}
+.tl p{color:#bfb39d;font-size:.96rem;max-width:30rem}
+.story-photo{margin-top:34px;aspect-ratio:16/10}
+.story-photo img{width:100%;height:100%;object-fit:cover}
+
+/* taps */
+.taps{padding:clamp(90px,14vh,150px) 0;background:var(--stone-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.taps-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.taps-head h2{font-size:clamp(2.6rem,6vw,5.2rem);margin-top:16px}
+.taps-head p{max-width:24rem;color:#c8bca6}
+.taps-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,56px);align-items:stretch}
+.taps-photo{position:relative;min-height:420px}
+.taps-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.taps-photo .tag{position:absolute;left:18px;bottom:18px;background:rgba(12,11,10,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:14px 16px;border-radius:12px;box-shadow:inset 0 0 0 1px var(--line)}
+.taps-photo .tag b{font:400 2.4rem/1 var(--serif);color:var(--gold-2);display:block}
+.taps-photo .tag span{font-size:.8rem;color:#d4c8b2}
+.board{background:#0f0e0c;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line),0 40px 80px -40px #000;padding:clamp(18px,3vw,30px)}
+.board-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px dashed rgba(243,234,217,.18);margin-bottom:6px}
+.board-top b{font:700 .74rem/1 var(--sans);font-stretch:120%;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.tap{display:grid;grid-template-columns:30px 26px 1fr auto;align-items:center;gap:14px;padding:12px 2px;border-bottom:1px solid rgba(243,234,217,.07);opacity:0;transform:translateX(-18px);transition:opacity .6s ease,transform .8s var(--ease)}
+.board.in .tap{opacity:1;transform:none}
+.tap:last-child{border-bottom:0}
+.tap .n{font:600 .74rem/1 var(--sans);color:#776d5f;font-variant-numeric:tabular-nums}
+.tap .sw{width:22px;height:22px;border-radius:50%;background:var(--c);box-shadow:inset 0 -4px 6px rgba(0,0,0,.35),inset 0 3px 0 rgba(255,255,255,.55);position:relative;overflow:hidden}
+.tap .nm{font-weight:600;font-size:.98rem}
+.tap .st{font-size:.8rem;color:#988d7c}
+.tap .fill{width:64px;height:4px;border-radius:2px;background:rgba(243,234,217,.08);overflow:hidden}
+.tap .fill i{display:block;height:100%;background:var(--c);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease)}
+.board.in .tap .fill i{transform:scaleX(var(--f))}
+.board-foot{margin-top:16px;font-size:.8rem;color:#8f8473}
+
+/* taprooms */
+.rooms{background:var(--paper);color:var(--ink);padding:clamp(90px,14vh,150px) 0}
+.rooms .eyebrow{color:#9a6a17}
+.rooms h2{font-size:clamp(2.6rem,6vw,5.2rem);margin:16px 0 34px;max-width:14ch}
+.switch{display:inline-flex;padding:5px;background:#ebe1cd;border-radius:999px;position:relative;margin-bottom:34px}
+.switch button{position:relative;z-index:1;border:0;background:none;min-height:46px;padding:0 1.3rem;border-radius:999px;font-weight:700;font-size:.92rem;cursor:pointer;color:#6b5f4e;transition:color .3s}
+.switch button[aria-selected="true"]{color:var(--cream)}
+.switch .pill{position:absolute;top:5px;bottom:5px;left:5px;border-radius:999px;background:var(--ink);transition:transform .5s var(--ease),width .5s var(--ease)}
+.room{display:none;grid-template-columns:7fr 5fr;gap:clamp(24px,4vw,60px);align-items:stretch}
+.room.on{display:grid;animation:roomIn .8s var(--ease)}
+@keyframes roomIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.room-photo{position:relative;min-height:440px;border-radius:6px;overflow:hidden}
+.room-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.room-photo:hover img{transform:scale(1.03)}
+.room-photo .big{position:absolute;left:20px;bottom:14px;font:400 clamp(3rem,7vw,6rem)/.9 var(--serif);color:var(--cream);text-shadow:0 8px 40px rgba(0,0,0,.5)}
+.room-info{display:flex;flex-direction:column;gap:22px}
+.room-info h3{font-size:clamp(2rem,3.4vw,2.8rem)}
+.addr{font-size:1.08rem;line-height:1.5}
+.addr small{display:block;color:var(--ink-2);font-size:.88rem;margin-top:4px}
+.hours{width:100%;border-collapse:collapse;font-size:.96rem}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line-l)}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.hours tr.off td:last-child{color:#a0937e;font-weight:500}
+.hours-cap{display:flex;align-items:center;gap:10px;font:700 .72rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2)}
+.room-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+
+/* craft band */
+.craft{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.craft-bg{position:absolute;inset:-12% 0;z-index:-2}
+.craft-bg img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.craft::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,11,10,.94) 0%,rgba(12,11,10,.72) 45%,rgba(12,11,10,.25) 100%)}
+.craft h2{font-size:clamp(2.8rem,7vw,6.4rem);max-width:12ch;margin:18px 0 34px}
+.craft h2 em{color:var(--gold-2)}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);max-width:860px;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.pillars div{background:rgba(12,11,10,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:22px 20px}
+.pillars b{display:block;font:400 1.6rem/1.1 var(--serif);color:var(--gold-2);margin-bottom:6px}
+.pillars span{font-size:.9rem;color:#cbbfa9}
+
+/* community + contact */
+.community{padding:clamp(90px,14vh,150px) 0}
+.comm-grid{display:grid;grid-template-columns:6fr 5fr;gap:clamp(30px,5vw,80px);align-items:start}
+.comm-photo{aspect-ratio:4/3.3}
+.comm-photo img{width:100%;height:100%;object-fit:cover}
+.community h2{font-size:clamp(2.6rem,6vw,5rem);margin:16px 0 22px}
+.community h2 em{color:var(--gold-2)}
+.community .lede{color:#cfc3ad;max-width:32rem;margin-bottom:30px}
+form{display:grid;gap:14px;background:var(--stone-2);padding:clamp(20px,3vw,30px);border-radius:16px;box-shadow:inset 0 0 0 1px var(--line)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:.8rem;font-weight:600;color:#cdbfa7;letter-spacing:.02em}
+input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:10px;border:1px solid rgba(243,234,217,.18);background:#0f0e0c;color:var(--cream);font-size:16px;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(219,166,70,.2)}
+.form-note{display:none;padding:14px 16px;border-radius:10px;background:rgba(219,166,70,.12);color:var(--gold-2);font-weight:600;font-size:.94rem;box-shadow:inset 0 0 0 1px rgba(219,166,70,.4)}
+.form-note.show{display:block;animation:roomIn .6s var(--ease)}
+.mail-line{margin-top:18px;font-size:.92rem;color:#bdb19b}
+.mail-line a{color:var(--gold-2);font-weight:600}
+
+/* close */
+.close{position:relative;padding:clamp(100px,18vh,180px) 0 clamp(80px,12vh,120px);text-align:center;overflow:hidden;border-top:1px solid var(--line)}
+.close .big{max-width:none;margin:0;font:400 clamp(4rem,15vw,13rem)/.85 var(--serif);letter-spacing:-.02em;color:var(--cream)}
+.close .big em{color:var(--gold-2)}
+.close p{color:#c4b8a2;max-width:30rem;margin:26px auto 30px}
+.close .row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:34px 0 40px;font-size:.84rem;color:#8f8473}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#cdbfa7}
+
+/* mobile action bar */
+.abar{display:none}
+
+@media (max-width:900px){
+  :root{--bar:76px;--nav:58px}
+  .nav-links{display:none}
+  .hero{align-items:flex-end}
+  .hero h1{font-size:clamp(3.2rem,17vw,5.8rem)}
+  .hero-cta .btn{flex:1 1 auto}
+  .hero-facts b{font-size:2rem}
+  .hero-facts span{font-size:.72rem;line-height:1.35;display:block;margin-top:4px}
+  .hero-facts div{padding-right:12px}.hero-facts div+div{padding-left:12px}
+  .nav .btn{padding:0 .9rem;font-size:.8rem}
+  :root{--ribbon:38px}
+  .touch{height:320vh}
+  .touch-stage{grid-template-columns:1fr;grid-template-rows:1fr auto;gap:8px;padding-bottom:calc(var(--bar) + 18px)}
+  .touch-vis{height:auto;min-height:0;align-self:stretch}
+  .touch-copy{min-height:238px}
+  .chap h2{font-size:2.3rem;margin:10px 0 12px}
+  .chap p{font-size:.95rem}
+  .touch-meter{bottom:-20px}
+  .story-grid,.taps-grid,.room,.room.on,.comm-grid{grid-template-columns:1fr}
+  .taps-photo{min-height:300px}
+  .room-photo{min-height:300px}
+  .pillars{grid-template-columns:1fr}
+  .f2{grid-template-columns:1fr}
+  .switch{display:flex}
+  .switch button{flex:1;padding:0 .6rem}
+  .abar{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:65;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(12,11,10,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .5s var(--ease)}
+  .abar.show{transform:none}
+  .abar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:12px;text-decoration:none;font-weight:700;font-size:.88rem;background:rgba(243,234,217,.07);box-shadow:inset 0 0 0 1px var(--line)}
+  .abar a.pri{background:linear-gradient(180deg,var(--gold-2),var(--gold));color:#1d1406;box-shadow:none}
+  .abar svg{width:18px;height:18px}
+  footer{padding-bottom:calc(40px + var(--bar))}
+  .ribbon{font-size:.68rem}
+}
+@media (min-width:901px){ .scroll-cue{display:flex} }
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  .touch{height:auto}
+  .touch-stage{position:relative;height:auto;min-height:100svh}
+  .chap{position:relative;opacity:1;transform:none;margin-bottom:28px}
+  .touch-copy{min-height:0}
+  .touch-vis{height:46svh}
+  .touch-meter{display:none}
+  .bub{display:none}
+  .fizz{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" role="note"><p>Concept preview made for Lydian Stone Brewing Company by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</p></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Lydian Stone Brewing Company, back to top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 24c0-9 7-17 16-17 7 0 12 5 12 12 0 9-8 15-17 15-6 0-11-4-11-10z" fill="#1f1c19" stroke="#3a342d"/><path d="M10 25c6-4 13-7 21-9" stroke="url(#bg1)" stroke-width="3.4" stroke-linecap="round" fill="none"/><defs><linearGradient id="bg1" x1="0" x2="1"><stop offset="0" stop-color="#a87522"/><stop offset=".6" stop-color="#f4cd78"/><stop offset="1" stop-color="#dba646"/></linearGradient></defs></svg>
+      <span><b>Lydian Stone</b><small>BREWING COMPANY</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#touchstone">The name</a>
+      <a href="#story">Ten years</a>
+      <a href="#taps">On tap</a>
+      <a href="#taprooms">Taprooms</a>
+      <a href="#events">Events</a>
+    </nav>
+    <a class="btn btn-gold" href="#taprooms">Visit a taproom</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-media"><img src="assets/pour.webp" alt="A pint of golden beer being poured from a tap" width="1400" height="933" fetchpriority="high"></div>
+  <div class="wrap">
+    <p class="eyebrow"><i></i>Nano brewery &middot; York Haven &amp; Hanover, PA</p>
+    <h1>
+      <span class="ln"><span>Small-batch</span></span>
+      <span class="ln"><span>beer, true</span></span>
+      <span class="ln"><span>as <em>gold.<span class="streak" aria-hidden="true"><svg viewBox="0 0 400 40" preserveAspectRatio="none"><defs><linearGradient id="hs" x1="0" x2="1"><stop offset="0" stop-color="#8a5f1c" stop-opacity="0"/><stop offset=".15" stop-color="#c38a2e"/><stop offset=".55" stop-color="#f4cd78"/><stop offset="1" stop-color="#dba646" stop-opacity=".3"/></linearGradient></defs><path d="M2 26 C60 18 120 30 190 20 S320 12 398 16 L396 30 C330 26 260 34 190 32 S70 36 4 34Z" fill="url(#hs)"/></svg></span></em></span></span>
+    </h1>
+    <p class="hero-sub">Handcrafted, non-pasteurized beer brewed the traditional way by Keith and Maria Stevenson. Pull up a stool at the brewery in York Haven or upstairs in downtown Hanover.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#taprooms">Find a taproom
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="#taps">See what&rsquo;s on tap</a>
+    </div>
+    <div class="hero-facts">
+      <div><b>10</b><span>years brewing, since 2016</span></div>
+      <div><b>2</b><span>taprooms in Pennsylvania</span></div>
+      <div><b>12</b><span>taps pouring</span></div>
+    </div>
+  </div>
+  <div class="fizz" id="fizz" aria-hidden="true"></div>
+  <div class="scroll-cue" aria-hidden="true">Scroll</div>
+</section>
+
+<!-- SIGNATURE: THE TOUCHSTONE -->
+<section class="touch" id="touchstone" aria-label="Why Lydian Stone">
+  <div class="touch-stage">
+    <div class="touch-vis" aria-hidden="true">
+      <svg viewBox="0 0 500 520" id="tsvg">
+        <defs>
+          <radialGradient id="stoneFill" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#3a3631"/><stop offset=".45" stop-color="#1c1a17"/><stop offset="1" stop-color="#070706"/></radialGradient>
+          <linearGradient id="gold" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7d5418"/><stop offset=".3" stop-color="#d29a3a"/><stop offset=".6" stop-color="#ffe09a"/><stop offset=".8" stop-color="#e0ac4c"/><stop offset="1" stop-color="#9c6b22"/></linearGradient>
+          <linearGradient id="beer" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6c45a"/><stop offset=".5" stop-color="#e09a2a"/><stop offset="1" stop-color="#a5601a"/></linearGradient>
+          <linearGradient id="glassSheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".18" stop-color="#fff" stop-opacity=".04"/><stop offset=".8" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+          <clipPath id="streakClip"><rect id="streakRect" x="60" y="150" width="380" height="200" transform="scale(0 1)"/></clipPath>
+          <clipPath id="glassClip"><path d="M168 132 L332 132 L318 452 Q316 466 302 466 L198 466 Q184 466 182 452 Z"/></clipPath>
+          <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+        <g id="stoneG">
+          <path id="stonePath" d="M70 300 C52 220 96 128 196 104 C292 82 410 120 438 214 C462 296 420 392 320 418 C226 442 96 404 70 300Z" fill="url(#stoneFill)" stroke="#2c2824" stroke-width="1.5"/>
+          <g id="speckle" opacity=".55"></g>
+          <path d="M120 170 C160 130 240 112 300 124" stroke="#fff" stroke-opacity=".07" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <g clip-path="url(#streakClip)">
+            <path id="streakGlow" fill="#f2c062" opacity=".55" filter="url(#glow)"/>
+            <path id="streakPath" fill="url(#gold)"/>
+          </g>
+        </g>
+        <g id="glassG" opacity="0">
+          <ellipse cx="250" cy="472" rx="96" ry="9" fill="#000" opacity=".5"/>
+          <g clip-path="url(#glassClip)">
+            <g id="liquid" transform="translate(0 340)">
+              <rect x="150" y="126" width="200" height="360" fill="url(#beer)"/>
+              <g id="bubbles" fill="#fff6d8"></g>
+              <g id="foam" opacity="0">
+                <rect x="150" y="96" width="200" height="34" fill="#f8efdc"/>
+                <circle cx="176" cy="128" r="12" fill="#f8efdc"/><circle cx="204" cy="132" r="9" fill="#efe2c6"/><circle cx="236" cy="130" r="13" fill="#f8efdc"/><circle cx="270" cy="133" r="10" fill="#efe2c6"/><circle cx="302" cy="129" r="12" fill="#f8efdc"/><circle cx="326" cy="132" r="8" fill="#efe2c6"/>
+              </g>
+            </g>
+            <rect x="150" y="126" width="200" height="350" fill="url(#glassSheen)"/>
+          </g>
+          <path d="M168 132 L332 132 L318 452 Q316 466 302 466 L198 466 Q184 466 182 452 Z" fill="none" stroke="#f3ead9" stroke-opacity=".55" stroke-width="2.5"/>
+          <path d="M180 150 L192 440" stroke="#fff" stroke-opacity=".25" stroke-width="5" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+    <div class="touch-copy">
+      <div class="chap on" data-chap="0">
+        <p class="eyebrow">Why the name</p>
+        <h2>A black stone that <em>tells the truth.</em></h2>
+        <p>A lydian stone is the original touchstone: a hard, black stone used to test the quality and purity of gold and silver. Draw the metal across it, and the streak shows what it is worth.</p>
+      </div>
+      <div class="chap" data-chap="1">
+        <p class="eyebrow">The benchmark</p>
+        <h2>Every batch held to <em>the mark.</em></h2>
+        <p>Over time the word came to mean a benchmark of excellence and genuineness. At Lydian Stone that is the whole idea: small batches, quality ingredients, brewing methods that have stood the test of time.</p>
+      </div>
+      <div class="chap" data-chap="2">
+        <p class="eyebrow">In the glass</p>
+        <h2>Non-pasteurized, for <em>fuller flavor.</em></h2>
+        <p>Each batch is handcrafted and left non-pasteurized, so what reaches your glass tastes the way it did in the tank. Come and run your own test at the bar.</p>
+      </div>
+      <div class="touch-meter" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY / TEN YEARS -->
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div>
+      <p class="eyebrow" data-rv>2016 &ndash; 2026</p>
+      <h2 data-rv>Ten years from a <em>homebrew contest.</em></h2>
+      <p class="lede" data-rv="2">Keith started brewing in 2001 and taught Maria, a baker, who found it felt a lot like baking. Homebrew contests with friends turned into a simple question: why not? Ten years later, the brewery pours in two towns.</p>
+      <blockquote class="quote" data-rv="3">
+        <p>&ldquo;We&rsquo;ve never looked at downtown businesses as competition; to us they&rsquo;re neighbors supporting neighbors.&rdquo;</p>
+        <cite>Keith &amp; Maria Stevenson, owners &middot; via Main Street Hanover, June 2026</cite>
+      </blockquote>
+    </div>
+    <div>
+      <div class="timeline" id="timeline">
+        <span class="rail"><b></b></span>
+        <div class="tl"><div class="yr">2001</div><h3>The first batch</h3><p>Keith starts brewing. He later teaches Maria, and homebrew contests with friends follow.</p></div>
+        <div class="tl"><div class="yr">2016</div><h3>Touchstone Brewery opens</h3><p>The business is founded as Touchstone Brewery, LLC. Its original home: York Haven Road, York Haven, Pennsylvania.</p></div>
+        <div class="tl"><div class="yr">2025</div><h3>A second taproom in Hanover</h3><p>Lydian Stone opens upstairs at Greer&rsquo;s Burger Garage on E. Chestnut Street, downtown Hanover.</p></div>
+        <div class="tl"><div class="yr">2026</div><h3>Ten years, still small-batch</h3><p>A decade of beer, fundraisers and neighbors, with the same handcrafted approach as day one.</p></div>
+      </div>
+      <div class="story-photo mask-img" data-rv><img src="assets/pint.webp" alt="A pint of amber beer on a wooden bar" width="1400" height="788" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ON TAP -->
+<section class="taps" id="taps">
+  <div class="wrap">
+    <div class="taps-head">
+      <div>
+        <p class="eyebrow" data-rv>On tap now</p>
+        <h2 data-rv>Twelve taps, <em style="color:var(--gold-2)">one board.</em></h2>
+      </div>
+      <p data-rv="2">The tap list lives right here, updated from a phone the moment a keg changes, so nobody has to go hunting for what&rsquo;s pouring.</p>
+    </div>
+    <div class="taps-grid">
+      <div class="taps-photo mask-img" data-rv><img src="assets/flight.webp" alt="A flight of craft beers in different colors on a wooden paddle" width="1400" height="1050" loading="lazy">
+        <div class="tag"><b>12</b><span>taps</span></div></div>
+      <div class="board" id="board">
+        <div class="board-top"><b>Tap list</b><span class="ph">Sample list</span></div>
+        <div id="tapRows"></div>
+        <p class="board-foot">Beer names and styles above are sample content for this preview.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TAPROOMS -->
+<section class="rooms" id="taprooms">
+  <div class="wrap">
+    <p class="eyebrow" data-rv>Two taprooms</p>
+    <h2 data-rv>Pick your stool: brewery or <em>downtown.</em></h2>
+    <div class="switch" role="tablist" aria-label="Choose a taproom" data-rv="2">
+      <span class="pill" aria-hidden="true"></span>
+      <button role="tab" id="t-yh" aria-controls="p-yh" aria-selected="true">York Haven</button>
+      <button role="tab" id="t-hn" aria-controls="p-hn" aria-selected="false" tabindex="-1">Hanover</button>
+    </div>
+    <div class="room on" id="p-yh" role="tabpanel" aria-labelledby="t-yh">
+      <div class="room-photo"><img src="assets/taps.webp" alt="Beer being poured from a row of taps" width="1400" height="933" loading="lazy"><span class="big">York Haven</span></div>
+      <div class="room-info">
+        <h3>The brewery taproom</h3>
+        <p class="addr">685 York Haven Road<br>York Haven, PA<small>The original Lydian Stone location.</small></p>
+        <div>
+          <p class="hours-cap">Hours <span class="ph">Sample</span></p>
+          <table class="hours"><tbody>
+            <tr class="off"><td>Mon &ndash; Tue</td><td>Closed</td></tr>
+            <tr><td>Wed &ndash; Thu</td><td>4 &ndash; 9 pm</td></tr>
+            <tr><td>Fri</td><td>4 &ndash; 10 pm</td></tr>
+            <tr><td>Sat</td><td>12 &ndash; 10 pm</td></tr>
+            <tr><td>Sun</td><td>12 &ndash; 6 pm</td></tr>
+          </tbody></table>
+        </div>
+        <div class="room-actions">
+          <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=685+York+Haven+Road+York+Haven+PA" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn-line" href="mailto:info@lydianstonebrewing.com">Email the brewery</a>
+        </div>
+      </div>
+    </div>
+    <div class="room" id="p-hn" role="tabpanel" aria-labelledby="t-hn" hidden>
+      <div class="room-photo"><img src="assets/bar.webp" alt="A cosy bar with wooden stools and a chalkboard menu" width="1400" height="1050" loading="lazy"><span class="big">Hanover</span></div>
+      <div class="room-info">
+        <h3>Upstairs, downtown</h3>
+        <p class="addr">108 E. Chestnut Street<br>Hanover, PA<small>Second floor of Greer&rsquo;s Burger Garage. Celebrated its first year in spring 2026.</small></p>
+        <div>
+          <p class="hours-cap">Hours</p>
+          <table class="hours"><tbody>
+            <tr class="off"><td>Mon &ndash; Tue</td><td>Closed</td></tr>
+            <tr><td>Wed &ndash; Thu</td><td>11 am &ndash; 8 pm</td></tr>
+            <tr><td>Fri &ndash; Sat</td><td>11 am &ndash; 9 pm</td></tr>
+            <tr><td>Sun</td><td>11 am &ndash; 8 pm</td></tr>
+          </tbody></table>
+        </div>
+        <div class="room-actions">
+          <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=108+E+Chestnut+Street+Hanover+PA" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn-line" href="mailto:info@lydianstonebrewing.com">Email the brewery</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRAFT BAND -->
+<section class="craft" aria-label="How it is brewed">
+  <div class="craft-bg"><img id="craftImg" src="assets/foam.webp" alt="" width="1400" height="933" loading="lazy"></div>
+  <div class="wrap">
+    <p class="eyebrow" data-rv>The way it&rsquo;s brewed</p>
+    <h2 data-rv>Think smarter, <em>not harder.</em></h2>
+    <div class="pillars" data-rv="2">
+      <div><b>Small batch</b><span>Handcrafted beer, brewed in small runs.</span></div>
+      <div><b>Traditional</b><span>Brewing methods that have stood the test of time, and quality ingredients.</span></div>
+      <div><b>Unpasteurized</b><span>Every batch is non-pasteurized for fuller, fresher flavor.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY / EVENTS -->
+<section class="community" id="events">
+  <div class="wrap comm-grid">
+    <div>
+      <div class="comm-photo mask-img" data-rv><img src="assets/cheers.webp" alt="A group of friends toasting with pints" width="1400" height="933" loading="lazy"></div>
+    </div>
+    <div>
+      <p class="eyebrow" data-rv>Fundraisers &amp; get-togethers</p>
+      <h2 data-rv>Raise a glass for <em>a good cause.</em></h2>
+      <p class="lede" data-rv="2">Helping the community through fundraisers has been one of the highlights of the last ten years. Planning one, or a get-together of your own? Tell Keith and Maria about it.</p>
+      <form id="eventForm" novalidate data-rv="3">
+        <div class="f2">
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="f2">
+          <label>Taproom<select name="room"><option>York Haven</option><option>Hanover</option><option>Either</option></select></label>
+          <label>Rough date<input name="date" type="date"></label>
+        </div>
+        <label>What are you planning?<textarea name="msg" placeholder="A fundraiser for our team, about 30 people..."></textarea></label>
+        <button class="btn btn-gold" type="submit">Send the details</button>
+        <p class="form-note" id="formNote" role="status">This is a preview. On the live site this goes straight to your inbox.</p>
+      </form>
+      <p class="mail-line">Prefer email? <a href="mailto:info@lydianstonebrewing.com">info@lydianstonebrewing.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close">
+  <div class="wrap">
+    <p class="big" data-rv>Ten years <em>in.</em></p>
+    <p data-rv="2">Here&rsquo;s to the next ten. Find a stool in York Haven or Hanover and see what&rsquo;s pouring.</p>
+    <div class="row" data-rv="3">
+      <a class="btn btn-gold" href="#taprooms">Plan a visit</a>
+      <a class="btn btn-ghost" href="mailto:info@lydianstonebrewing.com">Email the brewery</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Lydian Stone Brewing Company &middot; York Haven &amp; Hanover, Pennsylvania</span>
+    <span>Photos: Unsplash &middot; Concept by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a></span>
+  </div>
+</footer>
+
+<nav class="abar" id="abar" aria-label="Quick actions">
+  <a href="mailto:info@lydianstonebrewing.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+  <a href="#taps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12l-1.5 17a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1z"/><path d="M6.5 8h11"/></svg>On tap</a>
+  <a class="pri" href="#taprooms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Visit</a>
+</nav>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ document.body.classList.add('loaded'); }); });
+
+  /* nav + action bar */
+  var nav = document.getElementById('nav'), abar = document.getElementById('abar');
+
+  /* reveals */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{rootMargin:'0px 0px -12% 0px',threshold:.08});
+  document.querySelectorAll('[data-rv],.mask-img,.board').forEach(function(el){ reduce ? el.classList.add('in') : io.observe(el); });
+
+  /* hero fizz: rising gold bubbles */
+  (function(){ if(reduce) return; var f=document.getElementById('fizz'), h='';
+    for(var i=0;i<22;i++){ var s=(3+Math.random()*7).toFixed(1); h+='<i style="--x:'+(Math.random()*100).toFixed(1)+'%;--s:'+s+'px;--d:'+(5+Math.random()*6).toFixed(2)+'s;--dl:-'+(Math.random()*9).toFixed(2)+'s;--w:'+((Math.random()-.5)*40).toFixed(0)+'px"></i>'; }
+    f.innerHTML=h; })();
+
+  /* tap board (sample content) */
+  var taps = [
+    ['House Pale Ale','Pale ale','#e8a640',.86],['Touchstone Lager','Lager','#f2cf5c',.62],['Black Stone Stout','Stout','#2a160c',.74],
+    ['York County Amber','Amber ale','#b7621f',.45],['Hazy IPA','New England IPA','#f0b94a',.93],['Gold Streak Blonde','Blonde ale','#f6d978',.38],
+    ['Porter','Robust porter','#3d1f12',.57],['Wheat Ale','American wheat','#f3d06a',.8],['Red Ale','Irish red','#9a3d1c',.29],
+    ['Double IPA','Imperial IPA','#e39b32',.66],['Brown Ale','English brown','#6b3518',.51],['Seasonal Tap','Rotating','#c9822b',.95]
+  ];
+  var rows = document.getElementById('tapRows');
+  rows.innerHTML = taps.map(function(t,i){
+    return '<div class="tap" style="--c:'+t[2]+';--f:'+t[3]+';transition-delay:'+(i*55)+'ms"><span class="n">'+(i<9?'0':'')+(i+1)+'</span><span class="sw"></span><span><span class="nm">'+t[0]+'</span><br><span class="st">'+t[1]+'</span></span><span class="fill" aria-hidden="true"><i style="transition-delay:'+(300+i*55)+'ms"></i></span></div>';
+  }).join('');
+
+  /* taproom switcher */
+  var tabs = [].slice.call(document.querySelectorAll('.switch [role=tab]')), pill = document.querySelector('.switch .pill');
+  function placePill(btn){ pill.style.width = btn.offsetWidth+'px'; pill.style.transform = 'translateX('+(btn.offsetLeft-5)+'px)'; }
+  function select(btn){
+    tabs.forEach(function(b){
+      var on = b===btn, p = document.getElementById(b.getAttribute('aria-controls'));
+      b.setAttribute('aria-selected',on); b.tabIndex = on?0:-1;
+      p.hidden = !on; p.classList.toggle('on',on);
+    });
+    placePill(btn);
+  }
+  tabs.forEach(function(b,i){
+    b.addEventListener('click',function(){ select(b); });
+    b.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ var n = tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length]; select(n); n.focus(); }
+    });
+  });
+  placePill(tabs[0]);
+  window.addEventListener('resize',function(){ placePill(tabs.filter(function(b){return b.getAttribute('aria-selected')==='true';})[0]); });
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(function(){ placePill(tabs.filter(function(b){return b.getAttribute('aria-selected')==='true';})[0]); }); }
+
+  /* form: preview only, never sends */
+  var form = document.getElementById('eventForm');
+  form.addEventListener('submit',function(e){ e.preventDefault(); document.getElementById('formNote').classList.add('show'); });
+
+  /* ---------- touchstone signature ---------- */
+  var NS='http://www.w3.org/2000/svg';
+  // rough gold streak shape
+  (function(){
+    var top=[], bot=[], n=40, x0=88, x1=420;
+    var seed=7; function rnd(){ seed=(seed*9301+49297)%233280; return seed/233280; }
+    for(var i=0;i<=n;i++){
+      var t=i/n, x=x0+(x1-x0)*t, yc=300-110*t+18*Math.sin(t*3.1);
+      var w=(16+30*Math.sin(Math.PI*Math.min(1,t*1.15)))*(t>.92?(1-t)*10+.2:1);
+      top.push([x, yc-w/2 - rnd()*5]); bot.push([x+rnd()*3, yc+w/2 + rnd()*5]);
+    }
+    var d='M'+top.map(function(p){return p[0].toFixed(1)+' '+p[1].toFixed(1);}).join(' L')+' L'+bot.reverse().map(function(p){return p[0].toFixed(1)+' '+p[1].toFixed(1);}).join(' L')+'Z';
+    document.getElementById('streakPath').setAttribute('d',d);
+    document.getElementById('streakGlow').setAttribute('d',d);
+    // speckle
+    var sp=document.getElementById('speckle'), html='';
+    for(var k=0;k<170;k++){ var a=rnd()*Math.PI*2, r=Math.sqrt(rnd()); var cx=254+Math.cos(a)*r*170, cy=262+Math.sin(a)*r*140;
+      html+='<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+(rnd()*1.6+.3).toFixed(2)+'" fill="'+(rnd()>.5?'#5a534b':'#000')+'"/>'; }
+    sp.innerHTML=html;
+    // bubbles
+    var bg=document.getElementById('bubbles'), bh='';
+    for(var j=0;j<18;j++){ bh+='<circle class="bub" cx="'+(190+rnd()*120).toFixed(1)+'" cy="'+(440+rnd()*30).toFixed(1)+'" r="'+(1+rnd()*2.2).toFixed(1)+'" style="animation-delay:-'+(rnd()*2.6).toFixed(2)+'s;animation-duration:'+(2+rnd()*1.6).toFixed(2)+'s"/>'; }
+    bg.innerHTML=bh;
+  })();
+
+  var touch=document.getElementById('touchstone'), streakRect=document.getElementById('streakRect'),
+      stoneG=document.getElementById('stoneG'), glassG=document.getElementById('glassG'),
+      liquid=document.getElementById('liquid'), foam=document.getElementById('foam'),
+      chaps=[].slice.call(document.querySelectorAll('.chap')), meters=[].slice.call(document.querySelectorAll('.touch-meter b'));
+  var timeline=document.getElementById('timeline'), rail=timeline.querySelector('.rail b'), tls=[].slice.call(timeline.querySelectorAll('.tl'));
+  var craftImg=document.getElementById('craftImg'), craft=craftImg.closest('.craft');
+  function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
+  function seg(p,a,b){ return clamp((p-a)/(b-a),0,1); }
+  function ease(t){ return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2; }
+  var cur=-1;
+  function render(p){
+    var s=ease(seg(p,.04,.36));
+    streakRect.setAttribute('transform','translate('+(60-60*s)+' 0) scale('+s+' 1)');
+    var g=ease(seg(p,.4,.58));
+    stoneG.style.transform='translate('+(-g*8)+'%, '+(g*6)+'%) scale('+(1-g*.42)+')';
+    stoneG.style.opacity=(1-g).toFixed(3);
+    glassG.style.opacity=g.toFixed(3);
+    glassG.style.transform='translateY('+((1-g)*40)+'px)';
+    var f=ease(seg(p,.56,.88));
+    liquid.setAttribute('transform','translate(0 '+(340-340*f).toFixed(1)+')');
+    foam.setAttribute('opacity',seg(p,.8,.92).toFixed(3));
+    var idx=p<.38?0:(p<.66?1:2);
+    if(idx!==cur){ cur=idx; chaps.forEach(function(c,i){ c.classList.toggle('on',i===idx); }); }
+    meters[0].style.transform='scaleX('+seg(p,0,.38)+')';
+    meters[1].style.transform='scaleX('+seg(p,.38,.66)+')';
+    meters[2].style.transform='scaleX('+seg(p,.66,.95)+')';
+  }
+  var vh=window.innerHeight;
+  function frame(){
+    ticking=false;
+    var y=window.scrollY;
+    nav.classList.toggle('solid',y>40);
+    abar.classList.toggle('show',y>vh*.5);
+    if(reduce){ return; }
+    var r=touch.getBoundingClientRect();
+    if(r.bottom>0 && r.top<vh){ render(clamp(-r.top/(r.height-vh),0,1)); }
+    var t=timeline.getBoundingClientRect();
+    var tp=clamp((vh*.7-t.top)/t.height,0,1);
+    rail.style.transform='scaleY('+tp+')';
+    tls.forEach(function(el){ el.classList.toggle('lit', el.getBoundingClientRect().top < vh*.7); });
+    var c=craft.getBoundingClientRect();
+    if(c.bottom>0 && c.top<vh){ var cp=(c.top+c.height/2-vh/2)/vh; craftImg.style.transform='translate3d(0,'+(cp*-8).toFixed(2)+'%,0) scale(1.05)'; }
+  }
+  var ticking=false;
+  function onScroll(){ if(!ticking){ ticking=true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',function(){ vh=window.innerHeight; onScroll(); });
+  if(reduce){ render(1); rail.style.transform='scaleY(1)'; tls.forEach(function(el){el.classList.add('lit');}); }
+  else render(0);
+  frame();
+})();
+</script>
+</body>
+</html>
