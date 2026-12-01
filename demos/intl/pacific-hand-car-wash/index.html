@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pacific Hand Car Wash | 100% hand car wash &amp; detailing in San Jose</title>
+<meta name="description" content="Concept preview for Pacific Hand Car Wash San Jose: 100% hand car wash and custom auto detailing on E Santa Clara St. No appointment needed, open 7 days.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#061430">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23061430'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='36' fill='%23ffd21f'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 760px)">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 761px)">
+<style>
+:root{
+  --ink:#061430; --deep:#0a2259; --blue:#1565e0; --sky:#3fa9ff; --foam:#f3f7fc; --paper:#ffffff;
+  --sun:#ffd21f; --sun-2:#ffe773; --soft:#a9bbd8; --muted:#536381; --line:rgba(6,20,48,.12); --line-d:rgba(190,215,255,.16);
+  --ribbon:32px; --nav:64px; --gut:20px; --wrap:1240px; --r:16px;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --display:"Anton",Impact,"Arial Narrow",sans-serif; --body:"Figtree",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 8px);-webkit-text-size-adjust:100%;background:var(--ink)}
+body{margin:0;background:var(--foam);color:var(--ink);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--sun);color:var(--ink)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:.95;letter-spacing:.005em;margin:0;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(2.6rem,7vw,5.6rem)}
+h3{font-size:1.6rem;line-height:1}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font:700 .78rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:1.1rem}
+.eyebrow::before{content:"";width:22px;height:3px;border-radius:3px;background:var(--sun)}
+.dark .eyebrow{color:var(--sky)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:36rem}
+.dark .lead{color:var(--soft)}
+.dark{background:var(--ink);color:var(--foam)}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--sun);color:var(--ink);padding:10px 14px;border-radius:10px;font-weight:700}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;min-height:var(--ribbon);z-index:70;background:#020a1c;color:#dbe6f7;font-size:.76rem;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px 14px}
+.ribbon a{color:var(--sun);font-weight:700;text-decoration:none}
+.ribbon a:hover{text-decoration:underline}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:60;height:var(--nav);transition:background-color .35s,box-shadow .35s}
+.nav.solid{background:rgba(6,20,48,.86);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 1px 0 var(--line-d)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-height:44px}
+.brand img{width:48px;height:41px;border-radius:9px;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.25rem;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.brand small{display:block;font:700 .66rem/1.3 var(--body);letter-spacing:.2em;color:var(--sun)}
+.links{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:#e6eefb;text-decoration:none;font-weight:600;font-size:.95rem;position:relative}
+.links a::after{content:"";position:absolute;left:14px;right:14px;bottom:9px;height:2px;background:var(--sun);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;border:0;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background-color .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 10px 28px -10px rgba(255,210,31,.7)}
+.btn-sun:hover{background:var(--sun-2)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--deep)}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:.92rem}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink);color:#fff;isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;transform:scale(1.08);animation:kb 9s var(--ease) forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,20,48,.72) 0%,rgba(6,20,48,.12) 30%,rgba(6,20,48,.25) 55%,rgba(6,20,48,.94) 100%)}
+#foam{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;transition:opacity .5s}
+.hero-inner{position:relative;z-index:2;padding-top:calc(var(--ribbon) + var(--nav) + 40px);padding-bottom:clamp(40px,8vh,90px);width:100%}
+.hero .pill{display:inline-flex;align-items:center;gap:.5rem;padding:8px 14px;border-radius:999px;background:rgba(6,20,48,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);font-weight:700;font-size:.85rem;margin-bottom:18px}
+.pill .star{color:var(--sun)}
+.hero h1{font-size:clamp(3.4rem,12.5vw,9.6rem);line-height:.88;max-width:13ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:block}
+.hero h1 .y{color:var(--sun)}
+.hero-sub{margin-top:20px;font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:34rem;color:#dde7f6}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-weight:600;font-size:.92rem;color:#cfdcf0}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.facts span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sun)}
+html.js .hero [data-in]{opacity:0;transform:translateY(26px)}
+html.js .hero h1 .ln>span{transform:translateY(105%)}
+html.js.ready .hero [data-in]{opacity:1;transform:none;transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0) * 1ms)}
+html.js.ready .hero h1 .ln>span{transform:none;transition:transform 1.05s var(--ease);transition-delay:calc(var(--d,0) * 1ms)}
+
+/* ticker */
+.ticker{background:var(--sun);color:var(--ink);overflow:hidden;border-block:1px solid rgba(0,0,0,.1)}
+.ticker-track{display:flex;width:max-content;animation:tick 32s linear infinite}
+.ticker-track span{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.2rem);text-transform:uppercase;padding:14px 0;white-space:nowrap;display:flex;align-items:center}
+.ticker-track span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--blue);margin:0 26px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* sections */
+section{position:relative}
+.sec{padding:clamp(80px,12vh,140px) 0}
+.sec-head{display:grid;grid-template-columns:1.2fr 1fr;gap:28px 60px;align-items:end;margin-bottom:clamp(40px,6vh,64px)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0) * 1ms)}
+.rv.in{opacity:1;transform:none}
+html:not(.js) .rv{opacity:1;transform:none}
+
+/* squeegee before/after */
+.wipe{height:260vh;background:var(--ink);color:#fff}
+.wipe-stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden}
+.wipe-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.wipe h2 .y{color:var(--sun)}
+.wipe h2{font-size:clamp(2.6rem,5.2vw,4.4rem)}
+.wipe .lead{margin-top:20px}
+.ba{position:relative;aspect-ratio:2/1;border-radius:var(--r);overflow:hidden;background:#000;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px var(--line-d)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba-clean{position:absolute;inset:0;overflow:hidden;transform:translateX(calc(-100% + var(--w,0%)))}
+.ba-clean>img{transform:translateX(calc(100% - var(--w,0%)))}
+.blade{position:absolute;top:-4%;bottom:-4%;left:0;width:16px;margin-left:-8px;transform:translateX(var(--wpx,0px));z-index:3}
+.blade::before{content:"";position:absolute;inset:0 4px;border-radius:6px;background:linear-gradient(90deg,#0c0f16,#2b3243 50%,#0c0f16);box-shadow:0 0 0 2px var(--sun),0 0 30px rgba(255,210,31,.45)}
+.blade::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23061430' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/22px no-repeat;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.ba-tag{position:absolute;top:14px;z-index:2;font:800 .72rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;padding:8px 11px;border-radius:999px;background:rgba(6,20,48,.75);color:#fff;backdrop-filter:blur(6px)}
+.ba-tag.l{left:14px;background:var(--sun);color:var(--ink)}.ba-tag.r{right:14px}
+.ba-range{touch-action:pan-y;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+.wipe-meter{margin-top:26px;display:flex;align-items:center;gap:14px;font-weight:700;color:var(--soft);font-size:.9rem}
+.wipe-meter i{flex:1;max-width:220px;height:4px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden}
+.wipe-meter i b{display:block;height:100%;background:var(--sun);transform-origin:left;transform:scaleX(var(--p,0))}
+
+/* menu */
+.menu{background:var(--paper)}
+.washes{border-top:2px solid var(--ink)}
+.wash{border-bottom:1px solid var(--line)}
+.wash summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto auto;gap:18px;align-items:center;padding:22px 4px;cursor:pointer;min-height:44px;position:relative}
+.wash summary::-webkit-details-marker{display:none}
+.wash summary::before{content:"";position:absolute;inset:0;background:var(--foam);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease);z-index:0}
+.wash summary:hover::before,.wash[open] summary::before{transform:scaleX(1)}
+.wash summary>*{position:relative;z-index:1}
+.wash .n{font:800 .8rem/1 var(--body);color:var(--blue);letter-spacing:.1em;width:28px}
+.wash h3{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+.wash .price{font-family:var(--display);font-size:clamp(1.8rem,4vw,3rem);line-height:1}
+.wash .tog{width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line);display:grid;place-items:center;transition:transform .35s var(--ease),background-color .3s}
+.wash .tog::before{content:"+";font-weight:800;font-size:1.2rem;line-height:1}
+.wash[open] .tog{transform:rotate(45deg);background:var(--sun)}
+.wash .body{padding:0 4px 26px 50px;color:var(--muted);max-width:52rem}
+.wash .body p+p{margin-top:8px}
+.wash .tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chip{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:var(--foam);font-size:.82rem;font-weight:700;color:var(--deep)}
+.menu-note{margin-top:26px;color:var(--muted);font-size:.95rem;display:flex;flex-wrap:wrap;gap:8px 20px}
+.menu-note b{color:var(--ink)}
+.extras{margin-top:clamp(48px,8vh,80px);display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ex{background:var(--foam);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:10px;transition:transform .3s var(--ease),box-shadow .3s}
+.ex:hover{transform:translateY(-2px);box-shadow:0 18px 36px -22px rgba(6,20,48,.4)}
+.ex span{font-weight:700;line-height:1.3}
+.ex b{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1;margin-top:auto}
+.ex small{color:var(--muted);font-size:.84rem;line-height:1.35}
+
+/* ceramic */
+.ceramic{overflow:hidden}
+.cer-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.paint{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:
+ radial-gradient(120% 60% at 20% 0%,rgba(110,170,255,.55),transparent 60%),
+ radial-gradient(90% 50% at 90% 100%,rgba(63,169,255,.35),transparent 60%),
+ linear-gradient(160deg,#0d2e74 0%,#071a45 45%,#020a1f 100%);box-shadow:0 40px 90px -40px rgba(0,0,0,.8),0 0 0 1px var(--line-d)}
+.paint::before{content:"";position:absolute;left:-30%;top:-10%;width:160%;height:36%;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0));transform:rotate(-14deg);filter:blur(2px)}
+.paint::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.1) 48%,transparent 56%);transform:translateX(-60%);animation:sheen 5.5s ease-in-out infinite}
+@keyframes sheen{50%,100%{transform:translateX(60%)}}
+#drops{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.paint-label{position:absolute;left:18px;bottom:18px;z-index:2;font:800 .72rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:#cfe3ff;padding:9px 12px;border-radius:999px;background:rgba(2,10,31,.6);backdrop-filter:blur(6px)}
+.cer-list{margin-top:34px;display:grid;gap:12px}
+.cer{display:grid;grid-template-columns:1fr auto;gap:6px 18px;padding:20px 22px;border-radius:var(--r);background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--line-d);transition:transform .3s var(--ease),background-color .3s}
+.cer:hover{transform:translateY(-2px);background:rgba(255,255,255,.08)}
+.cer h3{font-size:1.45rem}
+.cer b{font-family:var(--display);font-weight:400;font-size:1.9rem;color:var(--sun);line-height:1}
+.cer p{grid-column:1/-1;color:var(--soft);font-size:.95rem}
+
+/* gallery horizontal */
+.reel{background:var(--foam)}
+.reel-stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-top:calc(var(--ribbon) + var(--nav) - 20px)}
+.reel-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.reel-track{display:flex;gap:16px;padding-left:max(var(--gut),calc((100vw - var(--wrap))/2 + var(--gut)));padding-right:var(--gut);will-change:transform;width:max-content}
+.shot{flex:none;width:clamp(240px,30vw,440px);aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:#cdd8e8;position:relative}
+.shot.w{width:clamp(300px,44vw,640px);aspect-ratio:5/4}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.shot:hover img{transform:scale(1.03)}
+.reel-bar{margin-top:26px;height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.reel-bar b{display:block;height:100%;background:var(--blue);transform-origin:left;transform:scaleX(var(--p,0))}
+
+/* awards */
+.awards{background:var(--blue);color:#fff;overflow:hidden}
+.awards .eyebrow{color:#fff}
+.years{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:clamp(30px,6vh,56px) 0}
+.yr{position:relative;font-family:var(--display);font-size:clamp(4rem,10.5vw,9.4rem);line-height:.9;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.55)}
+.yr .fill{position:absolute;inset:0;overflow:hidden;transform:translateY(100%);transition:transform 1.1s var(--ease);transition-delay:calc(var(--d,0) * 1ms)}
+.yr .fill span{display:block;color:var(--sun);-webkit-text-stroke:0;transform:translateY(-100%);transition:transform 1.1s var(--ease);transition-delay:calc(var(--d,0) * 1ms)}
+.years.in .yr .fill,.years.in .yr .fill span{transform:none}
+.aw-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px}
+.aw-card{border-radius:var(--r);padding:24px;background:rgba(6,20,48,.28);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.aw-card .big{font-family:var(--display);font-size:3.4rem;line-height:1;color:var(--sun)}
+.aw-card .stars{color:var(--sun);letter-spacing:3px;font-size:1.05rem}
+.aw-card p{color:#e1ebfb}
+.aw-card blockquote{margin:0 0 14px;font-size:1.06rem;line-height:1.5;color:#fff}
+.aw-card cite{font-style:normal;font-weight:700;font-size:.88rem;color:#cfe0fb}
+
+/* how */
+.how{background:var(--paper)}
+.team{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:17/10;margin-bottom:clamp(36px,6vh,56px)}
+.team img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s var(--ease)}
+.team.in img{transform:scale(1)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{padding:22px;border-radius:var(--r);background:var(--foam);position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--blue);display:block;margin-bottom:14px}
+.step h3{font-size:1.45rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.97rem}
+
+/* prepaid */
+.prepaid{background:var(--ink);color:#fff}
+.pp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pp{border-radius:var(--r);padding:24px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px var(--line-d);display:flex;flex-direction:column;gap:18px;min-height:200px;transition:transform .3s var(--ease)}
+.pp:hover{transform:translateY(-2px)}
+.pp span{font-weight:700;color:#dbe6f7;line-height:1.3}
+.pp b{font-family:var(--display);font-weight:400;font-size:3.2rem;line-height:1;margin-top:auto;color:var(--sun)}
+.pp-note{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;color:var(--soft)}
+.pp-note strong{color:#fff;background:var(--blue);padding:8px 14px;border-radius:999px;font-size:.92rem}
+
+/* visit */
+.visit{background:var(--foam)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.addr{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.4rem,6vw,4.4rem);line-height:.95;margin:6px 0 22px}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 26px;font-size:1rem}
+.hours td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--blue);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;background:var(--sun);color:var(--ink);padding:3px 8px;border-radius:999px;vertical-align:2px}
+.v-actions{display:flex;flex-wrap:wrap;gap:10px}
+.contact-list{margin-top:22px;display:grid;gap:4px;font-weight:600}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--deep)}
+.contact-list a:hover{text-decoration:underline}
+.form{background:var(--paper);border-radius:24px;padding:clamp(22px,3vw,36px);box-shadow:0 30px 60px -36px rgba(6,20,48,.35)}
+.form h3{font-size:2rem;margin-bottom:6px}
+.form>p{color:var(--muted);margin-bottom:18px}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-weight:700;font-size:.9rem}
+.field input,.field select,.field textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--foam);font-size:16px;transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue)}
+.field textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btn{width:100%;margin-top:6px}
+.sent{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#fff5c7;color:#4a3b00;font-weight:700}
+.sent.show{display:block;animation:pop .5s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+
+/* footer */
+footer{background:#020a1c;color:#b7c6de;padding:56px 0 40px;font-size:.92rem}
+.f-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-start}
+footer .brand{color:#fff}
+.social{display:flex;gap:10px}
+.social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);transition:transform .25s var(--ease),background-color .25s}
+.social a:hover{transform:translateY(-2px);background:var(--blue)}
+.social svg{width:20px;height:20px;fill:#fff}
+.f-small{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:#8295b5;font-size:.84rem}
+footer a{color:#dbe6f7}
+
+/* mobile bar */
+.mbar{display:none}
+.show-s{display:none}
+
+@media (max-width:980px){
+  .sec-head,.wipe-grid,.cer-grid,.v-grid{grid-template-columns:1fr}
+  .extras,.steps,.pp-grid{grid-template-columns:1fr 1fr}
+  .aw-grid{grid-template-columns:1fr}
+  .wipe-grid{gap:28px}
+  .paint{aspect-ratio:16/11}
+}
+@media (max-width:760px){
+  :root{--gut:16px;--nav:58px;--ribbon:40px}
+  .ribbon{font-size:.7rem}
+  .links,.nav .btn{display:none}
+  .hide-s{display:none}.show-s{display:inline}
+  .brand img{width:42px;height:36px}
+  .brand b{font-size:1.08rem}
+  .hero{align-items:flex-start}
+  .hero-media img{object-position:40% 100%}
+  .hero::after{background:linear-gradient(180deg,rgba(6,20,48,.9) 0%,rgba(6,20,48,.78) 42%,rgba(6,20,48,.15) 64%,rgba(6,20,48,0) 80%,rgba(6,20,48,.55) 100%)}
+  .hero-inner{position:static;padding-top:calc(var(--ribbon) + var(--nav) + 18px);padding-bottom:24px}
+  .hero-inner>*{position:relative;z-index:2}
+  .hero .pill{margin-bottom:14px;font-size:.8rem;padding:7px 12px}
+  .hero h1{font-size:clamp(2.9rem,14vw,4.4rem)}
+  .hero-sub{font-size:.98rem;margin-top:14px;line-height:1.5}
+  .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+  .hero-actions .btn{padding:0 12px;font-size:.92rem}
+  .hero-inner>.facts{position:absolute;left:var(--gut);right:var(--gut);bottom:18px;margin:0;padding:10px 14px;border:0;border-radius:14px;background:rgba(6,20,48,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);gap:4px 14px;font-size:.8rem}
+  .facts span:last-child{display:none}
+  .wipe{height:230vh}
+  .wipe .lead{font-size:1rem;margin-top:14px}
+  .ba{aspect-ratio:4/3}
+  .wash summary{grid-template-columns:1fr auto auto;gap:12px;padding:18px 2px}
+  .wash .n{display:none}
+  .wash .body{padding:0 2px 22px}
+  .extras{grid-template-columns:1fr 1fr;gap:10px}
+  .ex{padding:16px}
+  .ex b{font-size:1.6rem}
+  .shot{width:72vw}.shot.w{width:84vw}
+  .reel-head .btn{display:none}
+  .years{grid-template-columns:1fr 1fr;gap:14px 14px}
+  .yr{font-size:clamp(4rem,24vw,6.6rem)}
+  .steps,.pp-grid{grid-template-columns:1fr}
+  .pp{min-height:0;flex-direction:row;align-items:center;justify-content:space-between}
+  .pp b{margin-top:0;font-size:2.4rem}
+  .team{aspect-ratio:4/3}
+  .two{grid-template-columns:1fr}
+  .v-actions .btn{flex:1 1 100%}
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:65;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(6,20,48,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -1px 0 var(--line-d);transform:translateY(110%);transition:transform .5s var(--ease)}
+  .mbar.on{transform:none}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:14px;text-decoration:none;font-weight:800;font-size:.95rem;color:#fff;background:rgba(255,255,255,.1)}
+  .mbar a.go{background:var(--sun);color:var(--ink)}
+  .mbar svg{width:18px;height:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv,html.js .hero [data-in]{opacity:1!important;transform:none!important}
+  html.js .hero h1 .ln>span{transform:none!important}
+  .hero-media img{transform:none}
+  #foam{display:none}
+  .wipe{height:auto}.wipe-stick{position:relative;height:auto;padding:100px 0}
+  .reel{height:auto!important}.reel-stick{position:relative;height:auto;padding:90px 0}
+  .reel-track{width:auto;overflow-x:auto;transform:none!important;scroll-snap-type:x mandatory}
+  .shot{scroll-snap-align:start}
+  .yr .fill,.yr .fill span,.team img{transform:none!important}
+  .mbar{transform:none}
+}
+</style>
+</head>
+<body>
+<!-- Concept preview for Pacific Hand Car Wash San Jose. Prices, services, hours, address, awards and the Google rating/review excerpts are taken from carwashpacific.com and the business's Google page (fetched Dec 2026). All photographs are from the shop's own online gallery. -->
+<div class="ribbon" role="note"><span>Concept preview made for Pacific Hand Car Wash San Jose by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Pacific Hand Car Wash, back to top">
+      <img src="assets/logo.webp" alt="" width="48" height="41">
+      <span><b>Pacific Hand Car Wash</b><small>San Jose</small></span>
+    </a>
+    <ul class="links">
+      <li><a href="#menu">Wash menu</a></li>
+      <li><a href="#ceramic">Ceramic</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-sun" href="tel:+14089823903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(408) 982-3903</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Welcome">
+  <div class="hero-media">
+    <picture>
+      <source media="(max-width: 760px)" srcset="assets/hero-m.webp">
+      <img src="assets/hero.webp" alt="A matte black Bentley freshly hand-washed on the Pacific Hand Car Wash lot under the palms in San Jose" width="1600" height="1000" fetchpriority="high">
+    </picture>
+  </div>
+  <canvas id="foam" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <div class="pill" data-in style="--d:150"><span class="star">&#9733; 4.6</span> on Google &middot; 396 reviews</div>
+    <h1 aria-label="Hand washed. Hand dried. San Jose since 1995.">
+      <span class="ln"><span style="--d:200">Hand washed.</span></span>
+      <span class="ln"><span style="--d:300">Hand dried.</span></span>
+      <span class="ln"><span class="y" style="--d:400">Since 1995.</span></span>
+    </h1>
+    <p class="hero-sub" data-in style="--d:550">100% hand car wash and custom auto detailing on E Santa Clara St. Family-owned, and every car gets the same care, from Hondas to Ferraris.</p>
+    <div class="hero-actions" data-in style="--d:650">
+      <a class="btn btn-sun" href="#menu">See the wash menu</a>
+      <a class="btn btn-ghost" href="tel:+14089823903"><span class="hide-s">Call (408) 982-3903</span><span class="show-s">Call us</span></a>
+    </div>
+    <div class="facts" data-in style="--d:750"><span>No appointment needed</span><span>Open 7 days a week</span><span>1051 E Santa Clara St, San Jose</span></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span>Cars</span><span>Trucks</span><span>Vans</span><span>Specialty cars</span><span>Motorcycles</span><span>Boats</span><span>RVs</span><span>Sprinters</span>
+  <span>Cars</span><span>Trucks</span><span>Vans</span><span>Specialty cars</span><span>Motorcycles</span><span>Boats</span><span>RVs</span><span>Sprinters</span>
+</div></div>
+
+<section class="wipe dark" id="wipe" aria-labelledby="wipe-h">
+  <div class="wipe-stick">
+    <div class="wrap wipe-grid">
+      <div>
+        <span class="eyebrow">Swipe the hood</span>
+        <h2 id="wipe-h">Dust out.<br><span class="y">Palm trees in.</span></h2>
+        <p class="lead">A real before and after from our own gallery. Keep scrolling and the blade does the work. Washed by hand, dried with microfiber towels, finished until the sky shows up in the paint.</p>
+        <div class="wipe-meter" aria-hidden="true"><span>Before</span><i><b id="wmeter"></b></i><span>After</span></div>
+      </div>
+      <div class="ba" id="ba">
+        <img src="assets/audi-before.webp" alt="Black Audi hood covered in dust and specks before the wash" width="900" height="450" loading="lazy">
+        <div class="ba-clean"><img src="assets/audi-after.webp" alt="The same Audi hood after the detail, glossy black and reflecting a palm tree" width="900" height="450" loading="lazy"></div>
+        <span class="ba-tag l">After</span><span class="ba-tag r">Before</span>
+        <div class="blade" aria-hidden="true"></div>
+        <input class="ba-range" id="barange" type="range" min="0" max="100" value="0" aria-label="Drag to compare before and after">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu sec" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">The wash menu</span><h2 id="menu-h">Every wash<br>is a hand wash.</h2></div>
+      <p class="lead rv" style="--d:120">Door jambs, rims, mirrors and lights on every package. Tap a wash to see exactly what it covers. Drive in any day, no appointment needed.</p>
+    </div>
+    <div class="washes">
+      <details class="wash rv"><summary><span class="n">01</span><h3>Exterior Detail Wash</h3><span class="price">$60</span><span class="tog" aria-hidden="true"></span></summary>
+        <div class="body"><p>100% hand wash including door jambs and rims. Mirrors, lights, rims and exterior crevices aired out, hand dried with microfiber towels, all exterior windows cleaned, tire dressing included.</p></div></details>
+      <details class="wash rv" style="--d:60" open><summary><span class="n">02</span><h3>Deluxe Detail Wash</h3><span class="price">$80</span><span class="tog" aria-hidden="true"></span></summary>
+        <div class="body"><p>Everything in the exterior wash, plus interior crevices aired out, thorough vacuuming from start to finish, a wipe-down of all interior surfaces and every window cleaned inside and out.</p><div class="tagrow"><span class="chip">Add mats $5 each</span><span class="chip">Long row mat $10</span><span class="chip">Trunk mat $20</span></div></div></details>
+      <details class="wash rv" style="--d:120"><summary><span class="n">03</span><h3>Extra Clean Detail Wash</h3><span class="price">$200</span><span class="tog" aria-hidden="true"></span></summary>
+        <div class="body"><p>For road trips, off-road weekends and everyday chaos with kids. Sap, mud, tree contaminants, brake dust, dog hair, sunscreen stains and spills. Deep rim cleaning, full pressure wash, one set of plastic mats, interior scrub-down and exterior vinyl dressing.</p></div></details>
+      <details class="wash rv" style="--d:180"><summary><span class="n">04</span><h3>Super Deluxe Detail Wash</h3><span class="price">$250</span><span class="tog" aria-hidden="true"></span></summary>
+        <div class="body"><p>The Extra Clean Detail Wash plus leather conditioner on door panels, dashboard, cupholders and console, with a UV protectant against cracking and fading. Safe for plastics, leather and vegan leather.</p></div></details>
+      <details class="wash rv" style="--d:240"><summary><span class="n">05</span><h3>Pacific Detail Wash</h3><span class="price">$350</span><span class="tog" aria-hidden="true"></span></summary>
+        <div class="body"><p>Restores dull, dry or faded leather seats. Deep leather cleaning lifts sunscreen stains, pet and kid messes and spills, then premium UV-protectant conditioner goes on every leather surface. Super Deluxe Detail Wash included.</p></div></details>
+    </div>
+    <div class="menu-note rv"><span><b>Bigger vehicle?</b> On the Exterior and Deluxe washes: compact crossovers and wagons +$20, compact SUVs, trucks and mid to large SUVs +$30, full and oversized SUVs, trucks and minivans +$60. Detail packages have their own larger-vehicle rates.</span></div>
+
+    <div class="extras">
+      <div class="ex rv"><span>Interior Detail Package</span><small>Hot-water extraction, shampoo, leather conditioning</small><b>$800</b></div>
+      <div class="ex rv" style="--d:60"><span>Complete Detail Package</span><small>Deep interior plus clay bar and ceramic sealant</small><b>$1000</b></div>
+      <div class="ex rv" style="--d:120"><span>Headlight Restoration</span><small>Sanding, correction, polish and sealant</small><b>$200</b></div>
+      <div class="ex rv" style="--d:180"><span>Engine Wash</span><small>Detailed surface cleaning</small><b>$250</b></div>
+      <div class="ex rv"><span>Motorcycle Wash</span><small>Wash, air and dry</small><b>$100</b></div>
+      <div class="ex rv" style="--d:60"><span>Motorcycle Detail</span><small>Clay, sealant and leather condition</small><b>$400</b></div>
+      <div class="ex rv" style="--d:120"><span>Rim Polish</span><small>Per rim</small><b>$35</b></div>
+      <div class="ex rv" style="--d:180"><span>RV &amp; Boat</span><small>Call for a custom quote</small><b>Ask us</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="ceramic sec dark" id="ceramic" aria-labelledby="cer-h">
+  <div class="wrap cer-grid">
+    <div class="paint rv" id="paint">
+      <canvas id="drops" aria-hidden="true"></canvas>
+      <span class="paint-label">Ceramic sealant</span>
+    </div>
+    <div>
+      <span class="eyebrow rv">Shine &amp; protection</span>
+      <h2 id="cer-h" class="rv" style="--d:80">Water beads.<br>Then it leaves.</h2>
+      <p class="lead rv" style="--d:160">Ceramic sealant replaces traditional wax with a hydrophobic barrier. It locks in gloss and shrugs off sap, bird droppings, fading and oxidation. Safe over paint protection film.</p>
+      <div class="cer-list">
+        <div class="cer rv"><h3>Ceramic Sealant Treatment</h3><b>$450</b><p>Recommended for newer paint. Extra Clean Detail Wash included.</p></div>
+        <div class="cer rv" style="--d:80"><h3>Ceramic Sealant + Clay Bar</h3><b>$550</b><p>Clay bar lifts tar, overspray and fallout first, for a silky finish.</p></div>
+        <div class="cer rv" style="--d:160"><h3>Clear Coat Correction</h3><b>$1200</b><p>For swirl marks, scratches, water spots and etching. Finished in ceramic.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reel" id="gallery" aria-labelledby="reel-h">
+  <div class="reel-stick">
+    <div class="wrap reel-head">
+      <div><span class="eyebrow">Straight off the lot</span><h2 id="reel-h">Hondas to Ferraris.</h2></div>
+      <a class="btn btn-line" href="https://instagram.com/pacifichandcarwashsj" rel="noopener" target="_blank">More on Instagram</a>
+    </div>
+    <div class="reel-track" id="track">
+      <figure class="shot w" style="margin:0"><img src="assets/g27.webp" alt="Grey Lamborghini Huracan under the Pacific Hand Car Wash arch" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot" style="margin:0"><img src="assets/g6.webp" alt="Rolls-Royce Phantom front grille after a hand wash" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot w" style="margin:0"><img src="assets/g30.webp" alt="Matte Mercedes G-Wagon on the lot with palm trees behind" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot" style="margin:0"><img src="assets/g15.webp" alt="A detailer working on a red leather interior" loading="lazy" width="760" height="1013"></figure>
+      <figure class="shot w" style="margin:0"><img src="assets/g17.webp" alt="Red Mercedes coupe gleaming in the sun" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot" style="margin:0"><img src="assets/g20.webp" alt="Black and white cruiser motorcycle after a detail" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot w" style="margin:0"><img src="assets/g28.webp" alt="White Maserati convertible under palm trees" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot" style="margin:0"><img src="assets/g13.webp" alt="Lexus interior with orange leather, cleaned and conditioned" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot w" style="margin:0"><img src="assets/g24.webp" alt="Classic Chevrolet muscle car with fresh shine" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot" style="margin:0"><img src="assets/g22.webp" alt="Travel trailer RV washed at the shop" loading="lazy" width="760" height="570"></figure>
+      <figure class="shot w" style="margin:0"><img src="assets/g11.webp" alt="Tesla Model X with falcon doors open on the lot" loading="lazy" width="760" height="570"></figure>
+    </div>
+    <div class="wrap"><div class="reel-bar" aria-hidden="true"><b id="rbar"></b></div></div>
+  </div>
+</section>
+
+<section class="awards sec" id="awards" aria-labelledby="aw-h">
+  <div class="wrap">
+    <span class="eyebrow rv">Metro Best of Silicon Valley</span>
+    <h2 id="aw-h" class="rv" style="--d:80">Best car wash &amp; detailing.<br>Again. And again.</h2>
+    <div class="years" id="years" aria-label="Winning years: 2013, 2017, 2018, 2019">
+      <div class="yr" aria-hidden="true">2013<span class="fill" style="--d:0"><span style="--d:0">2013</span></span></div>
+      <div class="yr" aria-hidden="true">2017<span class="fill" style="--d:150"><span style="--d:150">2017</span></span></div>
+      <div class="yr" aria-hidden="true">2018<span class="fill" style="--d:300"><span style="--d:300">2018</span></span></div>
+      <div class="yr" aria-hidden="true">2019<span class="fill" style="--d:450"><span style="--d:450">2019</span></span></div>
+    </div>
+    <div class="aw-grid">
+      <div class="aw-card rv"><div class="big">4.6 &#9733;</div><p>From 396 reviews on Google, plus a Best of Downtown nod from the Look Around Guide back in 2009.</p></div>
+      <div class="aw-card rv" style="--d:100"><div class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;My car looks NIGHT AND DAY compared to when I brought it in! The transformation was incredible.&rdquo;</blockquote><cite>Ashley Bridgeman, Google review</cite></div>
+      <div class="aw-card rv" style="--d:200"><blockquote>&ldquo;Jason and his team did an incredible job on my car&hellip; they completely detailed it inside and out. The difference was amazing!&rdquo;</blockquote><cite>Aj Mariano, Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="how sec" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">How a visit works</span><h2 id="how-h">Pull in.<br>Grab a coffee.</h2></div>
+      <p class="lead rv" style="--d:120">Quality work takes time, and it is worth the wait. Wait in the lobby or out on the benches while the team takes care of your car.</p>
+    </div>
+    <div class="team rv" id="team"><img src="assets/team.webp" alt="The Pacific Hand Car Wash San Jose team lined up under the shop's arch" width="1400" height="824" loading="lazy"></div>
+    <div class="steps">
+      <div class="step rv"><h3>Drive in</h3><p>No appointment needed. Open 7 days a week on E Santa Clara St.</p></div>
+      <div class="step rv" style="--d:80"><h3>Leave the keys</h3><p>Keys stay in the car. Pay your ticket at the cashier and leave your contact details.</p></div>
+      <div class="step rv" style="--d:160"><h3>Relax</h3><p>Free WiFi, free coffee and pure water. Snacks are there to buy.</p></div>
+      <div class="step rv" style="--d:240"><h3>Drive off clean</h3><p>Hand dried with microfiber towels, windows cleaned and tires dressed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="prepaid sec" id="prepaid" aria-labelledby="pp-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Deluxe prepaid packages</span><h2 id="pp-h">Buy 9 washes.<br>The 10th is free.</h2></div>
+      <p class="lead rv" style="--d:120">Ten Deluxe Detail Washes for the price of nine. Packages are transferable, so they make an easy gift.</p>
+    </div>
+    <div class="pp-grid">
+      <div class="pp rv"><span>Cars &amp; sedans</span><b>$720</b></div>
+      <div class="pp rv" style="--d:80"><span>Crossovers &amp; wagons</span><b>$900</b></div>
+      <div class="pp rv" style="--d:160"><span>Compact SUVs, trucks, mid &amp; large SUVs</span><b>$990</b></div>
+      <div class="pp rv" style="--d:240"><span>Full &amp; oversized SUVs, trucks, minivans</span><b>$1260</b></div>
+    </div>
+    <div class="pp-note rv"><strong>First time and love it? Buy 5, get 1 free.</strong><span>Prepaid packages are non-refundable after purchase, only transferable.</span></div>
+  </div>
+</section>
+
+<section class="visit sec" id="visit" aria-labelledby="visit-h">
+  <div class="wrap v-grid">
+    <div>
+      <span class="eyebrow rv">Visit the shop</span>
+      <h2 id="visit-h" class="addr rv" style="--d:80">1051 E Santa Clara St.<br>San Jose, CA 95116</h2>
+      <table class="hours rv" style="--d:140" aria-label="Opening hours">
+        <tbody>
+          <tr data-day="1"><td>Monday</td><td>9:00 am &ndash; 4:00 pm</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>9:00 am &ndash; 4:00 pm</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>9:00 am &ndash; 4:00 pm</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>9:00 am &ndash; 4:00 pm</td></tr>
+          <tr data-day="5"><td>Friday</td><td>9:00 am &ndash; 4:00 pm</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>7:30 am &ndash; 4:00 pm</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>7:30 am &ndash; 4:00 pm</td></tr>
+        </tbody>
+      </table>
+      <div class="v-actions rv">
+        <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=Pacific+Hand+Car+Wash+1051+E+Santa+Clara+St+San+Jose+CA+95116" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-line" href="tel:+14089823903">Call (408) 982-3903</a>
+      </div>
+      <div class="contact-list rv">
+        <a href="mailto:phcwsanjose@gmail.com">phcwsanjose@gmail.com</a>
+      </div>
+    </div>
+    <form class="form rv" id="ask" style="--d:120" novalidate>
+      <h3>Ask about a detail</h3>
+      <p>Paint, leather, an RV or a fleet of vans. Tell us what you drive.</p>
+      <div class="two">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="field"><label for="f-car">Vehicle</label><input id="f-car" name="vehicle" placeholder="e.g. 2019 Tesla Model Y"></div>
+      <div class="field"><label for="f-svc">Interested in</label>
+        <select id="f-svc" name="service"><option>Hand wash</option><option>Interior detail</option><option>Ceramic sealant</option><option>Clear coat correction</option><option>Prepaid package</option><option>RV, boat or commercial van</option></select></div>
+      <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message"></textarea></div>
+      <button class="btn btn-sun" type="submit">Send my question</button>
+      <p class="sent" id="sent" role="status">This is a preview. On the live site this goes straight to your inbox.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Pacific Hand Car Wash, back to top"><img src="assets/logo.webp" alt="" width="48" height="41" loading="lazy"><span><b>Pacific Hand Car Wash</b><small>San Jose</small></span></a>
+        <p style="margin-top:14px;max-width:30rem">100% hand car wash and custom auto detailing. 1051 E Santa Clara St, San Jose, CA 95116. <a href="tel:+14089823903">(408) 982-3903</a></p>
+      </div>
+      <div class="social">
+        <a href="https://instagram.com/pacifichandcarwashsj" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3.1 0-4.1.1-4.4.2-5.6 2.6-5.8 5.8C2 8.9 2 9.3 2 12s0 3.1.1 4.1c.2 3.2 1.4 5.6 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.2-.2 5.6-1.4 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.2-3.2-1.4-5.6-5.8-5.8C15.1 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.3 4 4 .1 1 .1 1.4.1 4s0 3-.1 4c-.1 2.7-1.3 3.9-4 4-1 .1-1.4.1-4 .1s-3 0-4-.1c-2.7-.1-3.9-1.4-4-4-.1-1-.1-1.4-.1-4s0-3 .1-4c.1-2.7 1.4-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg></a>
+        <a href="https://www.facebook.com/pacifichandcarwashsj/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.4v3.2h2.8V22h3.3z"/></svg></a>
+      </div>
+    </div>
+    <div class="f-small">
+      <span>&copy; Pacific Hand Car Wash San Jose. Photos: Pacific Hand Car Wash gallery.</span>
+      <span>Concept preview by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="tel:+14089823903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a href="mailto:phcwsanjose@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email</a>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Pacific+Hand+Car+Wash+1051+E+Santa+Clara+St+San+Jose+CA+95116" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Directions</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add('js');
+  var clamp=function(v,a,b){return v<a?a:v>b?b:v};
+  var ease=function(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+
+  /* ---------- HERO: foam + squeegee wipe ---------- */
+  function ready(){root.classList.add('ready')}
+  var cv=d.getElementById('foam');
+  if(RM||!cv||!cv.getContext){ready(); if(cv) cv.remove();}
+  else{
+    var ctx=cv.getContext('2d'), hero=cv.parentNode;
+    var DPR=Math.min(window.devicePixelRatio||1,1.5), W=hero.clientWidth, H=hero.clientHeight;
+    cv.width=W*DPR; cv.height=H*DPR; ctx.scale(DPR,DPR);
+    var foam=d.createElement('canvas'); foam.width=W*DPR; foam.height=H*DPR;
+    var f=foam.getContext('2d'); f.scale(DPR,DPR);
+    // suds base
+    var g=f.createLinearGradient(0,0,0,H); g.addColorStop(0,'rgba(236,246,255,.93)'); g.addColorStop(1,'rgba(214,232,252,.9)');
+    f.fillStyle=g; f.fillRect(0,0,W,H);
+    var n=Math.min(1400,Math.round(W*H/520));
+    for(var i=0;i<n;i++){
+      var x=Math.random()*W, y=Math.random()*H, r=3+Math.pow(Math.random(),2.4)*30;
+      var rg=f.createRadialGradient(x-r*.35,y-r*.35,r*.1,x,y,r);
+      rg.addColorStop(0,'rgba(255,255,255,.95)'); rg.addColorStop(.65,'rgba(236,245,255,.55)'); rg.addColorStop(.92,'rgba(120,175,235,.55)'); rg.addColorStop(1,'rgba(90,150,225,0)');
+      f.fillStyle=rg; f.beginPath(); f.arc(x,y,r,0,6.283); f.fill();
+      if(r>9){f.fillStyle='rgba(255,255,255,.95)'; f.beginPath(); f.arc(x-r*.38,y-r*.4,r*.16,0,6.283); f.fill();}
+    }
+    var drips=[], t0=null, DUR=1500, DELAY=280, tilt=H*.14;
+    function frame(ts){
+      if(t0===null) t0=ts;
+      var t=clamp((ts-t0-DELAY)/DUR,0,1), e=ease(t);
+      var bx=-tilt-40+(W+tilt*2+80)*e;
+      ctx.clearRect(0,0,W,H);
+      ctx.drawImage(foam,0,0,W,H);
+      ctx.globalCompositeOperation='destination-out';
+      ctx.fillStyle='#000'; ctx.beginPath(); ctx.moveTo(-10,-10); ctx.lineTo(bx+tilt,-10); ctx.lineTo(bx-tilt,H+10); ctx.lineTo(-10,H+10); ctx.closePath(); ctx.fill();
+      ctx.globalCompositeOperation='source-over';
+      // wet sheen trailing the blade
+      ctx.save(); ctx.beginPath(); ctx.moveTo(bx+tilt-90,-10); ctx.lineTo(bx+tilt,-10); ctx.lineTo(bx-tilt,H+10); ctx.lineTo(bx-tilt-90,H+10); ctx.closePath();
+      var sg=ctx.createLinearGradient(bx-90,0,bx,0); sg.addColorStop(0,'rgba(255,255,255,0)'); sg.addColorStop(1,'rgba(220,238,255,.35)');
+      ctx.fillStyle=sg; ctx.fill(); ctx.restore();
+      // blade
+      if(t>0&&t<1){
+        ctx.lineCap='round';
+        ctx.strokeStyle='rgba(255,210,31,.95)'; ctx.lineWidth=14; ctx.beginPath(); ctx.moveTo(bx+tilt+3,-10); ctx.lineTo(bx-tilt+3,H+10); ctx.stroke();
+        ctx.strokeStyle='#0b1428'; ctx.lineWidth=8; ctx.beginPath(); ctx.moveTo(bx+tilt,-10); ctx.lineTo(bx-tilt,H+10); ctx.stroke();
+        for(var k=0;k<3;k++){var yy=Math.random()*H; drips.push({x:bx+tilt-(yy/H)*tilt*2-4,y:yy,vy:1+Math.random()*2,vx:-.4-Math.random()*1.2,r:1.5+Math.random()*3.5,a:1});}
+      }
+      for(var j=drips.length-1;j>=0;j--){var p=drips[j]; p.vy+=.35; p.y+=p.vy; p.x+=p.vx; p.a-=.02;
+        if(p.a<=0||p.y>H){drips.splice(j,1);continue}
+        ctx.fillStyle='rgba(200,230,255,'+(p.a*.9)+')'; ctx.beginPath(); ctx.ellipse(p.x,p.y,p.r*.8,p.r*1.3,0,0,6.283); ctx.fill();}
+      if(t>=.55&&!root.classList.contains('ready')) ready();
+      if(t<1||drips.length) requestAnimationFrame(frame);
+      else{cv.style.opacity='0'; setTimeout(function(){cv.remove()},600);}
+    }
+    requestAnimationFrame(frame);
+    setTimeout(ready,2600); // failsafe
+  }
+
+  /* ---------- nav + bottom bar ---------- */
+  var nav=d.getElementById('nav'), mbar=d.getElementById('mbar');
+
+  /* ---------- reveals ---------- */
+  var rv=d.querySelectorAll('.rv,#years,#team');
+  if('IntersectionObserver' in window && !RM){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px',threshold:.12});
+    rv.forEach(function(el){io.observe(el)});
+  } else rv.forEach(function(el){el.classList.add('in')});
+
+  /* ---------- squeegee before/after (scroll + drag) ---------- */
+  var wipe=d.getElementById('wipe'), ba=d.getElementById('ba'), rng=d.getElementById('barange'), wm=d.getElementById('wmeter');
+  function setWipe(p){
+    var w=ba.clientWidth;
+    ba.style.setProperty('--w',(p*100)+'%'); ba.style.setProperty('--wpx',(p*w)+'px');
+    wm.style.setProperty('--p',p); rng.value=Math.round(p*100);
+  }
+  rng.addEventListener('input',function(){setWipe(rng.value/100)});
+
+  /* ---------- horizontal reel ---------- */
+  var reel=d.getElementById('gallery'), track=d.getElementById('track'), rbar=d.getElementById('rbar'), dist=0;
+  function sizeReel(){
+    if(RM){reel.style.height='';return}
+    dist=Math.max(0,track.scrollWidth-window.innerWidth);
+    reel.style.height=(window.innerHeight+dist)+'px';
+  }
+
+  /* ---------- ceramic water beads ---------- */
+  var paint=d.getElementById('paint'), dc=d.getElementById('drops'), dx=dc.getContext('2d'), drops=[], PW=0, PH=0;
+  function sizeDrops(){
+    var DPR=Math.min(window.devicePixelRatio||1,1.5); PW=paint.clientWidth; PH=paint.clientHeight;
+    dc.width=PW*DPR; dc.height=PH*DPR; dx.setTransform(DPR,0,0,DPR,0,0);
+    drops=[]; var n=Math.round(PW*PH/2600), s=1;
+    function rnd(){s=(s*9301+49297)%233280; return s/233280}
+    for(var i=0;i<n;i++){var r=2+Math.pow(rnd(),2.2)*16; drops.push({x:rnd()*PW,y:rnd()*PH*.92,r:r,d:rnd(),sp:.6+rnd()*.9+r/18});}
+  }
+  function drawDrops(p){
+    dx.clearRect(0,0,PW,PH);
+    var bead=clamp((p-.12)/.3,0,1), slide=clamp((p-.5)/.4,0,1);
+    for(var i=0;i<drops.length;i++){
+      var q=drops[i], b=clamp((bead-q.d*.6)/.4,0,1); if(b<=0) continue;
+      b=1-Math.pow(1-b,3);
+      var s=Math.max(0,slide*1.25-q.d*.25), mv=s*s*PH*1.3*q.sp, r=q.r*b, y=q.y+mv, st=1+Math.min(1.4,s*2.2*q.sp);
+      if(y-r*st>PH) continue;
+      dx.save(); dx.translate(q.x,y);
+      // shadow
+      dx.fillStyle='rgba(0,6,20,.35)'; dx.beginPath(); dx.ellipse(r*.18,r*.3,r*.95,r*.95*st,0,0,6.283); dx.fill();
+      var gr=dx.createRadialGradient(-r*.3,-r*.35*st,r*.05,0,0,r*1.05);
+      gr.addColorStop(0,'rgba(255,255,255,.55)'); gr.addColorStop(.35,'rgba(140,190,255,.12)'); gr.addColorStop(.8,'rgba(10,30,80,.15)'); gr.addColorStop(1,'rgba(190,225,255,.65)');
+      dx.fillStyle=gr; dx.beginPath(); dx.ellipse(0,0,r,r*st,0,0,6.283); dx.fill();
+      dx.fillStyle='rgba(255,255,255,.95)'; dx.beginPath(); dx.ellipse(-r*.35,-r*.38*st,r*.2,r*.14*st,-.6,0,6.283); dx.fill();
+      if(s>.05&&st>1.15){var tg=dx.createLinearGradient(0,-r*st*3,0,0); tg.addColorStop(0,'rgba(170,210,255,0)'); tg.addColorStop(1,'rgba(170,210,255,.22)'); dx.fillStyle=tg; dx.fillRect(-r*.35,-r*st*3,r*.7,r*st*3);}
+      dx.restore();
+    }
+  }
+
+  /* ---------- today in San Jose ---------- */
+  try{
+    var wd=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short'}).format(new Date());
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}, row=d.querySelector('.hours tr[data-day="'+map[wd]+'"]');
+    if(row) row.classList.add('today');
+  }catch(e){}
+
+  /* ---------- form (preview only) ---------- */
+  d.getElementById('ask').addEventListener('submit',function(e){e.preventDefault(); var s=d.getElementById('sent'); s.classList.remove('show'); void s.offsetWidth; s.classList.add('show');});
+
+  /* ---------- scroll loop ---------- */
+  var ticking=false;
+  function update(){
+    ticking=false;
+    var y=window.scrollY, vh=window.innerHeight;
+    nav.classList.toggle('solid',y>40);
+    mbar.classList.toggle('on',y>vh*.5);
+    if(!RM){
+      // wipe
+      var wr=wipe.getBoundingClientRect(), wp=clamp(-wr.top/(wr.height-vh),0,1);
+      setWipe(clamp((wp-.08)/.8,0,1));
+      // reel
+      var rr=reel.getBoundingClientRect(), rp=clamp(-rr.top/Math.max(1,rr.height-vh),0,1);
+      track.style.transform='translate3d('+(-rp*dist)+'px,0,0)'; rbar.style.setProperty('--p',rp);
+      // drops
+      var pr=paint.getBoundingClientRect();
+      if(pr.bottom>0&&pr.top<vh) drawDrops(clamp((vh-pr.top)/(vh+pr.height),0,1));
+    }
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  function onResize(){sizeReel(); sizeDrops(); if(RM){setWipe(.5); drawDrops(.45)} update();}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onResize);
+  window.addEventListener('load',onResize);
+  onResize();
+})();
+</script>
+</body>
+</html>

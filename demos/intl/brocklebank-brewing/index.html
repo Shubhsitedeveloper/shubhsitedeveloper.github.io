@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brocklebank Craft Brewing | Nanobrewery &amp; Taproom in Tunbridge, Vermont</title>
+<meta name="description" content="A one-and-a-half barrel nanobrewery on a former dairy farm in Tunbridge, Vermont. Nine beers on tap for tastes and growler fills, Fridays 3-7 pm and Saturdays 12-6 pm.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#15100c">
+<meta property="og:title" content="Brocklebank Craft Brewing | Tunbridge, Vermont">
+<meta property="og:description" content="Nine beers on tap at a farm taproom in Tunbridge. Tastes, growlers and cans, Fridays and Saturdays.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315100c'/%3E%3Ccircle cx='32' cy='28' r='15' fill='%23e2577f'/%3E%3Cpath d='M32 40v16' stroke='%234f9a4f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,600;1,9..144,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp">
+<style>
+:root{
+  --stout:#15100c; --stout-2:#1e1711; --stout-3:#2a2119; --foam:#f6ecd9; --foam-2:#efe2c8; --paper:#fbf6ec;
+  --ink:#1b140f; --ink-muted:#6c5d4f; --muted:#bcae98; --line-d:rgba(246,236,217,.14); --line-l:#e3d6bd;
+  --amber:#f0a92e; --amber-2:#ffc75a; --clover:#e2577f; --leaf:#4f9a4f;
+  --gut:20px; --wrap:1240px; --ribbon:34px; --nav:64px; --bar:0px;
+  --ease:cubic-bezier(.2,.75,.2,1); --ease-out:cubic-bezier(.16,1,.3,1);
+  --display:"Fraunces",Georgia,serif; --body:"Manrope",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--stout);color:var(--foam);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:var(--bar)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0;font-variation-settings:"SOFT" 50}
+h2{font-size:clamp(2.3rem,6vw,4.6rem)}
+h3{font-size:1.35rem;font-weight:800;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font:700 .76rem/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:1.1rem}
+.eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor}
+.lead{font-size:1.1rem;color:var(--muted);max-width:34rem}
+.light{background:var(--paper);color:var(--ink)}
+.light .lead{color:var(--ink-muted)}
+.light .eyebrow{color:#b5561f}
+em.ital{font-style:italic;font-weight:600;color:var(--amber)}
+.light em.ital{color:#c0392b}
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--amber);color:var(--ink);padding:.7rem 1rem;border-radius:8px;font-weight:700}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--amber-2);outline-offset:3px;border-radius:6px}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:90;background:#0b0806;color:#e8dcc4;font-size:.78rem;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 14px;border-bottom:1px solid rgba(240,169,46,.25)}
+.ribbon a{color:var(--amber-2);font-weight:700;text-decoration:none}
+.ribbon a:hover{text-decoration:underline}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.4rem;border-radius:999px;border:0;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .25s var(--ease),background-color .2s,box-shadow .25s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-amber{background:var(--amber);color:#2a1700;box-shadow:0 10px 30px -12px rgba(240,169,46,.8)}
+.btn-amber:hover{background:var(--amber-2)}
+.btn-ghost{background:rgba(246,236,217,.06);color:var(--foam);box-shadow:inset 0 0 0 1.5px rgba(246,236,217,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--foam)}
+.btn-dark{background:var(--stout);color:var(--foam)}
+.btn-dark:hover{background:var(--stout-3)}
+.light .btn-ghost{color:var(--ink);background:transparent;box-shadow:inset 0 0 0 1.5px var(--line-l)}
+.light .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;height:var(--nav);z-index:80;transition:background-color .35s,border-color .35s,backdrop-filter .35s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(21,16,12,.82);backdrop-filter:saturate(1.3) blur(14px);-webkit-backdrop-filter:saturate(1.3) blur(14px);border-bottom-color:var(--line-d)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;min-height:44px;text-decoration:none}
+.brand img{height:40px;width:auto}
+.nav-links{display:flex;align-items:center;gap:1.8rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;color:#dccfb6;padding:.6rem 0;background:linear-gradient(var(--amber),var(--amber)) 0 85%/0 2px no-repeat;transition:background-size .3s var(--ease),color .2s}
+.nav-links a:hover{color:var(--foam);background-size:100% 2px}
+.nav .btn{min-height:44px;padding:0 1.1rem;font-size:.92rem}
+.menu-btn{display:none;width:46px;height:46px;border-radius:14px;border:1.5px solid var(--line-d);background:rgba(21,16,12,.6);cursor:pointer;place-items:center;color:var(--foam)}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:20px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease),background-color .2s}
+.menu-btn span{position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.sheet{position:fixed;inset:0;z-index:70;background:var(--stout);padding:calc(var(--ribbon) + var(--nav) + 24px) var(--gut) 120px;display:flex;flex-direction:column;gap:.2rem;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .35s var(--ease),transform .35s var(--ease),visibility 0s .35s}
+.sheet.open{opacity:1;visibility:visible;transform:none;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.sheet a{font:800 2.3rem/1.1 var(--display);text-decoration:none;padding:.55rem 0;border-bottom:1px solid var(--line-d);display:flex;justify-content:space-between;align-items:center}
+.sheet a span{font:600 .8rem var(--body);color:var(--amber);letter-spacing:.14em}
+.sheet .sheet-meta{margin-top:1.4rem;color:var(--muted);font-size:.95rem}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:calc(var(--ribbon) + var(--nav) + 40px) 0 clamp(48px,9vh,96px);overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#2a1a0c}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:38% 50%;transform:scale(1.14);animation:kenburns 2.6s var(--ease-out) forwards}
+@keyframes kenburns{to{transform:scale(1.02)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(21,16,12,.55) 0%,rgba(21,16,12,.15) 30%,rgba(21,16,12,.55) 60%,rgba(21,16,12,.96) 100%),linear-gradient(90deg,rgba(21,16,12,.75) 0%,rgba(21,16,12,.1) 65%)}
+#fizz{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(3rem,8.6vw,7.6rem);font-weight:900;line-height:.95;letter-spacing:-.035em;max-width:11.5ch;margin-bottom:1.4rem}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block;transform:translateY(105%);animation:lineup 1.1s var(--ease-out) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--amber-2)}
+@keyframes lineup{to{transform:none}}
+.hero .lead{color:#e4d7bf;font-size:clamp(1.05rem,1.6vw,1.22rem);margin-bottom:1.8rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.8rem}
+.hero .fade{opacity:0;transform:translateY(16px);animation:rise .9s var(--ease-out) forwards}
+.hero .d1{animation-delay:.45s}.hero .d2{animation-delay:.6s}.hero .d3{animation-delay:.75s}.hero .d4{animation-delay:.9s}
+@keyframes rise{to{opacity:1;transform:none}}
+.status{display:inline-flex;align-items:center;gap:.6rem;padding:.55rem .95rem;border-radius:999px;background:rgba(21,16,12,.55);box-shadow:inset 0 0 0 1px var(--line-d);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:.9rem;font-weight:600;color:#eadfc9}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--muted);flex:none;position:relative}
+.status.open i{background:#62d26f}
+.status.open i::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #62d26f;opacity:0;animation:ping 2s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(.4);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.hero-facts{position:absolute;right:var(--gut);bottom:0;display:flex;flex-direction:column;gap:.35rem;text-align:right;font-size:.85rem;color:var(--muted);letter-spacing:.04em}
+.hero-facts b{display:block;font:800 2.4rem/1 var(--display);color:var(--foam)}
+.scroll-cue{position:absolute;left:50%;bottom:18px;width:26px;height:42px;margin-left:-13px;border-radius:14px;box-shadow:inset 0 0 0 1.5px rgba(246,236,217,.4)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--amber);animation:cue 1.8s var(--ease) infinite}
+@keyframes cue{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{opacity:0}}
+
+/* POUR — signature */
+.pour{position:relative;height:430vh;background:radial-gradient(120% 70% at 70% 40%,#2c1f14 0%,var(--stout) 60%)}
+.pour-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;max-width:var(--wrap);margin:0 auto;padding:calc(var(--ribbon) + var(--nav) + 10px) var(--gut) 24px}
+.pour-copy{position:relative;min-height:420px}
+.pour-copy .eyebrow{margin-bottom:1rem}
+.pour-copy h2{font-size:clamp(2.2rem,4.6vw,4rem);margin-bottom:1.6rem;max-width:12ch}
+.steps{position:relative;min-height:220px}
+.step{position:absolute;inset:0 auto auto 0;max-width:30rem;opacity:0;transform:translateY(26px);transition:opacity .55s var(--ease),transform .7s var(--ease-out);pointer-events:none}
+.step.on{opacity:1;transform:none;pointer-events:auto}
+.step .num{font:700 .8rem var(--body);letter-spacing:.2em;color:var(--amber);margin-bottom:.4rem;display:block}
+.step h3{font-size:clamp(2rem,3.6vw,3rem);font-weight:900;margin-bottom:.6rem}
+.step p{color:#d8ccb4;font-size:1.08rem}
+.step p b{color:var(--foam)}
+.dots{display:flex;gap:8px;margin-top:1.4rem}
+.dots i{height:4px;width:28px;border-radius:2px;background:rgba(246,236,217,.18);overflow:hidden;position:relative}
+.dots i::after{content:"";position:absolute;inset:0;background:var(--amber);transform:scaleX(var(--f,0));transform-origin:left}
+.glass-wrap{position:relative;height:min(78svh,640px);display:grid;place-items:center}
+.glass-wrap svg{position:absolute;inset:0;margin:auto;height:100%;width:100%;overflow:visible}
+.glow{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(240,169,46,.35),transparent 65%);filter:blur(10px);opacity:var(--g,.4);transition:opacity .4s}
+.level-tag{position:absolute;right:0;top:50%;font:700 .78rem var(--body);letter-spacing:.16em;color:var(--muted);writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg)}
+.level-tag b{color:var(--amber);font-size:1.6rem;font-family:var(--display);letter-spacing:0;display:inline-block;margin-top:.3rem}
+.bub{animation:bub linear infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:0}10%{opacity:.85}90%{opacity:.7}100%{transform:translateY(-330px);opacity:0}}
+
+/* sections */
+.sec{padding:clamp(80px,12vw,150px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,60px)}
+.sec-head .lead{max-width:30rem}
+
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform 1.1s var(--ease-out)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(18% 0 0 0 round 22px);transition:clip-path 1.3s var(--ease-out)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0 round 22px)}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.split .w>span{display:inline-block;transform:translateY(110%);transition:transform .9s var(--ease-out);transition-delay:calc(var(--i)*55ms)}
+.split.in .w>span{transform:none}
+
+/* tap list */
+.taps{position:relative}
+.board-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.pill{display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .8rem;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line-l);font-size:.85rem;font-weight:600;color:var(--ink-muted)}
+.pill svg{width:16px;height:16px;color:#b5561f}
+.filters{display:flex;gap:.5rem;overflow-x:auto;padding:4px 2px 10px;margin:0 0 1.2rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 1.05rem;border-radius:999px;border:0;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line-l);font-weight:700;font-size:.92rem;cursor:pointer;color:var(--ink);transition:background-color .25s,color .25s,box-shadow .25s,transform .2s var(--ease)}
+.chip:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.chip:active{transform:scale(.96)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--foam);box-shadow:none}
+.taplist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tap{position:relative;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:22px 22px 22px 18px;background:#fff;border-radius:20px;box-shadow:0 1px 0 var(--line-l),0 0 0 1px var(--line-l);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s,opacity .4s var(--ease)}
+.tap:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(27,20,15,.45),0 0 0 1px var(--line-l)}
+.tap.dim{opacity:.22;transform:scale(.98)}
+.tap .no{position:absolute;right:18px;top:14px;font:800 .78rem var(--body);letter-spacing:.14em;color:#c6b79c}
+.tap h3{font-size:1.4rem;margin-bottom:.25rem}
+.tap p{color:var(--ink-muted);font-size:.95rem;line-height:1.4}
+.mini{width:46px;height:64px;position:relative;flex:none}
+.mini svg{width:100%;height:100%}
+.mini .liq{transform:scaleY(0);transform-origin:50% 100%;transform-box:fill-box;transition:transform 1.2s var(--ease-out);transition-delay:calc(var(--i,0)*90ms + .15s)}
+.mini .head{opacity:0;transform:translateY(8px);transform-box:fill-box;transition:opacity .4s, transform .8s var(--ease-out);transition-delay:calc(var(--i,0)*90ms + 1s)}
+.taplist.in .mini .liq{transform:scaleY(1)}
+.taplist.in .mini .head{opacity:1;transform:none}
+.take{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.take-card{padding:26px;border-radius:20px;background:var(--stout);color:var(--foam);display:flex;gap:18px;align-items:flex-start}
+.take-card svg{width:40px;height:40px;flex:none;color:var(--amber)}
+.take-card h3{font-size:1.35rem;margin-bottom:.35rem}
+.take-card p{color:var(--muted);font-size:.98rem}
+.flag{display:inline-block;margin-top:.7rem;padding:.25rem .65rem;border-radius:999px;background:rgba(226,87,127,.16);color:#ff9ab6;font-size:.8rem;font-weight:700}
+
+/* fruit */
+.fruit{position:relative;overflow:hidden;background:#5a1424;background:linear-gradient(160deg,#6e1a2c 0%,#3a0d17 70%)}
+.fruit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.fruit h2{font-size:clamp(2.4rem,6vw,5rem);margin-bottom:1.3rem}
+.fruit h2 em{color:#ffb3c6}
+.fruit .lead{color:#f2c9d2;margin-bottom:2rem}
+.fruit-photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/4.6}
+.fruit-photo img{width:100%;height:100%;object-fit:cover;object-position:30% 60%;transform:scale(1.12);will-change:transform}
+.duo{display:grid;gap:12px}
+.duo div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.duo i{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center}
+.duo b{display:block;font:800 1.2rem/1.2 var(--display)}
+.duo span{color:#f2c9d2;font-size:.92rem}
+.petals{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.petals span{position:absolute;top:-30px;width:12px;height:16px;border-radius:60% 60% 60% 0;background:#ff8fae;opacity:.55;animation:fall linear infinite}
+@keyframes fall{0%{transform:translate3d(0,-20px,0) rotate(0)}100%{transform:translate3d(60px,110vh,0) rotate(540deg)}}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,96px);align-items:start}
+.story h2{margin-bottom:1.3rem;max-width:12ch}
+.story .lead{margin-bottom:2.4rem}
+.timeline{position:relative;list-style:none;margin:0;padding:0 0 0 34px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line-l)}
+.timeline::after{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--amber),#c0392b);transform-origin:top;transform:scaleY(var(--tl,0))}
+.timeline li{position:relative;padding:0 0 26px}
+.timeline li::before{content:"";position:absolute;left:-31px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 2px #cdbd9f;transition:box-shadow .4s,background-color .4s}
+.timeline li.hit::before{background:var(--amber);box-shadow:0 0 0 5px rgba(240,169,46,.22)}
+.timeline b{display:block;font:900 1.5rem/1 var(--display);margin-bottom:.3rem}
+.timeline span{color:var(--ink-muted)}
+.story-photos{position:relative;padding-top:10px;margin-bottom:110px}
+.story-photos figure{margin:0}
+.story-photos .p-team{margin-left:auto}
+.polaroid{background:#fff;padding:12px 12px 14px;border-radius:6px;box-shadow:0 30px 60px -30px rgba(27,20,15,.55),0 0 0 1px rgba(27,20,15,.06)}
+.polaroid img{width:100%;border-radius:2px;aspect-ratio:var(--ar,1);object-fit:cover}
+.polaroid figcaption{font:600 .88rem/1.3 var(--body);color:var(--ink-muted);margin-top:10px}
+.polaroid figcaption b{display:block;font:800 1.05rem var(--display);color:var(--ink)}
+.p-team{width:min(300px,56%);--ar:330/440;margin-left:auto;transform:rotate(2deg)}
+.p-dog{position:absolute;left:0;bottom:-110px;width:min(190px,36%);--ar:214/309;transform:rotate(-5deg);z-index:2}
+.story-photos [data-reveal]{transition:opacity .9s var(--ease),transform 1.2s var(--ease-out)}
+.p-team[data-reveal]{transform:rotate(8deg) translateY(50px)}
+.p-team[data-reveal].in{transform:rotate(2deg)}
+.p-dog[data-reveal]{transform:rotate(-14deg) translate(-30px,60px)}
+.p-dog[data-reveal].in{transform:rotate(-5deg)}
+.fest{margin-top:2.4rem;padding:22px;border-radius:20px;background:#fff;box-shadow:0 0 0 1px var(--line-l);display:flex;gap:16px;align-items:center}
+.fest svg{width:44px;height:44px;flex:none;color:#c0392b}
+.fest p{color:var(--ink-muted)}
+.fest b{color:var(--ink)}
+
+/* life */
+.life{background:var(--stout-2);overflow:hidden}
+.board{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
+.board figure{margin:0}
+.board .polaroid{transition:transform .5s var(--ease),box-shadow .5s}
+.board .polaroid:hover{transform:rotate(0) scale(1.03) !important;z-index:3;position:relative}
+.b1{grid-column:1/5;--ar:201/168;transform:rotate(-3deg)}
+.b2{grid-column:5/9;--ar:400/266;transform:rotate(2deg);margin-top:50px !important}
+.b3{grid-column:9/13;--ar:397/341;transform:rotate(-1.5deg)}
+.b4{grid-column:2/6;--ar:242/175;transform:rotate(2.5deg);margin-top:-10px !important}
+.b5{grid-column:6/9;--ar:227/170;transform:rotate(-2deg);margin-top:30px !important}
+.b6{grid-column:9/12;--ar:250/172;transform:rotate(3deg)}
+.board [data-reveal]{opacity:0}
+.board [data-reveal].in{opacity:1}
+.drop{animation:none}
+.board .in{animation:drop .9s var(--ease-out) both}
+@keyframes drop{from{translate:0 -60px;scale:1.08}to{translate:0 0;scale:1}}
+.life .polaroid figcaption{color:#7a6a58}
+
+/* events */
+.events-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:start}
+.next{position:sticky;top:calc(var(--ribbon) + var(--nav) + 24px);padding:30px;border-radius:24px;background:linear-gradient(150deg,#3a2615,#1e1711);box-shadow:inset 0 0 0 1px var(--line-d);overflow:hidden}
+.next .tag{font:700 .75rem var(--body);letter-spacing:.18em;color:var(--amber);text-transform:uppercase}
+.next .big{font:900 clamp(4rem,9vw,7rem)/.9 var(--display);margin:.6rem 0 .2rem;letter-spacing:-.04em}
+.next .mo{font:700 1rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.next h3{font-size:1.7rem;margin:1.2rem 0 .5rem}
+.next p{color:var(--muted)}
+.next .notes{position:absolute;right:-10px;top:-10px;width:160px;height:160px;opacity:.5}
+.notes path{animation:note 4s ease-in-out infinite;transform-box:fill-box}
+.notes path:nth-child(2){animation-delay:-1.3s}.notes path:nth-child(3){animation-delay:-2.6s}
+@keyframes note{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-10px) rotate(6deg)}}
+.ev-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-d)}
+.ev{display:grid;grid-template-columns:78px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line-d);align-items:start}
+.ev .d{font:900 2rem/1 var(--display)}
+.ev .d small{display:block;font:700 .72rem var(--body);letter-spacing:.16em;color:var(--amber);margin-top:.3rem;text-transform:uppercase}
+.ev h3{font-size:1.25rem;margin-bottom:.25rem}
+.ev p{color:var(--muted);font-size:.95rem}
+.ev .where{display:inline-block;margin-top:.45rem;font-size:.78rem;font-weight:700;letter-spacing:.06em;padding:.2rem .6rem;border-radius:999px;background:rgba(240,169,46,.12);color:var(--amber-2)}
+.ev .where.off{background:rgba(246,236,217,.08);color:#d9ccb3}
+.ev.past{display:none}
+
+/* visit */
+.visit{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.visit-bg{position:absolute;inset:-8% 0;z-index:-2}
+.visit-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;will-change:transform}
+.visit::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(21,16,12,.88),rgba(21,16,12,.55) 45%,rgba(21,16,12,.92))}
+.visit-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,6vw,80px);align-items:end}
+.addr{font:900 clamp(2.6rem,7.4vw,6.4rem)/.92 var(--display);letter-spacing:-.035em;margin-bottom:1.2rem}
+.addr em{font-style:italic;font-weight:600;color:var(--amber-2)}
+.visit .lead{color:#e4d7bf;margin-bottom:1.8rem}
+.hours{padding:26px;border-radius:22px;background:rgba(21,16,12,.7);box-shadow:inset 0 0 0 1px var(--line-d);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hours h3{font-size:1.4rem;margin-bottom:1rem}
+.hours dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:0}
+.hours dt,.hours dd{margin:0;padding:.7rem 0;border-bottom:1px solid var(--line-d)}
+.hours dd{text-align:right;color:var(--muted)}
+.hours .today{color:var(--amber-2);font-weight:700}
+.hours .today+dd{color:var(--amber-2);font-weight:700}
+.hours .note{margin-top:1rem;font-size:.9rem;color:var(--muted)}
+
+/* form */
+.ask-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:start}
+.ask h2{margin-bottom:1.2rem}
+.contact-line{display:flex;align-items:center;gap:.8rem;margin-top:1.8rem;font-weight:700;font-size:1.05rem;min-height:44px;text-decoration:none}
+.contact-line span{width:44px;height:44px;border-radius:50%;background:var(--stout);color:var(--amber);display:grid;place-items:center}
+.contact-line svg{width:20px;height:20px}
+.contact-line:hover u{text-decoration-thickness:2px}
+form.card{background:#fff;padding:clamp(22px,3vw,36px);border-radius:24px;box-shadow:0 0 0 1px var(--line-l),0 30px 60px -40px rgba(27,20,15,.5);display:grid;gap:14px}
+.field{display:grid;gap:6px}
+.field label{font-weight:700;font-size:.9rem}
+.field input,.field textarea{width:100%;min-height:50px;padding:.8rem 1rem;border-radius:14px;border:1.5px solid var(--line-l);background:var(--paper);font-size:1rem;transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field textarea:focus{outline:none;border-color:#b5561f;box-shadow:0 0 0 4px rgba(240,169,46,.25)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;border:0;margin:0;padding:0}
+.topics legend{font-weight:700;font-size:.9rem;margin-bottom:6px;padding:0}
+.topics label{position:relative}
+.topics input{position:absolute;opacity:0;width:1px;height:1px}
+.topics span{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line-l);font-weight:600;font-size:.92rem;cursor:pointer;transition:background-color .2s,color .2s}
+.topics input:checked+span{background:var(--ink);color:var(--foam);box-shadow:none}
+.topics input:focus-visible+span{outline:3px solid var(--amber);outline-offset:2px}
+.sent{display:none;padding:14px 16px;border-radius:14px;background:#eef8ea;color:#24561f;font-weight:600;box-shadow:inset 0 0 0 1px #bfe0b4}
+.sent.show{display:block;animation:rise .5s var(--ease-out)}
+
+/* footer */
+footer{background:#0b0806;color:var(--muted);padding:56px 0 40px;font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-start}
+.foot img{height:56px;width:auto;margin-bottom:12px}
+.foot a{text-decoration:none;color:#e4d7bf}
+.foot a:hover{text-decoration:underline}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.foot ul a{display:inline-flex;min-height:36px;align-items:center}
+.credit{margin-top:36px;padding-top:20px;border-top:1px solid var(--line-d);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* mobile bar */
+.mbar{display:none}
+
+@media (max-width:1024px){
+  .taplist{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  :root{--ribbon:40px;--nav:62px;--bar:calc(70px + env(safe-area-inset-bottom))}
+  .ribbon{font-size:.7rem;line-height:1.25}
+  .nav-links,.nav .btn{display:none}
+  .menu-btn{display:grid}
+  .brand img{height:36px}
+  .hero{align-items:flex-end;padding-bottom:40px}
+  .hero h1{font-size:clamp(2.9rem,14vw,4.6rem)}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-facts{display:none}
+  .scroll-cue{left:auto;right:var(--gut);margin-left:0;bottom:44px}
+  .pour{height:400vh}
+  .pour-stage{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding-top:calc(var(--ribbon) + var(--nav) + 12px);padding-bottom:calc(var(--bar) + 10px)}
+  .pour-copy{min-height:0;order:2}
+  .pour-copy h2{display:none}
+  .pour-copy .eyebrow{display:none}
+  .steps{min-height:186px}
+  .step h3{font-size:2rem;margin-bottom:.35rem}
+  .step p{font-size:1rem}
+  .pour-copy{flex:none}
+  .glass-wrap{order:1;flex:1 1 0;min-height:0;height:auto;width:100%}
+  .level-tag{right:4px}
+  .taplist{grid-template-columns:1fr;gap:10px}
+  .tap{padding:16px 16px 16px 14px}
+  .take{grid-template-columns:1fr}
+  .fruit-grid,.story-grid,.events-grid,.visit-grid,.ask-grid{grid-template-columns:1fr}
+  .fruit-photo{aspect-ratio:4/3.6;order:-1}
+  .story-photos{min-height:470px;margin:10px 0 0}
+  .p-dog{bottom:0}
+  .p-team{width:57%}
+  .p-dog{width:40%}
+  .board{grid-template-columns:repeat(2,1fr);gap:14px}
+  .board figure{grid-column:auto !important;margin-top:0 !important}
+  .board .polaroid{padding:8px 8px 10px}
+  .board .polaroid figcaption{font-size:.78rem}
+  .board .polaroid figcaption b{font-size:.92rem}
+  .next{position:relative;top:0}
+  .row2{grid-template-columns:1fr}
+  .visit{min-height:auto;padding:110px 0 90px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:85;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,8,6,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line-d);transform:translateY(110%);transition:transform .45s var(--ease-out)}
+  .mbar.show{transform:none}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:50px;border-radius:14px;text-decoration:none;font-weight:700;font-size:.92rem;background:rgba(246,236,217,.08);color:var(--foam)}
+  .mbar a svg{width:18px;height:18px}
+  .mbar a.pri{background:var(--amber);color:#2a1700}
+  footer{padding-bottom:calc(var(--bar) + 30px)}
+}
+@media (max-width:380px){.hero h1{font-size:2.7rem}.mbar a{font-size:.85rem}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;transition-delay:0s !important;scroll-behavior:auto !important}
+  .hero-bg img{transform:none}
+  .hero h1 .ln>span,.hero .fade{transform:none;opacity:1}
+  [data-reveal],.split .w>span{opacity:1 !important;transform:none !important;clip-path:none !important}
+  .pour{height:auto}
+  .pour-stage{position:relative;height:auto;min-height:100svh}
+  .step{position:relative;opacity:1;transform:none;margin-bottom:1.4rem}
+  .steps{min-height:0}
+  .petals,#fizz{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="ribbon" role="note">
+  <p>Concept preview made for Brocklebank Craft Brewing by <a href="https://shubhsitedeveloper.github.io/" target="_blank" rel="noopener">Shubhsitedeveloper</a>. Not the official website.</p>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Brocklebank Craft Brewing, back to top"><img src="assets/logo.webp" alt="Brocklebank Craft Brewing, Tunbridge VT" width="561" height="266"></a>
+    <ul class="nav-links">
+      <li><a href="#taps">On tap</a></li>
+      <li><a href="#story">Our story</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-amber" href="mailto:anne@brocklebankvt.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email Anne</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+
+<nav class="sheet" id="sheet" aria-label="Mobile">
+  <a href="#taps">On tap <span>01</span></a>
+  <a href="#story">Our story <span>02</span></a>
+  <a href="#events">Events <span>03</span></a>
+  <a href="#visit">Visit <span>04</span></a>
+  <a href="#ask">Get in touch <span>05</span></a>
+  <p class="sheet-meta">357 Dickerman Hill Road, Tunbridge, VT<br>Fridays 3-7 pm &middot; Saturdays 12-6 pm</p>
+</nav>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="hero-bg"><img src="assets/hero.webp" alt="Beer pouring from a tap into a glass" width="1600" height="1067" fetchpriority="high"></div>
+  <canvas id="fizz" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="eyebrow fade d1">Tunbridge, Vermont &middot; Since 2015</p>
+    <h1 id="h1"><span class="ln"><span>Craft beer</span></span><span class="ln"><span>from an old</span></span><span class="ln"><span><em>dairy farm.</em></span></span></h1>
+    <p class="lead fade d2">A one-and-a-half barrel nanobrewery with nine beers on tap for tastes and growler fills. Pilsner, IPA, fruit beer, dark beer and more.</p>
+    <div class="hero-actions fade d3">
+      <a class="btn btn-amber" href="#taps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h10l-1 16H7z"/><path d="M16 8h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2.4"/><path d="M6.5 9h9"/></svg>See what's on tap</a>
+      <a class="btn btn-ghost" href="#visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Plan your visit</a>
+    </div>
+    <p class="fade d4"><span class="status" id="status"><i></i><span id="statusText">Taproom: Fridays 3-7 pm, Saturdays 12-6 pm</span></span></p>
+    <div class="hero-facts fade d4" aria-hidden="true"><span><b>9</b>beers on tap</span><span><b>1.5</b>barrel brewhouse</span></div>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- POUR (signature) -->
+<section class="pour" id="pour" aria-labelledby="pourTitle">
+  <div class="pour-stage">
+    <div class="pour-copy">
+      <p class="eyebrow">Nine taps, one small brewhouse</p>
+      <h2 id="pourTitle">Pour yourself a <em class="ital">tour</em> of the board.</h2>
+      <div class="steps" id="steps">
+        <div class="step on"><span class="num">01 / 04 &middot; Pilsner</span><h3>Crisp and golden.</h3><p><b>Stack O'Lee</b>, a pilsner with American hops, and <b>Runaway Queen</b>, a pilsner with Loral hops.</p></div>
+        <div class="step"><span class="num">02 / 04 &middot; IPA</span><h3>Big on hops.</h3><p><b>Timber Rattler</b> is billed as an IPA and a half. Taste it first, then fill a growler.</p></div>
+        <div class="step"><span class="num">03 / 04 &middot; Fruit beer</span><h3>Fruit and flowers.</h3><p><b>Mrs. Kra Bopple</b>, a crabapple bier, and <b>Jim Dandy</b>, a dandelion pilsner.</p></div>
+        <div class="step"><span class="num">04 / 04 &middot; Dark beer</span><h3>Slow and deep.</h3><p><b>Rooney</b>, a stout, and <b>Bats in the Belfry</b>, a bourbon barrel-aged brown ale.</p></div>
+      </div>
+      <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="glass-wrap" aria-hidden="true">
+      <div class="glow" id="glow"></div>
+      <svg viewBox="0 0 240 420" id="glass">
+        <defs>
+          <clipPath id="gclip"><path d="M30 92 L210 92 L186 392 Q184 402 174 402 L66 402 Q56 402 54 392 Z"/></clipPath>
+          <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".12" stop-color="#fff" stop-opacity=".35"/><stop offset=".2" stop-color="#fff" stop-opacity="0"/><stop offset=".82" stop-color="#fff" stop-opacity="0"/><stop offset=".9" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <linearGradient id="depth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+        </defs>
+        <!-- tap faucet -->
+        <g>
+          <rect x="96" y="0" width="48" height="26" rx="6" fill="#2a2119"/>
+          <rect x="108" y="6" width="24" height="10" rx="3" fill="#e2577f"/>
+          <path d="M112 26h16v18a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z" fill="#c9c2b6"/>
+          <rect x="114" y="48" width="12" height="10" rx="2" fill="#a59d90"/>
+        </g>
+        <rect id="stream" x="117" y="58" width="6" height="300" rx="3" fill="#f0b43a" opacity=".95"/>
+        <g clip-path="url(#gclip)">
+          <rect x="0" y="80" width="240" height="340" fill="rgba(246,236,217,.04)"/>
+          <g id="liquid" transform="translate(0 360)">
+            <rect class="lc" x="0" y="0" width="240" height="340" fill="#f3c44f"/>
+            <rect class="lc" x="0" y="0" width="240" height="340" fill="#e2922a" opacity="0"/>
+            <rect class="lc" x="0" y="0" width="240" height="340" fill="#b42e48" opacity="0"/>
+            <rect class="lc" x="0" y="0" width="240" height="340" fill="#2b150c" opacity="0"/>
+            <rect x="0" y="0" width="240" height="340" fill="url(#depth)"/>
+            <g id="bubbles" fill="#fff8e6"></g>
+            <g id="foam">
+              <rect x="0" y="-26" width="240" height="30" fill="#f7ecd6"/>
+              <circle cx="40" cy="-26" r="12" fill="#f7ecd6"/><circle cx="70" cy="-30" r="14" fill="#fbf3e2"/><circle cx="104" cy="-27" r="13" fill="#f7ecd6"/><circle cx="138" cy="-31" r="15" fill="#fbf3e2"/><circle cx="172" cy="-26" r="13" fill="#f7ecd6"/><circle cx="200" cy="-29" r="12" fill="#fbf3e2"/>
+            </g>
+          </g>
+        </g>
+        <path d="M30 92 L210 92 L186 392 Q184 402 174 402 L66 402 Q56 402 54 392 Z" fill="url(#shine)" stroke="rgba(246,236,217,.55)" stroke-width="3"/>
+        <path d="M54 394 Q120 410 186 394" fill="none" stroke="rgba(246,236,217,.3)" stroke-width="2"/>
+      </svg>
+      <p class="level-tag">Fill <b id="pct">0%</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- TAP LIST -->
+<section class="sec light taps" id="taps" aria-labelledby="tapsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Tastes &amp; growlers</p>
+        <h2 id="tapsTitle" class="split" data-split>On tap at the brewery</h2>
+      </div>
+      <p class="lead" data-reveal>Nine beers for samples and growler fills, the way the board read on Friday, November 27, and Saturday, November 28.</p>
+    </div>
+    <div class="board-meta" data-reveal>
+      <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Fri Nov 27 &amp; Sat Nov 28</span>
+      <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3h10l-1 18H8z"/></svg>9 taps</span>
+    </div>
+    <div class="filters" role="group" aria-label="Filter beers by style">
+      <button class="chip" aria-pressed="true" data-f="all">All nine</button>
+      <button class="chip" aria-pressed="false" data-f="pils">Pilsners</button>
+      <button class="chip" aria-pressed="false" data-f="fruit">Fruit &amp; flower</button>
+      <button class="chip" aria-pressed="false" data-f="hop">IPA &amp; ale</button>
+      <button class="chip" aria-pressed="false" data-f="dark">Dark</button>
+    </div>
+    <ul class="taplist" id="taplist"></ul>
+    <div class="take">
+      <div class="take-card" data-reveal>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M19 4h10v6l5 6v26a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3V16l5-6z"/><path d="M14 24h20"/><path d="M19 10h10"/></svg>
+        <div><h3>Growlers to go</h3><p>64 oz or 32 oz, with a $6 deposit for either size. Taste first, then fill.</p></div>
+      </div>
+      <div class="take-card" data-reveal>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="10" width="13" height="30" rx="3"/><rect x="27" y="10" width="13" height="30" rx="3"/><path d="M8 17h13M27 17h13"/></svg>
+        <div><h3>16-oz cans</h3><p>Singles, 4-packs, or make your own mix-pack.</p><span class="flag">Out of cans right now</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FRUIT -->
+<section class="sec fruit" id="fruit" aria-labelledby="fruitTitle">
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="wrap fruit-grid">
+    <div>
+      <p class="eyebrow" style="color:#ffb3c6">The fruit side of the board</p>
+      <h2 id="fruitTitle" class="split" data-split>Crabapple. Dandelion. <em>Why not?</em></h2>
+      <p class="lead" data-reveal>Fruit beers sit right next to the pilsners and stouts here. Ask for a taste of each and find your favorite before you fill a growler.</p>
+      <div class="duo" data-reveal>
+        <div><i style="background:#b42e48"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="14" r="7" fill="#ffd0db"/><path d="M12 7c0-2 1-3 3-4" stroke="#7bd27b" stroke-width="2" fill="none" stroke-linecap="round"/></svg></i><p><b>Mrs. Kra Bopple</b><span>Crabapple bier</span></p></div>
+        <div><i style="background:#e8b923"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g fill="#fff6c9"><circle cx="12" cy="12" r="3"/><path d="M12 2l1.5 6h-3zM12 22l-1.5-6h3zM2 12l6-1.5v3zM22 12l-6 1.5v-3zM5 5l5 3-2 2zM19 19l-5-3 2-2zM19 5l-3 5-2-2zM5 19l3-5 2 2z"/></g></svg></i><p><b>Jim Dandy</b><span>Dandelion pilsner</span></p></div>
+      </div>
+    </div>
+    <div class="fruit-photo" data-reveal="clip"><img id="fruitImg" src="assets/flight.webp" alt="A tasting flight of beers from pale gold to ruby red on a wooden bar" width="1400" height="1050" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="sec light story" id="story" aria-labelledby="storyTitle">
+  <div class="wrap story-grid">
+    <div>
+      <p class="eyebrow">About the brewery</p>
+      <h2 id="storyTitle" class="split" data-split>Two families, one tiny brewhouse.</h2>
+      <p class="lead" data-reveal>Brocklebank was started by Ben and Anne Linehan in Tunbridge. They brew all kinds of beers, including IPAs, pilsners, stouts and fruit beers, one and a half barrels at a time.</p>
+      <ol class="timeline" id="timeline">
+        <li><b>2009</b><span>Ben starts brewing.</span></li>
+        <li><b>2015</b><span>Brocklebank opens in Tunbridge.</span></li>
+        <li><b>2018</b><span>Brew Dog Otis comes on board.</span></li>
+        <li><b>2024</b><span>Brooke and Billy Martin join the team.</span></li>
+        <li><b>2025</b><span>Brooke and Billy become partners.</span></li>
+      </ol>
+      <div class="fest" data-reveal>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40 24 8l18 32z"/><path d="M24 8v32M15 40l9-14 9 14"/></svg>
+        <p><b>Vermont Nanobrewery Festival.</b> Anne organizes the annual Vermont Nanobrewery Festival.</p>
+      </div>
+    </div>
+    <div class="story-photos">
+      <figure class="polaroid p-team" data-reveal><img src="assets/team-hops.webp" alt="Anne, Brooke, Billy and Ben with Otis the dog in a hop yard" width="330" height="440" loading="lazy"><figcaption><b>At Champlain Valley Hops</b>Anne, Brooke, Billy, Ben and Otis.</figcaption></figure>
+      <figure class="polaroid p-dog" data-reveal><img src="assets/stack-olee.webp" alt="Stack O'Lee, a white dog" width="214" height="309" loading="lazy"><figcaption><b>Stack O'Lee</b>Founding Brew Dog, 2006-2017.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- LIFE -->
+<section class="sec life" id="life" aria-labelledby="lifeTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">At the taproom</p>
+        <h2 id="lifeTitle" class="split" data-split>Bring the truck. Stay for a tune.</h2>
+      </div>
+      <p class="lead" data-reveal>The taproom sits on a former dairy farm in beautiful Tunbridge. Join in for vintage vehicle nights, music sessions and other events.</p>
+    </div>
+    <div class="board">
+      <figure class="polaroid b1" data-reveal><img src="assets/taproom-building.webp" alt="The wooden taproom building with a clover sign" width="201" height="168" loading="lazy"><figcaption><b>The taproom</b>357 Dickerman Hill Road</figcaption></figure>
+      <figure class="polaroid b2" data-reveal><img src="assets/vehicle-night.webp" alt="Classic cars and trucks parked outside the farm buildings" width="400" height="266" loading="lazy"><figcaption><b>Vintage vehicle nights</b>Hoods up at the taproom.</figcaption></figure>
+      <figure class="polaroid b3" data-reveal><img src="assets/celtic-session.webp" alt="Musicians playing fiddle, whistle and guitar in the taproom" width="397" height="341" loading="lazy"><figcaption><b>Music sessions</b>Celtic Saturdays.</figcaption></figure>
+      <figure class="polaroid b4" data-reveal><img src="assets/chalkboard.webp" alt="The Brocklebank chalkboard beer menu" width="242" height="175" loading="lazy"><figcaption><b>The board</b>Ask what's pouring.</figcaption></figure>
+      <figure class="polaroid b5" data-reveal><img src="assets/pilsner.webp" alt="A pilsner in a Brocklebank glass" width="227" height="170" loading="lazy"><figcaption><b>A fresh pour</b>In the Brocklebank glass.</figcaption></figure>
+      <figure class="polaroid b6" data-reveal><img src="assets/truck.webp" alt="A yellow and white pickup with the Brocklebank logo" width="250" height="172" loading="lazy"><figcaption><b>The Brocklebank truck</b>Logo on the door.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="sec" id="events" aria-labelledby="evTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Events</p>
+        <h2 id="evTitle" class="split" data-split>Music, pints and a Christmas party.</h2>
+      </div>
+      <p class="lead" data-reveal>Saturday Sessions at the taproom, plus Jim Rooney Presents at Seven Stars Art Center in Sharon.</p>
+    </div>
+    <div class="events-grid">
+      <div class="next" data-reveal id="next">
+        <svg class="notes" viewBox="0 0 160 160" fill="#f0a92e" aria-hidden="true"><path d="M40 40v50a12 10 0 1 1-6-9V44l40-8v44a12 10 0 1 1-6-9V30z"/><path d="M118 70v34a10 8 0 1 1-5-7V70z"/><path d="M96 20v30a9 7 0 1 1-5-6V20z"/></svg>
+        <p class="tag">Next up</p>
+        <p class="big" id="nextDay">19</p>
+        <p class="mo" id="nextMo">Saturday &middot; December</p>
+        <h3 id="nextTitle">Nine Beers a-Brewin'</h3>
+        <p id="nextText">The annual Christmas party at the taproom, 3:00-6:00 pm. Live music, delicious food, and full pours.</p>
+      </div>
+      <ul class="ev-list" id="evList"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit" aria-labelledby="visitTitle">
+  <div class="visit-bg"><img id="visitImg" src="assets/barn.webp" alt="" width="1600" height="1066" loading="lazy"></div>
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Visit the taproom</p>
+      <h2 id="visitTitle" class="addr split" data-split>357 Dickerman Hill Road, <em>Tunbridge.</em></h2>
+      <p class="lead" data-reveal>Your GPS might call it Dickerman Road in Chelsea, Vermont. The brewery sits right on the town line.</p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-amber" href="https://www.google.com/maps/search/?api=1&amp;query=357+Dickerman+Hill+Road+Tunbridge+VT" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2-8z"/></svg>Get directions</a>
+        <a class="btn btn-ghost" href="mailto:anne@brocklebankvt.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email Anne</a>
+      </div>
+    </div>
+    <div class="hours" data-reveal>
+      <h3>Taproom hours</h3>
+      <dl id="hours">
+        <dt data-d="5">Friday</dt><dd>3-7 pm</dd>
+        <dt data-d="6">Saturday</dt><dd>12-6 pm</dd>
+        <dt data-d="0">Sunday to Thursday</dt><dd>Closed</dd>
+      </dl>
+      <p class="note">Nine beers on tap for samples and growler fills.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ASK -->
+<section class="sec light ask" id="ask" aria-labelledby="askTitle">
+  <div class="wrap ask-grid">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2 id="askTitle" class="split" data-split>Questions about a growler or an event?</h2>
+      <p class="lead" data-reveal>Send a note about what's pouring, the Christmas party or the Vermont NanoFest.</p>
+      <a class="contact-line" href="mailto:anne@brocklebankvt.com"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><u>anne@brocklebankvt.com</u></a>
+    </div>
+    <form class="card" id="askForm" novalidate data-reveal>
+      <div class="row2">
+        <div class="field"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <fieldset class="topics">
+        <legend>What's it about?</legend>
+        <label><input type="radio" name="topic" value="taps" checked><span>What's on tap</span></label>
+        <label><input type="radio" name="topic" value="growlers"><span>Growlers &amp; cans</span></label>
+        <label><input type="radio" name="topic" value="events"><span>Events</span></label>
+        <label><input type="radio" name="topic" value="fest"><span>NanoFest</span></label>
+      </fieldset>
+      <div class="field"><label for="fMsg">Message</label><textarea id="fMsg" name="message"></textarea></div>
+      <button class="btn btn-dark" type="submit">Send message</button>
+      <p class="sent" id="sent" role="status">This is a preview. On the live site this goes straight to your inbox.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="assets/logo.webp" alt="Brocklebank Craft Brewing" width="561" height="266" loading="lazy">
+        <p>Hand-crafted ales brewed in Tunbridge, Vermont, since 2015.</p>
+      </div>
+      <div>
+        <p style="color:#e4d7bf;font-weight:700;margin-bottom:6px">Taproom</p>
+        <p>357 Dickerman Hill Road<br>Tunbridge, Vermont<br>Fri 3-7 pm &middot; Sat 12-6 pm</p>
+      </div>
+      <ul>
+        <li><a href="#taps">On tap</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="mailto:anne@brocklebankvt.com">anne@brocklebankvt.com</a></li>
+      </ul>
+    </div>
+    <div class="credit">
+      <span>&copy; Brocklebank Craft Brewing. Concept preview by <a href="https://shubhsitedeveloper.github.io/" target="_blank" rel="noopener">Shubhsitedeveloper</a>, not the official website.</span>
+      <span>Photos: Brocklebank Craft Brewing and Unsplash.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="mailto:anne@brocklebankvt.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=357+Dickerman+Hill+Road+Tunbridge+VT" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2-8z"/></svg>Directions</a>
+  <a class="pri" href="#taps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h10l-1 16H7z"/><path d="M6.5 9h9"/></svg>On tap</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* ---------- tap list ---------- */
+  var beers = [
+    ["Stack O'Lee","Pilsner with American hops","pils","#f3c44f"],
+    ["Jim Dandy","Dandelion pilsner","pils fruit","#f0cf4a"],
+    ["Mrs. Kra Bopple","Crabapple bier","fruit","#b42e48"],
+    ["Boo Boo's","Ball enthusiast ale","hop","#d98b2b"],
+    ["Bats in the Belfry","Bourbon barrel-aged brown ale","dark","#6b3518"],
+    ["Runaway Queen","Pilsner with Loral hops","pils","#eebd45"],
+    ["Timber Rattler","IPA and a half","hop","#e2922a"],
+    ["Rooney","Stout","dark","#24120a"],
+    ["Rotating Tap","Stop in to see what's on tap!","rot","#c9a36b"]
+  ];
+  var tl = $("#taplist");
+  tl.innerHTML = beers.map(function(b,i){
+    var q = b[2]==="rot" ? '<text x="23" y="48" text-anchor="middle" font-family="Fraunces,serif" font-weight="900" font-size="18" fill="#fff">?</text>' : '';
+    return '<li class="tap" data-c="'+b[2]+'" style="--i:'+i+'"><span class="no">'+String(i+1).padStart(2,"0")+'</span>'+
+      '<span class="mini" aria-hidden="true"><svg viewBox="0 0 46 64"><defs><clipPath id="mc'+i+'"><path d="M4 6h38l-4 54H8z"/></clipPath></defs>'+
+      '<g clip-path="url(#mc'+i+')"><rect class="liq" x="0" y="14" width="46" height="50" fill="'+b[3]+'"/><rect class="head" x="0" y="6" width="46" height="9" fill="#f7ecd6"/></g>'+q+
+      '<path d="M4 6h38l-4 54H8z" fill="none" stroke="#1b140f" stroke-opacity=".25" stroke-width="2"/></svg></span>'+
+      '<div><h3>'+b[0]+'</h3><p>'+b[1]+'</p></div></li>';
+  }).join("");
+  $$(".chip").forEach(function(c){
+    c.addEventListener("click",function(){
+      $$(".chip").forEach(function(x){x.setAttribute("aria-pressed", x===c?"true":"false")});
+      var f=c.dataset.f;
+      $$(".tap").forEach(function(t){
+        var on = f==="all" || t.dataset.c.split(" ").indexOf(f)>-1 || t.dataset.c==="rot";
+        t.classList.toggle("dim",!on);
+      });
+    });
+  });
+
+  /* ---------- split headings ---------- */
+  $$("[data-split]").forEach(function(h){
+    var i=0;
+    (function walk(node){
+      $$(":scope > *",node); // noop for older
+      Array.prototype.slice.call(node.childNodes).forEach(function(n){
+        if(n.nodeType===3){
+          var frag=document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(part){
+            if(!part) return;
+            if(/^\s+$/.test(part)){frag.appendChild(document.createTextNode(" "));return;}
+            var w=document.createElement("span");w.className="w";
+            var s=document.createElement("span");s.style.setProperty("--i",i++);s.textContent=part;
+            w.appendChild(s);frag.appendChild(w);
+          });
+          node.replaceChild(frag,n);
+        } else if(n.nodeType===1){ walk(n); }
+      });
+    })(h);
+  });
+
+  /* ---------- reveals ---------- */
+  var revealEls = $$("[data-reveal],[data-split],#taplist");
+  if(RM || !("IntersectionObserver" in window)){
+    revealEls.forEach(function(e){e.classList.add("in")});
+  } else {
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} });
+    },{rootMargin:"0px 0px -12% 0px",threshold:.08});
+    revealEls.forEach(function(e){io.observe(e)});
+  }
+
+  /* ---------- nav / menu / bar ---------- */
+  var nav=$("#nav"), mbar=$("#mbar"), btn=$("#menuBtn"), sheet=$("#sheet");
+  function setMenu(open){
+    btn.setAttribute("aria-expanded",open?"true":"false");
+    btn.setAttribute("aria-label",open?"Close menu":"Open menu");
+    sheet.classList.toggle("open",open);
+    document.body.style.overflow=open?"hidden":"";
+  }
+  btn.addEventListener("click",function(){setMenu(btn.getAttribute("aria-expanded")!=="true")});
+  $$("a",sheet).forEach(function(a){a.addEventListener("click",function(){setMenu(false)})});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false)});
+
+  /* ---------- open status (America/New_York) ---------- */
+  function vtNow(){
+    try{
+      var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+      var o={};p.forEach(function(x){o[x.type]=x.value});
+      var days={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+      return {d:days[o.weekday],h:(parseInt(o.hour,10)%24)+parseInt(o.minute,10)/60};
+    }catch(e){var n=new Date();return {d:n.getDay(),h:n.getHours()+n.getMinutes()/60};}
+  }
+  (function(){
+    var t=vtNow(), st=$("#status"), tx=$("#statusText"), msg;
+    if(t.d===5 && t.h>=15 && t.h<19){msg="Open now in Tunbridge, pouring till 7 pm";st.classList.add("open");}
+    else if(t.d===6 && t.h>=12 && t.h<18){msg="Open now in Tunbridge, pouring till 6 pm";st.classList.add("open");}
+    else if(t.d===5 && t.h<15){msg="Taproom opens today at 3 pm";}
+    else if(t.d===6 && t.h<12){msg="Taproom opens today at noon";}
+    else if(t.d===5){msg="Closed now. Back tomorrow, 12-6 pm";}
+    else {msg="Closed now. Next pour: Friday, 3 pm";}
+    tx.textContent=msg;
+    var dts=$$("#hours dt");
+    dts.forEach(function(dt){var d=+dt.dataset.d; if((d===t.d)||(d===0 && t.d>=0 && t.d<=4)) dt.classList.add("today");});
+  })();
+
+  /* ---------- events ---------- */
+  var EV=[
+    ["2026-12-05","Saturday Sessions: Celtic music","Monthly session hosted by Footworks, 3:00-6:00 pm.",1],
+    ["2026-12-18","Jim Rooney Presents: Honky Tonk Christmas","Live music, Fridays 7:00-10:00 pm.",0],
+    ["2026-12-19","Nine Beers a-Brewin'","Our annual Christmas party, 3:00-6:00 pm. Live music, delicious food, and full pours.",1],
+    ["2027-01-09","Saturday Sessions: Celtic music","Hosted by Footworks, 3:00-6:00 pm.",1],
+    ["2027-01-15","Jim Rooney's Birthday Gig","Jim Rooney Presents, 7:00-10:00 pm.",0],
+    ["2027-02-13","Saturday Sessions: Celtic music","Hosted by Footworks, 3:00-6:00 pm.",1],
+    ["2027-02-19","Mardi Gras","Jim Rooney Presents, 7:00-10:00 pm.",0],
+    ["2027-03-13","Saturday Sessions: Celtic music","Hosted by Footworks, 3:00-6:00 pm.",1],
+    ["2027-03-19","St. Paddy's Show","Jim Rooney Presents, 7:00-10:00 pm.",0],
+    ["2027-04-16","Bob & Sarah Amos","Jim Rooney Presents, 7:00-10:00 pm.",0]
+  ];
+  var MO=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var WD=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var today=new Date(); today.setHours(0,0,0,0);
+  var up=EV.map(function(e){var p=e[0].split("-");return {d:new Date(+p[0],+p[1]-1,+p[2]),t:e[1],x:e[2],home:e[3]}}).filter(function(e){return e.d>=today});
+  if(!up.length){ up=EV.slice(-3).map(function(e){var p=e[0].split("-");return {d:new Date(+p[0],+p[1]-1,+p[2]),t:e[1],x:e[2],home:e[3]}}); }
+  var n0=up[0];
+  $("#nextDay").textContent=n0.d.getDate();
+  $("#nextMo").textContent=WD[n0.d.getDay()]+" · "+MO[n0.d.getMonth()];
+  $("#nextTitle").textContent=n0.t;
+  $("#nextText").textContent=n0.x+(n0.home?" At the taproom.":" At Seven Stars Art Center, Sharon.");
+  $("#evList").innerHTML=up.slice(1,8).map(function(e){
+    return '<li class="ev" data-reveal><p class="d">'+e.d.getDate()+'<small>'+MO[e.d.getMonth()].slice(0,3)+' &middot; '+WD[e.d.getDay()].slice(0,3)+'</small></p><div><h3>'+e.t.replace(/&/g,"&amp;")+'</h3><p>'+e.x+'</p><span class="where'+(e.home?'':' off')+'">'+(e.home?'At the taproom':'Seven Stars Art Center, Sharon')+'</span></div></li>';
+  }).join("");
+  if(!RM && "IntersectionObserver" in window){
+    var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io2.unobserve(e.target)}})},{threshold:.1});
+    $$("#evList .ev").forEach(function(e){io2.observe(e)});
+  } else $$("#evList .ev").forEach(function(e){e.classList.add("in")});
+
+  /* ---------- form ---------- */
+  $("#askForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var s=$("#sent"); s.classList.remove("show"); void s.offsetWidth; s.classList.add("show");
+  });
+
+  /* ---------- petals ---------- */
+  if(!RM){
+    var pet=$("#petals"), ph="";
+    for(var k=0;k<14;k++){
+      ph+='<span style="left:'+(Math.random()*100).toFixed(1)+'%;animation-duration:'+(9+Math.random()*9).toFixed(1)+'s;animation-delay:-'+(Math.random()*16).toFixed(1)+'s;opacity:'+(.25+Math.random()*.45).toFixed(2)+';scale:'+(.6+Math.random()*.8).toFixed(2)+'"></span>';
+    }
+    pet.innerHTML=ph;
+  }
+
+  /* ---------- pour bubbles ---------- */
+  (function(){
+    var g=$("#bubbles"), h="";
+    for(var k=0;k<26;k++){
+      var x=(60+Math.random()*120).toFixed(1), y=(300+Math.random()*30).toFixed(0), r=(1+Math.random()*2.4).toFixed(1);
+      h+='<circle class="bub" cx="'+x+'" cy="'+y+'" r="'+r+'" style="animation-duration:'+(2.4+Math.random()*3).toFixed(2)+'s;animation-delay:-'+(Math.random()*5).toFixed(2)+'s"/>';
+    }
+    g.innerHTML=h;
+  })();
+
+  /* ---------- hero fizz canvas ---------- */
+  var cv=$("#fizz"), cx=cv.getContext("2d"), parts=[], W=0, H=0, heroVis=true, dpr=Math.min(window.devicePixelRatio||1,2);
+  function sizeCv(){ W=cv.clientWidth; H=cv.clientHeight; cv.width=W*dpr; cv.height=H*dpr; cx.setTransform(dpr,0,0,dpr,0,0); }
+  function spawn(init){ return {x:Math.random()*W, y:init?Math.random()*H:H+10, r:.8+Math.random()*2.6, v:.25+Math.random()*.9, w:Math.random()*6.28, a:.15+Math.random()*.5}; }
+  if(!RM){
+    sizeCv(); var N = W<700?38:80; for(var i=0;i<N;i++) parts.push(spawn(true));
+    window.addEventListener("resize",sizeCv,{passive:true});
+    if("IntersectionObserver" in window) new IntersectionObserver(function(es){heroVis=es[0].isIntersecting;},{}).observe($("#top"));
+  }
+  function drawFizz(){
+    cx.clearRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i]; p.y-=p.v; p.w+=.03; var x=p.x+Math.sin(p.w)*3;
+      if(p.y<-10) parts[i]=spawn(false);
+      cx.beginPath(); cx.arc(x,p.y,p.r,0,6.283);
+      cx.fillStyle="rgba(255,214,140,"+p.a+")"; cx.fill();
+    }
+  }
+
+  /* ---------- scroll-driven pour + parallax + timeline ---------- */
+  var pour=$("#pour"), liquid=$("#liquid"), lcs=$$("#liquid .lc"), foam=$("#foam"), stream=$("#stream"), steps=$$(".step"), dots=$$(".dots i"), pct=$("#pct"), glow=$("#glow");
+  var fruitImg=$("#fruitImg"), visitImg=$("#visitImg"), tlEl=$("#timeline"), tlItems=$$("#timeline li");
+  var curStep=-1;
+  function clamp(v,a,b){return v<a?a:v>b?b:v}
+  function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+  function onScroll(){
+    var y=window.scrollY, vh=window.innerHeight;
+    nav.classList.toggle("scrolled",y>40);
+    if(mbar) mbar.classList.toggle("show",y>vh*.5);
+    if(RM){ setPour(1); return; }
+    // pour
+    var r=pour.getBoundingClientRect(), total=r.height-vh;
+    var p=clamp(-r.top/total,0,1);
+    setPour(p);
+    // fruit parallax
+    var fr=fruitImg.getBoundingClientRect();
+    if(fr.bottom>0 && fr.top<vh){ var k=(fr.top+fr.height/2-vh/2)/vh; fruitImg.style.transform="scale(1.12) translate3d(0,"+(k*-40).toFixed(1)+"px,0)"; }
+    var vr=visitImg.getBoundingClientRect();
+    if(vr.bottom>0 && vr.top<vh){ var k2=(vr.top+vr.height/2-vh/2)/vh; visitImg.style.transform="translate3d(0,"+(k2*-60).toFixed(1)+"px,0)"; }
+    // timeline
+    var tr=tlEl.getBoundingClientRect();
+    var tp=clamp((vh*.7-tr.top)/tr.height,0,1);
+    tlEl.style.setProperty("--tl",tp.toFixed(3));
+    tlItems.forEach(function(li){ var lr=li.getBoundingClientRect(); li.classList.toggle("hit", lr.top < vh*.7); });
+  }
+  function setPour(p){
+    var fill = .08 + .92*ease(clamp(p/.88,0,1));            // 0..1 level
+    var surf = 392 - fill*250;                               // y of surface (glass 92..392, keep room for foam)
+    liquid.setAttribute("transform","translate(0 "+surf.toFixed(1)+")");
+    var head = clamp((p-.72)/.2,0,1);
+    foam.setAttribute("transform","translate(0 "+(10-head*10).toFixed(1)+") scale(1 "+(0.25+head*.75).toFixed(3)+")");
+    // colours: 4 stages
+    var s = p*4; var idx=Math.min(3,Math.floor(s));
+    for(var i=1;i<4;i++){ lcs[i].setAttribute("opacity", clamp((s-i+.25)/.5,0,1).toFixed(3)); }
+    stream.setAttribute("opacity", p>.93? "0" : ".95");
+    stream.setAttribute("height", Math.max(0,surf-58).toFixed(1));
+    stream.setAttribute("fill", ["#f0b43a","#e2922a","#b42e48","#3a1d10"][idx]);
+    if(idx!==curStep){ curStep=idx; steps.forEach(function(st,j){st.classList.toggle("on",j===idx)}); }
+    dots.forEach(function(d,j){ d.style.setProperty("--f", clamp(s-j,0,1).toFixed(3)); });
+    pct.textContent=Math.round(fill*100)+"%";
+    glow.style.setProperty("--g",(.25+fill*.5).toFixed(2));
+  }
+  var ticking=false;
+  window.addEventListener("scroll",function(){ if(!ticking){ticking=true;requestAnimationFrame(function(){onScroll();ticking=false;});} },{passive:true});
+  window.addEventListener("resize",onScroll,{passive:true});
+  onScroll();
+  if(RM){ steps.forEach(function(s){s.classList.add("on")}); }
+
+  function loop(){ if(heroVis && !document.hidden) drawFizz(); requestAnimationFrame(loop); }
+  if(!RM) requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
