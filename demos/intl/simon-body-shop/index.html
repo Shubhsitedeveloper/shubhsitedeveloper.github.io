@@ -51,7 +51,7 @@ p{margin:0}
 
 /* ribbon */
 .ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:95;background:#050806;color:#d3dad5;font-size:.76rem;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 14px;border-bottom:1px solid #1b241e}
-.ribbon a{color:var(--yellow);font-weight:700;text-decoration:none}
+.ribbon a{color:var(--yellow);font-weight:700;text-decoration:none;padding:16px 0}
 .ribbon a:hover{text-decoration:underline}
 
 /* buttons */
@@ -75,9 +75,9 @@ p{margin:0}
 .brand-t{display:flex;flex-direction:column;line-height:.86}
 .brand-t b{font:900 1.62rem/.86 var(--display);letter-spacing:.02em;text-transform:uppercase}
 .brand-t small{font:700 .6rem/1 var(--body);letter-spacing:.26em;text-transform:uppercase;color:var(--yellow);margin-top:4px}
-.nav-links{display:none;gap:2rem;list-style:none;margin:0;padding:0}
-.nav-links a{display:inline-block;text-decoration:none;font-weight:600;color:var(--muted);padding:.6rem 0;min-height:44px;position:relative}
-.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:.2rem;height:2px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links{display:none;gap:1.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{display:inline-block;text-decoration:none;font-weight:600;color:var(--muted);padding:.6rem .4rem;min-height:44px;position:relative}
+.nav-links a::after{content:"";position:absolute;left:.4rem;right:.4rem;bottom:.2rem;height:2px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .nav-links a:hover{color:var(--cream)}
 .nav-links a:hover::after{transform:scaleX(1)}
 .nav-call{display:none}
@@ -168,7 +168,9 @@ p{margin:0}
 .repair{position:relative;height:470svh;background:radial-gradient(120% 70% at 50% 55%,#18261d 0%,#0b110d 60%,#070a08 100%)}
 .repair-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;padding:calc(var(--ribbon) + var(--nav) + 14px) 0 calc(86px + env(safe-area-inset-bottom))}
 .repair-stage::before{content:"";position:absolute;left:50%;top:18%;width:150vmax;height:80%;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(246,211,26,.10),transparent 70%);pointer-events:none}
+.repair-stage::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 .rp-head{position:relative}
+.rp-head,.rp-car,.rp-foot{z-index:1}
 .rp-head h2{font-size:clamp(2.6rem,11vw,5.6rem)}
 .rp-head h2 .script{font-size:.62em;display:inline-block;transform:rotate(-5deg) translateY(-.08em);margin-left:.1em}
 .rp-car{position:relative;flex:1;display:flex;align-items:center;justify-content:center;min-height:0}
@@ -191,7 +193,14 @@ p{margin:0}
 .sw:hover i{transform:scale(1.1)}
 .sw[aria-pressed="true"] i{box-shadow:inset 0 -6px 10px rgba(0,0,0,.35),inset 0 5px 8px rgba(255,255,255,.35),0 0 0 2px var(--bg),0 0 0 4px var(--cream)}
 #car .mk{transform-box:fill-box;transform-origin:center}
-#car text{font:800 30px var(--display);letter-spacing:.12em;fill:var(--yellow)}
+#car text{font:800 33px var(--display);letter-spacing:.12em;fill:var(--yellow)}
+/* ghost step numeral + paint-booth glow behind the car */
+.rp-ghost{position:absolute;left:0;right:0;top:50%;height:0;pointer-events:none;z-index:0}
+.rp-ghost span{position:absolute;left:50%;top:0;font:900 min(64vw,23rem)/.8 var(--display);letter-spacing:-.01em;color:transparent;-webkit-text-stroke:1.5px rgba(246,211,26,.24);opacity:0;transform:translate(-50%,-38%);transition:opacity .6s var(--ease),transform .8s var(--ease)}
+.rp-ghost span.on{opacity:1;transform:translate(-50%,-58%)}
+.rp-ghost span.off{opacity:0;transform:translate(-50%,-80%)}
+.rp-glow{position:absolute;left:50%;top:50%;width:150%;aspect-ratio:2.4;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(246,211,26,.28),rgba(246,211,26,.07) 55%,transparent);opacity:0;pointer-events:none;z-index:0}
+.rp-car svg{position:relative;z-index:1}
 
 /* ===== SERVICES (stacking cards) ===== */
 .paper{background:var(--paper);color:var(--paper-ink)}
@@ -200,7 +209,7 @@ p{margin:0}
 .sec{padding:96px 0}
 .sec-head{display:grid;gap:1.2rem;margin-bottom:2.6rem}
 .sec-head h2 em{font-style:normal;color:var(--green-2)}
-.stack{display:grid;gap:22px;padding-bottom:20px}
+.stack{display:grid;gap:26svh;padding-bottom:20px}
 .scard{--i:0;position:sticky;top:calc(var(--ribbon) + var(--nav) + 14px + var(--i) * 10px);min-height:min(74svh,600px);border-radius:24px;overflow:hidden;background:var(--bg2);color:var(--cream);display:flex;flex-direction:column;transform-origin:50% 0;box-shadow:0 -10px 40px -20px rgba(0,0,0,.45);will-change:transform}
 .scard .dim{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:3}
 .sc-img{position:relative;flex:1 1 52%;min-height:220px;overflow:hidden;background:#111}
@@ -244,7 +253,7 @@ p{margin:0}
 .isteps li.lit::before{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
 .isteps h3{font-size:1.75rem;margin-bottom:.3rem}
 .isteps p{color:var(--muted)}
-.isteps a{color:var(--yellow);font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}
+.isteps a{color:var(--yellow);font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px;padding:13px 0}
 .greg{position:relative;border-radius:26px;padding:28px 24px;background:linear-gradient(160deg,var(--green) 0%,#0e2617 100%);border:1px solid rgba(246,211,26,.18);overflow:hidden}
 .greg::after{content:"";position:absolute;inset:auto -30% -55% auto;width:300px;height:300px;border-radius:50%;border:40px solid rgba(246,211,26,.07)}
 .greg-top{display:flex;align-items:center;gap:1rem;margin-bottom:1.4rem}
@@ -366,10 +375,11 @@ form .btn{width:100%}
 footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(safe-area-inset-bottom));font-size:.92rem}
 .foot{display:grid;gap:1.6rem}
 .foot a{color:var(--cream);text-decoration:none}
+.foot .fl a{display:flex;align-items:center;min-height:44px;width:max-content;max-width:100%}
 .foot a:hover{color:var(--yellow)}
 .foot .brand-t b{color:var(--cream)}
 .foot-fine{border-top:1px solid #18201b;margin-top:2rem;padding-top:1.4rem;display:grid;gap:.4rem;font-size:.82rem;color:#88948c}
-.foot-fine a{color:var(--yellow)}
+.foot-fine a{color:var(--yellow);padding:14px 0}
 
 /* ===== MOBILE BAR ===== */
 .mbar{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:85;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(8,12,10,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .45s var(--ease)}
@@ -387,6 +397,8 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
 @media (max-width:759px){
   :root{--ribbon:42px;--nav:62px;--gut:18px}
   .ribbon{font-size:.7rem}
+  .nav{background:linear-gradient(180deg,rgba(5,8,6,.82),rgba(5,8,6,.35) 70%,rgba(5,8,6,0)) no-repeat;background-clip:padding-box}
+  .nav.solid{background:rgba(10,15,12,.84)}
   .hero-media{height:60svh}
   .hero-media::after{background:linear-gradient(180deg,rgba(10,15,12,.5) 0%,rgba(10,15,12,0) 18%,rgba(10,15,12,.12) 36%,rgba(10,15,12,.66) 58%,rgba(10,15,12,.93) 80%,var(--bg) 100%)}
   .trust{flex-wrap:nowrap}
@@ -394,7 +406,8 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
   .trust .chip{min-width:34px;height:34px;font-size:1.05rem;border-radius:8px}
   .trust b{font-size:1.1rem}
   .rp-car svg{width:100%}
-  .sc-img,.art{flex-basis:44%;min-height:200px}
+  .scard{min-height:0}
+  .sc-img,.art{flex:0 0 auto;height:min(30svh,250px);min-height:180px}
   .yl{display:contents}
   .odo-wrap{position:sticky;top:calc(var(--ribbon) + var(--nav));z-index:3;margin:0 calc(-1*var(--gut));padding:14px var(--gut) 16px;background:rgba(7,14,10,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(246,211,26,.18)}
   .odo{font-size:min(17vw,5rem)}
@@ -475,6 +488,9 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
   .repair{height:auto}
   .repair-stage{position:relative;height:auto;min-height:100svh}
   .scard{position:relative;top:auto}
+  .rp-steps{height:auto;display:grid;gap:1.2rem}
+  .rstep{position:relative;inset:auto;opacity:1;transform:none}
+  .rstep[data-s="0"],.rp-bar,.rp-ghost{display:none}
 }
 </style>
 </head>
@@ -580,7 +596,9 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
         <h2 id="rp-h">Dent to<br>showroom<span class="script">shine</span></h2>
       </div>
       <div class="rp-car">
-                <svg id="car" viewBox="30 70 950 350" role="img" aria-label="Illustration of a classic roadster being repaired: the dent is pulled, the body is primed, then it is painted and clear coated">
+        <div class="rp-glow" id="rp-glow" aria-hidden="true"></div>
+        <div class="rp-ghost" id="rp-ghost" aria-hidden="true"><span data-s="1">01</span><span data-s="2">02</span><span data-s="3">03</span><span data-s="4">04</span></div>
+        <svg id="car" viewBox="30 70 950 350" role="img" aria-label="Illustration of a classic roadster being repaired: the dent is pulled, the body is primed, then it is painted and clear coated">
           <defs>
             <path id="cbody" d="M72 258C60 232 66 206 88 192C122 172 170 158 215 154C265 150 300 158 338 162L560 164C600 164 640 166 680 165C720 157 760 147 800 149C850 152 900 166 930 186C952 200 960 224 957 246L950 266H852A62 62 0 0 0 728 266L294 268A62 62 0 0 0 170 266H84C78 265 74 262 72 258Z"/>
             <clipPath id="cclip"><use href="#cbody"/></clipPath>
@@ -699,8 +717,8 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
               </g>
               <g class="mk" id="mk3">
                 <ellipse cx="655" cy="230" rx="58" ry="22" fill="none" stroke="#f6d31a" stroke-width="3" stroke-dasharray="9 7"/>
-                <path d="M690 250 720 300H800" fill="none" stroke="#f6d31a" stroke-width="2"/>
-                <text x="806" y="307">SCUFF</text>
+                <path d="M640 252V352H604" fill="none" stroke="#f6d31a" stroke-width="2"/>
+                <text x="598" y="362" text-anchor="end">SCUFF</text>
               </g>
             </g>
             <circle id="pull" cx="485" cy="220" r="40" fill="none" stroke="#fff" stroke-width="3" opacity="0" class="mk"/>
@@ -1061,7 +1079,7 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
         <p style="margin-top:1rem;max-width:26rem">Collision repair, frame work, paint and restoration in Fort Wayne, Indiana. Locally owned. Since 1962.</p>
       </div>
       <div>
-        <p><a href="tel:+12607475269">(260) 747-5269</a><br><a href="mailto:gsimon4435@aol.com">gsimon4435@aol.com</a></p>
+        <p class="fl"><a href="tel:+12607475269">(260) 747-5269</a><a href="mailto:gsimon4435@aol.com">gsimon4435@aol.com</a></p>
       </div>
       <div>
         <p>3419 McArthur Drive<br>Fort Wayne, IN 46809<br>Mon to Fri, 8:30am to 5:30pm</p>
@@ -1134,7 +1152,16 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
   var picker=d.getElementById('picker'), curStep=-1, paintA='#f6d31a', sweeping=false, lastP=-1;
   svg.style.setProperty('--paintA',paintA); svg.style.setProperty('--paintNext',paintA);
 
-  function setStep(i){ if(i===curStep) return; curStep=i; steps.forEach(function(s,k){s.classList.toggle('on',k===i)}) }
+  var ghosts=[].slice.call(d.querySelectorAll('#rp-ghost span')), glow=d.getElementById('rp-glow');
+  function setStep(i){
+    if(i===curStep) return; curStep=i;
+    steps.forEach(function(s,k){s.classList.toggle('on',k===i)});
+    ghosts.forEach(function(g){
+      var n=+g.getAttribute('data-s');
+      g.classList.toggle('on',n===i);
+      g.classList.toggle('off',n!==i&&n<i);
+    });
+  }
   function scene(p){
     // roll in
     var rin=eo(ramp(p,0,.12)), x=(1-rin)*-1150;
@@ -1165,6 +1192,8 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
       mist.setAttribute('opacity',mo.toFixed(3));
       mist.setAttribute('transform','translate('+(x+40+s*930).toFixed(1)+' 0)');
     }
+    // booth glow: lights come up for the paint, settle after the clear coat
+    glow.style.opacity=(ramp(p,.5,.6)*.55+ramp(p,.6,.78)*.45-ramp(p,.86,.97)*.45).toFixed(3);
     // glint
     var g=ramp(p,.82,.95);
     glint.setAttribute('transform','translate('+(-400+g*1600).toFixed(1)+' 0) skewX(-22)');
@@ -1195,6 +1224,7 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
         sw2.setAttribute('transform','scale('+e.toFixed(4)+' 1)');
         mist.setAttribute('opacity',(k<1?Math.min(1,k*10,(1-k)*10):0).toFixed(3));
         mist.setAttribute('transform','translate('+(40+e*930).toFixed(1)+' 0)');
+        glow.style.opacity=(.55+.45*Math.sin(k*Math.PI)).toFixed(3);
         if(k<1){requestAnimationFrame(step)}
         else{
           paintA=c; svg.style.setProperty('--paintA',c); svg.style.setProperty('--faded',faded[c]||'#b9ad7c');
@@ -1214,8 +1244,7 @@ footer.site{background:#050806;color:#aeb8b1;padding:56px 0 calc(110px + env(saf
     var vh=w.innerHeight;
     for(var i=0;i<cards.length-1;i++){
       var next=cards[i+1].getBoundingClientRect(), cur=cards[i].getBoundingClientRect();
-      var t=clamp((vh-next.top)/(vh-cur.top+1),0,1);
-      t=clamp((vh-next.top)/(vh*.85),0,1);
+      var h=cards[i].offsetHeight, t=clamp((cur.top+h-next.top)/(h*.85),0,1);
       cards[i].style.transform='scale('+(1-.06*t).toFixed(4)+')';
       cards[i].querySelector('.dim').style.opacity=(.45*t).toFixed(3);
     }

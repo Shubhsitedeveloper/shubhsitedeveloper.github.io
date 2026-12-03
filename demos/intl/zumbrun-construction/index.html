@@ -325,14 +325,14 @@ p{margin:0}
 .plate a.pl svg{width:18px;height:18px;flex:none;color:var(--oxide-hot);transition:transform .25s var(--ease)}
 .plate a.pl:hover svg{transform:translateX(3px)}
 .plate .src{display:none}
-@media (min-width:760px){.plates{grid-template-columns:repeat(3,1fr);gap:22px}.plate{padding:34px 28px 28px;display:flex;flex-direction:column;justify-content:space-between;min-height:250px}.plate-top{flex-direction:column;align-items:flex-start;gap:20px}.nut{width:78px;height:78px}.nut b{font-size:1.3rem}.plate h3{font-size:1.9rem}}
+@media (min-width:760px){.plates{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.plate{padding:34px clamp(20px,2.2vw,28px) 28px;display:flex;flex-direction:column;justify-content:space-between;min-height:250px}.plate-top{flex-direction:column;align-items:flex-start;gap:20px}.nut{width:78px;height:78px}.nut b{font-size:1.3rem}.plate h3{font-size:clamp(1.3rem,2.45vw,1.9rem)}.plate a.pl{white-space:nowrap}}
 @media (min-width:1040px){.team{padding:140px 0}}
 
 /* work (sample) */
 .work{padding:96px 0 110px;background:var(--paper2);color:var(--ink)}
 .work .tag{color:var(--oxide)}
 .work .lead{color:var(--ink2)}
-.w-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.w-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .w-card{position:relative;margin:0}
 .w-card:first-child{grid-column:1/-1}
 .w-img{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:4/3;background:#cfc8b9}
@@ -340,9 +340,9 @@ p{margin:0}
 .w-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--out)}
 .w-card:hover .w-img img{transform:scale(1.03)}
 .w-img .ph{position:absolute;left:10px;top:10px}
-.w-meta{display:flex;justify-content:space-between;gap:.6rem;align-items:baseline;padding-top:10px;font:600 .7rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.w-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.15rem .6rem;align-items:baseline;padding-top:10px;font:600 .7rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
 .w-meta strong{font:750 1.02rem/1.15 var(--display);font-stretch:108%;letter-spacing:0;text-transform:none;color:var(--ink)}
-@media (min-width:760px){.w-grid{grid-template-columns:1.5fr 1fr 1fr;gap:18px}.w-card:first-child{grid-column:auto}.w-card:first-child .w-img,.w-img{aspect-ratio:4/4.6}}
+@media (min-width:760px){.w-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:18px}.w-card:first-child{grid-column:auto}.w-card:first-child .w-img,.w-img{aspect-ratio:4/4.6}}
 @media (min-width:1040px){.work{padding:140px 0}}
 
 /* area */
@@ -446,6 +446,12 @@ footer{background:#0b0c0d;color:#9ca1a7;padding:72px 0 40px;overflow:clip;font-s
 .f-bot a{color:var(--oxide-hot)}
 @media (min-width:760px){.f-cols{grid-template-columns:repeat(4,1fr)}.f-bot{grid-template-columns:1fr auto}}
 
+/* small phones */
+@media (max-width:359px){
+  :root{--ribbon:50px}
+  .ribbon{font-size:.66rem;line-height:1.25;padding:0 10px}
+}
+
 /* mobile action bar */
 .mbar{display:none}
 @media (max-width:1039px){
@@ -457,6 +463,14 @@ footer{background:#0b0c0d;color:#9ca1a7;padding:72px 0 40px;overflow:clip;font-s
   .mbar a.go svg{color:#fff}
   .mbar a:active{transform:scale(.97)}
   footer{padding-bottom:120px}
+  /* hero: rig sits in the flow on phones and tablets, so it can never overlap the headline */
+  .hero{flex-direction:column;align-items:stretch;justify-content:space-between;padding-top:calc(var(--top) + 4px)}
+  .rig{position:relative;top:auto;left:auto;flex:none;margin:0 auto 26px}
+}
+@media (max-width:359px){
+  .mbar{gap:6px;padding-left:8px;padding-right:8px}
+  .mbar a{font-size:.88rem;gap:.35rem}
+  .mbar a.go svg{display:none}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -696,11 +710,11 @@ footer{background:#0b0c0d;color:#9ca1a7;padding:72px 0 40px;overflow:clip;font-s
         </figure>
         <figure class="w-card rv d1">
           <div class="w-img"><img src="assets/sample-concrete.webp" alt="Sample photo: crew tying rebar for a concrete wall" width="900" height="655" loading="lazy"><span class="ph">sample</span></div>
-          <div class="w-meta"><strong>Concrete</strong><span>Sample</span></div>
+          <div class="w-meta"><strong>Concrete</strong><span>Sample photo</span></div>
         </figure>
         <figure class="w-card rv d2">
           <div class="w-img"><img src="assets/sample-framing.webp" alt="Sample photo: builder working on a framed wall against a blue sky" width="900" height="600" loading="lazy" style="object-position:40% 50%"><span class="ph">sample</span></div>
-          <div class="w-meta"><strong>Framing</strong><span>Sample</span></div>
+          <div class="w-meta"><strong>Framing</strong><span>Sample photo</span></div>
         </figure>
       </div>
     </div>
