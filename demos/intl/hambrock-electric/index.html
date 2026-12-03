@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hambrock Electric, Inc. | Fort Wayne electrical contractor since 1927</title>
+<meta name="description" content="Hambrock Electric, Inc.: commercial, industrial and retail electrical contractor in Fort Wayne, Indiana since 1927. Power distribution, lighting, Generac standby power, structured cabling and design/build. Call (260) 625-4545.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#111a2e">
+<meta property="og:title" content="Hambrock Electric, Inc. | Powering Fort Wayne since 1927">
+<meta property="og:description" content="Four generations of the Hambrock family. Commercial, industrial and retail electrical work in Fort Wayne.">
+<meta property="og:image" content="assets/earl-truck.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231d2a45'/%3E%3Cpath d='M6 44 30 30v6l28-16-24 18v-6z' fill='%23d23a2e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/earl-truck.webp">
+<style>
+:root{
+  --night:#111a2e; --navy:#1d2a45; --navy-2:#26365a; --steel:#2b3a5c;
+  --cream:#f4eee3; --paper:#f3ecdf; --paper-2:#e9dfcc; --paper-line:#d6c8ae; --ink:#151c2c; --ink-2:#4c4a44;
+  --muted:#aab3c7; --red:#d23a2e; --red-deep:#b52c22; --glow:#ffc56b; --glow-hot:#ffe7b0; --brass:#b98a4a;
+  --ribbon:34px; --nav:68px; --gut:20px; --wrap:1240px;
+  --ease:cubic-bezier(.2,.75,.15,1); --ease-io:cubic-bezier(.65,0,.35,1);
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--serif);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:.005em;line-height:.9}
+h2{font-size:clamp(2.7rem,9.6vw,5.4rem)}
+h3{font-size:1.7rem;font-weight:800;line-height:1}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.kick{display:flex;align-items:center;gap:.75rem;font:600 .74rem/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:1.1rem}
+.kick::before{content:"";width:26px;height:6px;flex:none;border-top:1px solid currentColor;border-bottom:3px solid currentColor}
+.dark .kick{color:var(--glow)}
+.intro{font-size:1.08rem;color:var(--ink-2);max-width:36rem;margin-top:1.2rem}
+.dark .intro{color:var(--muted)}
+.skip{position:absolute;left:12px;top:-90px;z-index:200;background:var(--glow);color:var(--ink);padding:.75rem 1rem;min-height:44px;border-radius:4px;font:600 .9rem var(--mono)}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--glow);outline-offset:3px;border-radius:3px}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:90;background:#05080f;color:#cfd5e2;font:500 .72rem/1.3 var(--mono);display:flex;align-items:center;justify-content:center;text-align:center;padding:0 14px;border-bottom:1px solid #1b2438}
+.ribbon a{color:var(--glow);font-weight:600;text-decoration:none}
+.ribbon a:hover{text-decoration:underline}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:0 1.45rem;border-radius:4px;border:0;font:800 1.12rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .2s var(--ease),box-shadow .25s,background-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 30px -14px rgba(210,58,46,.9)}
+.btn-red:hover{background:#dd4537}
+.btn-line{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1.5px rgba(244,238,227,.4)}
+.btn-line:hover{box-shadow:inset 0 0 0 1.5px var(--glow)}
+.btn-navy{background:var(--navy);color:var(--cream)}
+.btn-navy:hover{background:var(--ink)}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:80;height:var(--nav);border-bottom:1px solid transparent;transition:background-color .35s,border-color .35s}
+.nav.solid{background:rgba(17,26,46,.9);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom-color:rgba(255,255,255,.08)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.logo img{height:44px;width:auto}
+.nav-links{display:flex;gap:1.9rem;list-style:none;margin:0;padding:0}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--muted);font:600 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(var(--glow),var(--glow)) 0 calc(100% - 10px)/0 1.5px no-repeat;transition:background-size .3s var(--ease),color .2s}
+.nav-links a:hover{color:var(--cream);background-size:100% 1.5px}
+.nav .btn{min-height:46px;padding:0 1.1rem;font-size:1.02rem}
+.nav-call{display:none}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:100svh;background:var(--night);color:var(--cream);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;padding:calc(var(--ribbon) + var(--nav) + 40px) 0 52px}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(120% 70% at 85% 0%,rgba(255,197,107,.10),transparent 60%),
+  radial-gradient(90% 60% at 0% 100%,rgba(38,54,90,.9),transparent 70%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-ghost{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:-2;opacity:0;animation:ghostIn 2.4s .7s var(--ease) forwards;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,#000 70%,transparent);mask-image:linear-gradient(180deg,transparent,#000 40%,#000 70%,transparent)}
+.hero-ghost img{width:100%;height:100%;object-fit:cover;object-position:30% 50%;mix-blend-mode:luminosity;transform:scale(1.08)}
+@keyframes ghostIn{to{opacity:.17}}
+
+/* lamp */
+.lamp{position:absolute;z-index:1;top:calc(var(--ribbon) + var(--nav) - 10px);right:20px;width:72px;pointer-events:none;animation:lampDrop 1.15s .1s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes lampDrop{from{transform:translateY(-70px)}to{transform:none}}
+.lamp-sway{position:relative;transform-origin:50% -260px;animation:sway 7s 1.4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.cord{position:absolute;left:50%;bottom:100%;width:2px;height:420px;margin-left:-1px;background:linear-gradient(#0b1120,#3b4b70)}
+.bulb{display:block;width:100%;height:auto;overflow:visible}
+.glow{position:absolute;left:50%;top:62%;width:440px;height:440px;margin:-220px 0 0 -220px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.55) 0%,rgba(255,180,90,.2) 26%,rgba(255,160,70,.07) 48%,rgba(255,160,70,0) 70%);opacity:0;animation:flick 1.2s .45s linear forwards}
+.hot{opacity:0;animation:flick 1.2s .45s linear forwards}
+@keyframes flick{0%{opacity:0}8%{opacity:.85}12%{opacity:.08}21%{opacity:.7}25%{opacity:.15}36%{opacity:1}42%{opacity:.5}52%{opacity:1}100%{opacity:1}}
+.lamp.breathe .glow{animation:breathe 4.5s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.86}}
+
+.hero-grid{position:relative;z-index:2;display:grid;gap:40px;align-items:end}
+.hero-copy{max-width:44rem}
+.hero .kick{color:var(--glow);opacity:0;animation:fadeUp .8s .55s var(--ease) forwards}
+.hero h1{font-size:min(8.6rem,calc((100vw - 2 * var(--gut)) / 5.7));line-height:.86;margin-bottom:1.25rem}
+.hero h1 .ln{display:block;overflow:hidden;padding:.02em 0 .03em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:lineUp .95s var(--ease) forwards}
+.hero h1 .ln:nth-child(1)>span{animation-delay:.6s}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.7s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.8s}
+.hero h1 .yr{font-style:normal;color:var(--glow);position:relative}
+@keyframes lineUp{to{transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .lead{font-size:1.05rem;color:#c9d0de;max-width:33rem;opacity:0;animation:fadeUp .9s 1s var(--ease) forwards}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.6rem;opacity:0;animation:fadeUp .9s 1.1s var(--ease) forwards}
+.meter{display:flex;align-items:center;gap:16px;margin-top:1.8rem;padding-top:1.3rem;border-top:1px solid rgba(244,238,227,.16);opacity:0;animation:fadeUp .9s 1.2s var(--ease) forwards}
+.odo{display:flex;gap:3px;font:900 2.35rem/1 var(--display);padding:6px;border-radius:5px;background:#070b14;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),inset 0 6px 10px rgba(0,0,0,.6)}
+.drum{display:block;height:1em;width:.62em;overflow:hidden;border-radius:2px;background:linear-gradient(#1a2338,#273352 50%,#1a2338);text-align:center;color:var(--cream)}
+.drum:nth-child(n+3){color:var(--glow)}
+.drum-s{display:block;transition:transform 2.1s cubic-bezier(.25,.8,.15,1)}
+.drum-s span{display:block;height:1em}
+.odo.roll .drum-s{transform:translateY(calc(var(--n) * -1em))}
+.drum:nth-child(2) .drum-s{transition-delay:.12s}
+.drum:nth-child(3) .drum-s{transition-delay:.24s}
+.drum:nth-child(4) .drum-s{transition-delay:.36s}
+.meter-txt{font:600 .74rem/1.45 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.meter-txt strong{display:block;color:var(--cream);font:800 1.35rem/1.05 var(--display);letter-spacing:.04em}
+.hero-print{display:none;margin:0}
+
+/* ticker */
+.ticker{background:var(--red);color:#fff;overflow:hidden;border-top:1px solid #e25a4f;border-bottom:1px solid var(--red-deep)}
+.ticker-track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker span{display:inline-flex;align-items:center;gap:1.3rem;padding:.95rem 0 .95rem 1.3rem;font:800 1.3rem/1 var(--display);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.ticker span svg{width:26px;height:12px;flex:none}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---------- CENTURY CIRCUIT ---------- */
+.century{padding:92px 0 100px;background:var(--paper)}
+.cc-head{margin-bottom:56px}
+.circuit{position:relative}
+.yearbox{display:none}
+.nodes{list-style:none;margin:0;padding:0 0 0 48px;position:relative}
+.rail{position:absolute;left:11px;top:8px;bottom:0;width:4px;border-radius:2px;background:var(--paper-line)}
+.rail-cur{position:absolute;inset:0;border-radius:2px;background:linear-gradient(180deg,#e0662f,var(--red));transform-origin:top;transform:scaleY(0);box-shadow:0 0 10px rgba(210,58,46,.45)}
+.rail-spark{position:absolute;left:-7px;top:-9px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#fff 0 22%,#ffd98c 38%,rgba(255,170,60,.6) 55%,rgba(255,150,50,0) 72%);transform:translateY(0);opacity:0;transition:opacity .3s}
+.circuit.live .rail-spark{opacity:1}
+.node{position:relative;padding-bottom:70px}
+.term{position:absolute;left:-48px;top:4px;width:26px;height:26px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 2px var(--paper-line)}
+.term::before{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--paper-line)}
+.term::after{content:"";position:absolute;inset:-7px;border-radius:50%;background:radial-gradient(circle,#fff 0 14%,var(--glow) 30%,var(--red) 46%,rgba(210,58,46,.25) 60%,rgba(210,58,46,0) 72%);opacity:0;transform:scale(.6);transition:opacity .45s,transform .6s var(--ease)}
+.node.on .term::after{opacity:1;transform:none}
+.n-year{display:block;font:900 3.6rem/.85 var(--display);color:var(--ink);margin-bottom:.55rem;letter-spacing:.01em}
+.n-year small{font-size:.42em;letter-spacing:.08em;color:var(--red);margin-left:.35rem;vertical-align:.95em}
+.node h3{margin-bottom:.8rem}
+.node p{color:var(--ink-2);max-width:34rem}
+.node p+p{margin-top:.8rem}
+.node blockquote{margin:1.1rem 0 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--red);font-style:italic;font-size:1.12rem;line-height:1.5;color:var(--ink)}
+.node blockquote cite{display:block;margin-top:.45rem;font:600 .7rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:var(--ink-2)}
+.n-photos{display:grid;gap:12px;margin-top:1.5rem;max-width:560px}
+.n-photos.two{grid-template-columns:1fr 1fr}
+.print{position:relative;margin:0;background:#fffaf0;padding:8px 8px 8px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 34px -22px rgba(40,30,10,.55)}
+.print .ph-in{position:relative;overflow:hidden;aspect-ratio:4/3;background:#2a2219}
+.print img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 1.6s var(--ease)}
+.print .shut{position:absolute;inset:0;background:var(--navy);transform-origin:50% 0;transition:transform 1.05s var(--ease-io)}
+.print.tall .ph-in{aspect-ratio:3/4}
+.node.on .print img{transform:none}
+.node.on .print .shut{transform:scaleY(0)}
+.node.on .print:nth-child(2) .shut{transition-delay:.15s}
+.clients{list-style:none;margin:1.4rem 0 0;padding:0;max-width:560px;border-top:1px solid var(--paper-line)}
+.clients li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--paper-line);font:800 1.45rem/1.05 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.clients li span{font:600 .68rem/1.3 var(--mono);letter-spacing:.12em;color:var(--ink-2);text-align:right}
+.node.finale{padding-bottom:0}
+.hundred{position:relative;background:var(--night);color:var(--cream);border-radius:6px;padding:30px 24px 28px;overflow:hidden;isolation:isolate}
+.hundred::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 80% at 30% 40%,rgba(255,190,100,.22),transparent 70%);opacity:0;transition:opacity 1.2s}
+.finale.on .hundred::before{opacity:1}
+.big100{position:relative;display:inline-block;font:900 clamp(7rem,38vw,13rem)/.8 var(--display);letter-spacing:-.01em;color:#25314d}
+.big100 .lit{position:absolute;inset:0;color:var(--glow);opacity:0;text-shadow:0 0 18px rgba(255,190,100,.55),0 0 60px rgba(255,150,60,.35)}
+.finale.on .big100 .lit{animation:flick 1.3s linear forwards}
+.big100 .lbl{position:absolute;right:-.2em;bottom:.12em;transform:translateX(100%);font:800 .14em/1 var(--display);letter-spacing:.1em;color:var(--cream);white-space:nowrap}
+.hundred p{color:#c9d0de;margin-top:1.2rem;max-width:30rem}
+.hundred p em{color:var(--cream)}
+
+/* ---------- SERVICES PANEL ---------- */
+.services{padding:96px 0;background:var(--paper-2)}
+.sv-head{display:grid;gap:18px;margin-bottom:44px}
+.panel{position:relative;border-radius:10px;padding:22px 16px 18px;background:linear-gradient(160deg,#2a3858,#1b2740 60%,#172238);color:var(--cream);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),inset 0 2px 0 rgba(255,255,255,.06),0 40px 70px -40px rgba(17,26,46,.75)}
+.panel::before,.panel::after{content:"";position:absolute;top:10px;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8e9ab3,#3a4664 70%);box-shadow:0 1px 0 rgba(0,0,0,.4)}
+.panel::before{left:10px}.panel::after{right:10px}
+.plate{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 8px 16px;padding:.6rem .8rem;border-radius:3px;background:#efe6d3;color:var(--ink);font:600 .68rem/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.plate b{color:var(--red)}
+.ckts{position:relative;display:grid;grid-template-columns:1fr;padding-left:22px}
+.bus{position:absolute;left:4px;top:0;bottom:0;width:8px;border-radius:3px;background:linear-gradient(90deg,#8a5a2b,#d79a5b 45%,#a8683a);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.bus::after{content:"";position:absolute;inset:0;border-radius:3px;background:linear-gradient(90deg,transparent,rgba(255,214,140,.9),transparent);opacity:0;transition:opacity .8s .3s}
+.panel.live .bus::after{opacity:.85}
+.ckt{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;padding:14px 8px 14px 6px;border-bottom:1px solid rgba(255,255,255,.08)}
+.ckt:last-child{border-bottom:0}
+.brk{position:relative;width:42px;height:58px;border-radius:5px;background:#0c1322;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),0 2px 0 rgba(0,0,0,.35)}
+.brk i{position:absolute;left:9px;right:9px;top:8px;height:22px;border-radius:3px;background:linear-gradient(#55617f,#3a4562);box-shadow:0 2px 0 rgba(0,0,0,.4);transform:translateY(20px);transition:transform .38s cubic-bezier(.5,-.4,.3,1.4)}
+.brk i::after{content:"";position:absolute;inset:0;border-radius:3px;background:linear-gradient(#e8503f,var(--red-deep));opacity:0;transition:opacity .2s}
+.brk b{position:absolute;right:5px;bottom:5px;width:6px;height:6px;border-radius:50%;background:#2d374f}
+.brk b::after{content:"";position:absolute;inset:-3px;border-radius:50%;background:radial-gradient(circle,#fff 0 18%,#7dff9e 40%,rgba(80,255,130,0) 72%);opacity:0;transition:opacity .25s}
+.panel.live .brk i{transform:none;transition-delay:calc(var(--i) * 110ms + 200ms)}
+.panel.live .brk i::after{opacity:1;transition-delay:calc(var(--i) * 110ms + 300ms)}
+.panel.live .brk b::after{opacity:1;transition-delay:calc(var(--i) * 110ms + 360ms)}
+.ckt-no{display:block;font:600 .66rem/1 var(--mono);letter-spacing:.16em;color:var(--glow);margin:2px 0 6px}
+.ckt h3{font-size:1.45rem;font-weight:800;letter-spacing:.02em;line-height:1.02}
+.ckt p{font-size:.95rem;line-height:1.5;color:var(--muted);margin-top:.4rem}
+.sv-note{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.sv-note p{font-style:italic;color:var(--ink-2);max-width:34rem}
+
+/* ---------- STANDBY / OUTAGE ---------- */
+.standby{background:var(--night);color:var(--cream);padding:96px 0;position:relative;overflow:hidden}
+.sb-grid{display:grid;gap:40px}
+.sb-list{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.65rem}
+.sb-list li{display:flex;gap:.7rem;align-items:flex-start;color:#d5dbe7}
+.sb-list svg{width:20px;height:20px;flex:none;margin-top:.2rem;color:var(--glow)}
+.scene-wrap{position:relative;border-radius:8px;overflow:hidden;background:#0a1222;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.scene{display:block;width:100%;height:auto}
+.scene .lit,.scene .lamp-g,.scene .cone,.scene .sign-lit{transition:opacity .25s}
+.scene.out .lit,.scene.out .lamp-g,.scene.out .cone,.scene.out .sign-lit{opacity:0;transition:opacity .12s}
+.scene.restore .lit,.scene.restore .lamp-g,.scene.restore .cone,.scene.restore .sign-lit{opacity:1;transition:opacity .5s}
+.scene.restore .lit{transition-delay:calc(var(--d) * 90ms)}
+.scene .led-g{opacity:0;transition:opacity .2s}
+.scene.gen .led-g{opacity:1}
+.scene.gen .genbox{animation:hum .12s linear infinite}
+@keyframes hum{0%,100%{transform:translate(0,0)}50%{transform:translate(.6px,-.4px)}}
+.scene .flash{opacity:0}
+.scene.strike .flash{animation:strike .7s linear}
+@keyframes strike{0%{opacity:0}8%{opacity:.9}16%{opacity:.1}26%{opacity:.7}50%{opacity:0}100%{opacity:0}}
+.readout{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.08)}
+.readout div{padding:12px 10px;font:600 .62rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-right:1px solid rgba(255,255,255,.08)}
+.readout div:last-child{border-right:0}
+.readout b{display:flex;align-items:center;gap:.4rem;margin-top:.35rem;font:800 1.05rem/1 var(--display);letter-spacing:.06em;color:var(--cream)}
+.readout b i{width:8px;height:8px;border-radius:50%;background:#5df08a;box-shadow:0 0 8px #5df08a;flex:none}
+.readout b.warn i{background:var(--red);box-shadow:0 0 8px var(--red)}
+.readout b.idle i{background:#6b7590;box-shadow:none}
+.replay{display:flex;width:100%;justify-content:center;align-items:center;gap:.55rem;min-height:50px;padding:0 1rem;border:0;border-top:1px solid rgba(255,255,255,.08);background:#0d1527;color:var(--glow);font:600 .68rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background-color .2s}
+.replay:hover{background:#15203a}
+.replay:hover svg{transform:rotate(-180deg)}
+.replay svg{transition:transform .5s var(--ease)}
+.replay svg{width:14px;height:14px}
+.sos{margin-top:28px;display:grid;gap:16px;padding:24px 22px;border-radius:6px;background:var(--red);color:#fff;position:relative;overflow:hidden}
+.sos h3{font-size:2.3rem;margin-bottom:.6rem}
+.sos p{color:#ffe6e2;max-width:32rem}
+.sos .btn{background:#fff;color:var(--red-deep);justify-self:start}
+.sos .btn:hover{background:var(--cream)}
+
+/* ---------- PROJECTS ---------- */
+.projects{padding:96px 0;background:var(--paper)}
+.pj-head{margin-bottom:40px}
+.pj-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pj{position:relative;margin:0;overflow:hidden;border-radius:4px;background:#cfc3ab;aspect-ratio:4/3.4}
+.pj.wide{grid-column:span 2;aspect-ratio:16/8}
+.pj img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.pj:hover img{transform:scale(1.03)}
+.pj figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 12px 11px;background:linear-gradient(180deg,rgba(17,26,46,0),rgba(17,26,46,.85));color:var(--cream);font:800 1.05rem/1.05 var(--display);letter-spacing:.05em;text-transform:uppercase}
+.pj figcaption span{display:block;font:600 .6rem/1.3 var(--mono);letter-spacing:.14em;color:var(--glow);margin-bottom:4px}
+
+/* ---------- FAMILY ---------- */
+.family{padding:96px 0;background:var(--navy);color:var(--cream)}
+.fm-grid{display:grid;gap:40px;align-items:center}
+.fm-photo{margin:0;position:relative}
+.fm-photo .frame{overflow:hidden;border-radius:4px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.fm-photo img{width:100%;aspect-ratio:574/330;object-fit:cover;transition:transform .9s var(--ease)}
+.fm-photo:hover img{transform:scale(1.03)}
+.quote{margin:0}
+.quote p{font:italic 500 clamp(1.7rem,6.4vw,2.6rem)/1.18 var(--serif);letter-spacing:-.01em;color:var(--cream)}
+.quote p::before{content:"\201C";display:block;font:900 5rem/.6 var(--display);color:var(--red);margin-bottom:.15em;font-style:normal}
+.quote footer,.quote2 footer{margin-top:1rem;font:600 .72rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--glow)}
+.quote2{margin:28px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}
+.quote2 p{font-style:italic;color:#cdd3e0;font-size:1.05rem}
+.creds{margin-top:64px;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(255,255,255,.14);border-bottom:3px double rgba(255,255,255,.14)}
+.cred{padding:20px 12px 20px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.cred:nth-child(odd){padding-right:14px;border-right:1px solid rgba(255,255,255,.1)}
+.cred:nth-child(even){padding-left:14px}
+.cred:nth-last-child(-n+2){border-bottom:0}
+.cred b{display:block;font:900 1.9rem/.95 var(--display);text-transform:uppercase;color:var(--cream)}
+.cred span{display:block;margin-top:.45rem;font:600 .64rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- CONTACT ---------- */
+.contact{padding:96px 0 110px;background:var(--paper)}
+.ct-grid{display:grid;gap:48px}
+.then{font:600 .74rem/1.5 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-top:1.6rem}
+.then s{color:var(--red);text-decoration-thickness:2px}
+.bignum{display:inline-block;margin-top:.35rem;white-space:nowrap;font:900 min(5.4rem,calc((100vw - 2 * var(--gut)) / 6.4))/.95 var(--display);color:var(--navy);text-decoration:none;letter-spacing:.01em;background:linear-gradient(var(--red),var(--red)) 0 100%/0 4px no-repeat;transition:background-size .4s var(--ease)}
+.bignum:hover{background-size:100% 4px}
+.status{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.4rem;padding:.55rem .85rem;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--paper-line);font:600 .68rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.status i{width:8px;height:8px;border-radius:50%;background:#9aa0ab}
+.status.open i{background:#2bb35a;box-shadow:0 0 0 4px rgba(43,179,90,.18)}
+.info{list-style:none;margin:2rem 0 0;padding:0;border-top:1px solid var(--paper-line)}
+.info li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--paper-line)}
+.info .k{font:600 .66rem/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);padding-top:.15rem}
+.info a{text-decoration:none;background:linear-gradient(var(--red),var(--red)) 0 100%/0 1.5px no-repeat;transition:background-size .3s var(--ease);word-break:break-word}
+.info a:hover{background-size:100% 1.5px}
+.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+.hours td{padding:2px 0}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:var(--red);font-weight:600}
+.dir{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;margin-top:.2rem;font:600 .7rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--navy)}
+.form{background:#fff;border-radius:6px;padding:26px 20px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 30px 60px -40px rgba(40,30,10,.45),inset 0 0 0 1px #e7dcc6}
+.form h3{font-size:2.2rem;margin-bottom:.4rem}
+.form>p{color:var(--ink-2);font-size:.98rem;margin-bottom:1.2rem}
+.f-row{display:grid;gap:14px}
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld label{font:600 .66rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.fld input,.fld select,.fld textarea{width:100%;min-height:50px;padding:.7rem .85rem;border-radius:4px;border:1px solid #d9ceb8;background:#fbf8f2;font-size:16px;font-family:var(--serif);color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(29,42,69,.14)}
+.form .btn{width:100%}
+.form-note{display:none;align-items:flex-start;gap:.6rem;margin-top:14px;padding:.9rem 1rem;border-radius:4px;background:#fdf3dc;color:#5a4410;font-size:.95rem;box-shadow:inset 0 0 0 1px #f0dba6}
+.form-note.show{display:flex;animation:fadeUp .5s var(--ease)}
+.form-note svg{width:20px;height:20px;flex:none;margin-top:.1rem}
+
+/* footer */
+footer.site{background:#0b1222;color:#9aa4ba;padding:72px 0 40px;font-size:.95rem}
+.ft-top{display:grid;gap:34px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.08)}
+.ft-top img{height:74px;width:auto}
+.ft-top h4{margin:0 0 .6rem;font:600 .66rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--glow)}
+.ft-top a{color:var(--cream);text-decoration:none;display:inline-block;min-height:32px}
+.ft-top a:hover{text-decoration:underline}
+.ft-cols{display:grid;gap:26px}
+.ft-bot{display:grid;gap:8px;padding-top:24px;font-size:.85rem}
+.ft-bot a{color:var(--glow)}
+
+/* mobile bar */
+.mbar{display:none}
+
+@media (max-width:899px){
+  :root{--ribbon:42px;--nav:62px;--gut:18px}
+  .ribbon{font-size:.66rem}
+  .nav-links,.nav .btn{display:none}
+  .nav-call{display:grid;place-items:center;width:46px;height:46px;border-radius:4px;background:var(--red);color:#fff}
+  .nav-call svg{width:20px;height:20px}
+  .logo img{height:40px}
+  .hero-actions .btn{flex:1 1 100%}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:85;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,18,34,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(255,255,255,.1);transform:translateY(110%);transition:transform .45s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:50px;border-radius:4px;text-decoration:none;color:var(--cream);font:800 1.05rem/1 var(--display);letter-spacing:.07em;text-transform:uppercase;background:#1d2a45;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+  .mbar a svg{width:18px;height:18px;color:var(--glow)}
+  .mbar a.go{background:var(--red);box-shadow:none}
+  .mbar a.go svg{color:#fff}
+  footer.site{padding-bottom:116px}
+}
+@media (max-width:360px){
+  .ribbon{font-size:.56rem;padding:0 8px}
+  .hero{padding-top:calc(var(--ribbon) + var(--nav) + 120px)}
+  .hero .kick{font-size:.64rem;letter-spacing:.1em}
+  .lamp{width:60px}
+}
+@media (max-width:380px){
+  .hero h1{font-size:calc((100vw - 2 * var(--gut)) / 5.4)}
+  .readout div{padding:10px 7px;font-size:.56rem}
+}
+
+@media (min-width:640px){
+  .n-year{font-size:4.6rem}
+  .creds{grid-template-columns:repeat(4,1fr)}
+  .cred,.cred:nth-child(odd),.cred:nth-child(even){padding:22px 18px;border-right:1px solid rgba(255,255,255,.1);border-bottom:0}
+  .cred:first-child{padding-left:0}
+  .cred:last-child{border-right:0}
+  .f-row{grid-template-columns:1fr 1fr}
+  .pj-grid{grid-template-columns:repeat(3,1fr);gap:14px}
+  .pj{aspect-ratio:4/3}
+  .pj.wide{grid-column:span 2;aspect-ratio:auto}
+  .pj.wide.full{grid-column:auto;aspect-ratio:4/3}
+  .ft-cols{grid-template-columns:repeat(3,1fr)}
+}
+
+@media (min-width:900px){
+  :root{--gut:40px}
+  h2{font-size:clamp(3.6rem,6vw,5.6rem)}
+  .hero{padding-bottom:64px}
+  .hero-grid{grid-template-columns:1fr 440px;gap:56px}
+  .hero-ghost{display:none}
+  .hero-print{display:block;position:relative;background:#f7efdf;padding:14px 14px 46px;box-shadow:0 50px 90px -40px rgba(0,0,0,.85),0 0 0 1px rgba(0,0,0,.2);opacity:0;animation:printIn 1.3s .9s var(--ease) forwards}
+  .hero-print .pin{position:relative;overflow:hidden;aspect-ratio:650/486;background:#2a2219}
+  .hero-print img{width:100%;height:100%;object-fit:cover}
+  .hero-print .pin::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 50% -10%,rgba(255,200,120,.5),transparent 65%);mix-blend-mode:soft-light}
+  .hero-print::before{content:"";position:absolute;left:10%;right:10%;top:-2px;height:60%;background:radial-gradient(60% 50% at 50% 0%,rgba(255,205,130,.32),transparent 70%);pointer-events:none;z-index:1}
+  .hero-print figcaption{position:absolute;left:14px;right:14px;bottom:14px;display:flex;justify-content:space-between;font:600 .64rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#6d6252}
+  @keyframes printIn{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:none}}
+  .lamp{top:auto;bottom:calc(64px + 14px + 46px + 440px * 486 / 650 + 6px);right:calc((100vw - min(var(--wrap),100vw)) / 2 + var(--gut) + 220px - 60px);width:120px}
+  .glow{width:900px;height:900px;margin:-450px 0 0 -450px}
+  .odo{font-size:2.8rem}
+  .century{padding:130px 0 140px}
+  .cc-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:90px}
+  .cc-head .intro{margin:0 0 .4rem}
+  .circuit{display:grid;grid-template-columns:400px 1fr;gap:64px}
+  .yearbox{display:block;position:sticky;top:calc(var(--ribbon) + var(--nav) + 48px);align-self:start}
+  .yb-k{display:block;font:600 .7rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+  .yb-win{height:1.12em;overflow:hidden;font:900 10.5rem/1 var(--display);color:var(--navy);margin-top:.6rem}
+  .yb-strip{transition:transform .7s var(--ease)}
+  .yb-strip span{display:block;height:1.12em;line-height:1.12}
+  .yb-sub-win{height:1.6em;overflow:hidden;margin-top:.4rem;font:600 .8rem/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+  .yb-sub{transition:transform .7s var(--ease)}
+  .yb-sub span{display:block;height:1.6em}
+  .gauge{display:block;width:300px;margin-top:2rem}
+  .gauge .needle{transform-box:view-box;transform-origin:150px 150px;transform:rotate(-90deg)}
+  .node{padding-bottom:110px}
+  .n-photos{grid-template-columns:1fr}
+  .n-photos.two{grid-template-columns:1.25fr 1fr;align-items:start}
+  .hundred{padding:44px 40px 40px}
+  .services{padding:130px 0}
+  .sv-head{grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:60px}
+  .panel{padding:30px 30px 26px}
+  .panel::before,.panel::after{top:14px}
+  .panel::before{left:14px}.panel::after{right:14px}
+  .plate{margin:0 0 22px}
+  .ckts{grid-template-columns:1fr 1fr;column-gap:60px;padding-left:0}
+  .bus{left:50%;margin-left:-5px;width:10px}
+  .ckt{padding:18px 4px}
+  .ckts .ckt:nth-child(even){grid-template-columns:1fr 42px;text-align:right}
+  .ckts .ckt:nth-child(even) .brk{order:2}
+  .ckts .ckt:nth-child(even) p{margin-left:auto}
+  .ckts .ckt:nth-last-child(2){border-bottom:0}
+  .ckt p{max-width:26rem}
+  .standby{padding:130px 0}
+  .sb-grid{grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+  .standby h2{font-size:clamp(3.2rem,4.5vw,4.7rem)}
+  .sos{grid-template-columns:1fr auto;align-items:center;margin-top:40px;padding:30px 34px}
+  .sos .btn{justify-self:end}
+  .projects{padding:130px 0}
+  .pj-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:56px}
+  .pj-head .intro{margin:0 0 .4rem}
+  .family{padding:130px 0}
+  .fm-grid{grid-template-columns:1.05fr .95fr;gap:72px}
+  .contact{padding:130px 0}
+  .ct-grid{grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  .form{padding:36px 34px}
+  .ft-top{grid-template-columns:1fr 2fr;align-items:start}
+}
+@media (min-width:900px) and (max-width:1180px){
+  .hero-grid{grid-template-columns:1fr 360px}
+  .lamp{bottom:calc(64px + 14px + 46px + 360px * 486 / 650 + 6px);right:calc((100vw - min(var(--wrap),100vw)) / 2 + var(--gut) + 180px - 60px)}
+  .circuit{grid-template-columns:300px 1fr;gap:44px}
+  .yb-win{font-size:8rem}
+  .gauge{width:240px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  .lamp-sway{animation:none}
+  .ticker-track{animation:none}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" role="note">
+  <p>Concept preview made for Hambrock Electric, Inc. by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</p>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Hambrock Electric, Inc., back to top"><img src="assets/logo-cream.webp" alt="Hambrock Electric Inc. since 1927" width="369" height="191"></a>
+    <ul class="nav-links">
+      <li><a href="#century">Our century</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#standby">Standby power</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-red" href="tel:+12606254545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(260) 625-4545</a>
+    <a class="nav-call" href="tel:+12606254545" aria-label="Call Hambrock Electric at (260) 625-4545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="h1">
+    <div class="hero-ghost" aria-hidden="true"><img src="assets/earl-truck.webp" alt="" width="650" height="486"></div>
+    <div class="lamp" id="lamp" aria-hidden="true">
+      <div class="lamp-sway">
+        <i class="cord"></i>
+        <i class="glow"></i>
+        <svg class="bulb" viewBox="0 0 96 156">
+          <defs>
+            <linearGradient id="brass" x1="0" x2="1"><stop offset="0" stop-color="#6f5228"/><stop offset=".45" stop-color="#e2b46e"/><stop offset="1" stop-color="#7c5a2c"/></linearGradient>
+            <radialGradient id="glass" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></radialGradient>
+            <radialGradient id="warm" cx=".5" cy=".58" r=".55"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset=".35" stop-color="#ffc56b" stop-opacity=".6"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect x="35" y="0" width="26" height="8" rx="2" fill="#1b2338"/>
+          <rect x="33" y="7" width="30" height="27" rx="3" fill="url(#brass)"/>
+          <path d="M33 14h30M33 20h30M33 26h30" stroke="#3d2b10" stroke-opacity=".45" stroke-width="1.2"/>
+          <path d="M37 34 C37 48 16 60 16 96 C16 128 32 152 48 152 C64 152 80 128 80 96 C80 60 59 48 59 34 Z" fill="url(#glass)" stroke="#fff" stroke-opacity=".3" stroke-width="1.2"/>
+          <path class="hot" d="M37 34 C37 48 16 60 16 96 C16 128 32 152 48 152 C64 152 80 128 80 96 C80 60 59 48 59 34 Z" fill="url(#warm)"/>
+          <path d="M43 34 L41 98 M53 34 L55 98" stroke="#8b7a62" stroke-width="1.1" fill="none"/>
+          <path d="M41 98 L43.5 84 L46 98 L48.5 84 L51 98 L53.5 84 L55 98" stroke="#5e4b38" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+          <g class="hot">
+            <path d="M41 98 L43.5 84 L46 98 L48.5 84 L51 98 L53.5 84 L55 98" stroke="#ffb547" stroke-opacity=".55" stroke-width="5" fill="none" stroke-linejoin="round"/>
+            <path d="M41 98 L43.5 84 L46 98 L48.5 84 L51 98 L53.5 84 L55 98" stroke="#fff6d8" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+          </g>
+          <ellipse cx="34" cy="78" rx="4" ry="14" fill="#fff" opacity=".12"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kick">Fort Wayne, Indiana &middot; Est. 1927</p>
+        <h1 id="h1"><span class="ln"><span>Powering</span></span><span class="ln"><span>Fort Wayne</span></span><span class="ln"><span>since <em class="yr">1927</em>.</span></span></h1>
+        <p class="lead">Commercial, industrial and retail electrical work, from a single service call to a multi-million dollar fast-track project.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="tel:+12606254545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (260) 625-4545</a>
+          <a class="btn btn-line" href="#contact">Request a quote<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="meter">
+          <div class="odo" id="odo" role="img" aria-label="2027">
+            <span class="drum"><span class="drum-s" style="--n:1"><span>1</span><span>2</span></span></span>
+            <span class="drum"><span class="drum-s" style="--n:1"><span>9</span><span>0</span></span></span>
+            <span class="drum"><span class="drum-s" style="--n:10"><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span></span></span>
+            <span class="drum"><span class="drum-s" style="--n:20"><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></span></span>
+          </div>
+          <p class="meter-txt"><strong>Our 100th year</strong>Four generations of Hambrocks</p>
+        </div>
+      </div>
+      <figure class="hero-print">
+        <div class="pin"><img src="assets/earl-truck.webp" alt="Earl Hambrock as a young man, leaning on a Hambrock Electric Inc. truck lettered Phone H-4191" width="650" height="486" fetchpriority="high"></div>
+        <figcaption><span>From the family archive</span><span>Ft. Wayne</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Shopping centers<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Supermarkets<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Churches<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Stone quarries<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Universities<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Banks<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Industrial plants<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span>
+      <span>Shopping centers<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Supermarkets<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Churches<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Stone quarries<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Universities<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Banks<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span><span>Industrial plants<svg viewBox="0 0 26 12"><path d="M0 9 13 4v3l13-6-11 9V7z" fill="#fff"/></svg></span>
+    </div>
+  </div>
+
+  <!-- CENTURY CIRCUIT -->
+  <section class="century" id="century" aria-labelledby="cc-h">
+    <div class="wrap">
+      <div class="cc-head">
+        <div class="rv">
+          <p class="kick">Our century</p>
+          <h2 id="cc-h">Four generations on one circuit.</h2>
+        </div>
+        <p class="intro rv">In 1927 Carl W. Hambrock opened his Electric Shop in Fort Wayne. Nearly a hundred years later, the same family name is on the van. Scroll down and follow the current.</p>
+      </div>
+
+      <div class="circuit" id="circuit">
+        <div class="yearbox" aria-hidden="true">
+          <span class="yb-k">The Hambrock line</span>
+          <div class="yb-win"><div class="yb-strip" id="yb-strip"><span>1927</span><span>1948</span><span>1980</span><span>1980s</span><span>Now</span><span>2027</span></div></div>
+          <div class="yb-sub-win"><div class="yb-sub" id="yb-sub"><span>Generation 1 &middot; Carl</span><span>Generation 2 &middot; Earl &amp; Bill</span><span>Generation 3 &middot; Ken</span><span>Generation 3 &middot; Ken</span><span>Generation 4 &middot; Jeff &amp; Chris</span><span>Year 100</span></div></div>
+          <svg class="gauge" viewBox="0 0 300 172">
+            <path d="M20 150 A130 130 0 0 1 280 150" fill="none" stroke="#d6c8ae" stroke-width="10" stroke-linecap="round"/>
+            <path d="M20 150 A130 130 0 0 1 280 150" fill="none" stroke="#151c2c" stroke-width="1" stroke-dasharray="1 19.4" transform="translate(0 0)"/>
+            <g font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#4c4a44" letter-spacing="1.5"><text x="14" y="170">1927</text><text x="254" y="170">2027</text><text x="128" y="42">YEARS</text></g>
+            <g class="needle" id="needle"><path d="M150 150 L150 34" stroke="#d23a2e" stroke-width="3" stroke-linecap="round"/><circle cx="150" cy="150" r="9" fill="#1d2a45"/><circle cx="150" cy="150" r="3" fill="#ffc56b"/></g>
+          </svg>
+        </div>
+
+        <ol class="nodes" id="nodes">
+          <li class="rail" aria-hidden="true"><i class="rail-cur" id="rail-cur"></i><b class="rail-spark" id="rail-spark"></b></li>
+
+          <li class="node" data-i="0">
+            <span class="term" aria-hidden="true"></span>
+            <span class="n-year">1927</span>
+            <h3>Carl's Electric Shop</h3>
+            <p>Carl W. Hambrock opens his Electric Shop in Fort Wayne. He is the only employee, with help from his sons, Earl and Bill. Earl starts in sixth grade, helping his dad wire houses.</p>
+            <blockquote>&ldquo;Everything was manual labor.&rdquo;<cite>Earl Hambrock, on the early days</cite></blockquote>
+            <div class="n-photos">
+              <figure class="print"><div class="ph-in"><img src="assets/carl-carla.webp" alt="Founder Carl W. Hambrock with Carla Hambrock, from the family archive" width="650" height="485" loading="lazy"><span class="shut"></span></div></figure>
+            </div>
+          </li>
+
+          <li class="node" data-i="1">
+            <span class="term" aria-hidden="true"></span>
+            <span class="n-year">1948</span>
+            <h3>Earl and Bill take over</h3>
+            <p>The brothers win their first major client, Rogers Markets, then Fort Wayne's dominant grocery chain: new builds, remodels and maintenance. The original Fort Wayne National Bank downtown, Corning Glass in Bluffton, Kerr Glass in Dunkirk and Lutheran Homes follow.</p>
+            <div class="n-photos two">
+              <figure class="print"><div class="ph-in"><img src="assets/earl-truck.webp" alt="Earl Hambrock leaning on a company truck lettered Hambrock Electric Inc., Phone H-4191" width="650" height="486" loading="lazy"><span class="shut"></span></div></figure>
+              <figure class="print"><div class="ph-in"><img src="assets/office.webp" alt="The original Hambrock Electric office, a small house with the company sign out front" width="650" height="486" loading="lazy"><span class="shut"></span></div></figure>
+            </div>
+          </li>
+
+          <li class="node" data-i="2">
+            <span class="term" aria-hidden="true"></span>
+            <span class="n-year">1980</span>
+            <h3>Ken buys the company</h3>
+            <p>Earl's son Ken started at 14, working summer vacations, then went through four years of apprenticeship before running jobs, service work and estimating. In 1980 he bought the company from his dad and, like his grandfather, began as its only employee.</p>
+            <blockquote>&ldquo;We didn't have trenchers, so everything was hand-dug. I dug a lot of trenches.&rdquo;<cite>Ken Hambrock</cite></blockquote>
+            <div class="n-photos">
+              <figure class="print"><div class="ph-in"><img src="assets/ken-young.webp" alt="Ken Hambrock as a young boy in front of a Hambrock Electric truck" width="359" height="486" loading="lazy" style="object-position:50% 30%"><span class="shut"></span></div></figure>
+            </div>
+          </li>
+
+          <li class="node" data-i="3">
+            <span class="term" aria-hidden="true"></span>
+            <span class="n-year">1980<small>s</small></span>
+            <h3>Growing the client list</h3>
+            <p>Ken grows sales and adds employees. Alongside Rogers Markets come two more major clients, and the relationships hold through the grocery buyouts of the 1990s.</p>
+            <ul class="clients">
+              <li>Rogers Markets <span>First major client</span></li>
+              <li>Scott's Foods <span>1980s</span></li>
+              <li>France Stone / Hanson Aggregates <span>1980s</span></li>
+              <li>SuperValu <span>Acquired both chains</span></li>
+            </ul>
+          </li>
+
+          <li class="node" data-i="4">
+            <span class="term" aria-hidden="true"></span>
+            <span class="n-year">Today</span>
+            <h3>The fourth generation</h3>
+            <p>Ken's sons, Jeff and Chris, learned the trade in the field. When Jeff moved into the office, the company brought its CAD drawings in-house and took on more design/build work, designing projects in-house and building them in the field.</p>
+            <div class="n-photos">
+              <figure class="print"><div class="ph-in"><img src="assets/family.webp" alt="Chris, Earl, Jeff and Ken Hambrock in front of a navy Hambrock Electric van marked Since 1927" width="650" height="462" loading="lazy"><span class="shut"></span></div></figure>
+            </div>
+          </li>
+
+          <li class="node finale" data-i="5" id="finale">
+            <span class="term" aria-hidden="true"></span>
+            <div class="hundred">
+              <span class="big100" aria-hidden="true">100<span class="lit">100</span><span class="lbl">Years</span></span>
+              <p>2027 is the company's hundredth year. Few family businesses ever reach a fourth generation. The Hambrocks' stated plan: <em>reach the 100-year mark and beyond, with the fifth generation.</em></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services" aria-labelledby="sv-h">
+    <div class="wrap">
+      <div class="sv-head">
+        <div class="rv">
+          <p class="kick">What we wire</p>
+          <h2 id="sv-h">Every circuit, any size of job.</h2>
+        </div>
+        <p class="intro rv">New construction, renovation, maintenance, service and repair for commercial, industrial and retail customers. The same service on a basic service call as on a multi-million dollar fast-track project.</p>
+      </div>
+
+      <div class="panel rv" id="panel">
+        <div class="plate"><span>Circuit directory</span><b>Est. 1927</b></div>
+        <div class="ckts">
+          <span class="bus" aria-hidden="true"></span>
+          <article class="ckt" style="--i:0"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 01</span><h3>Power distribution</h3><p>Service, feeders and distribution for new builds, remodels and expansions.</p></div></article>
+          <article class="ckt" style="--i:1"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 02</span><h3>Building lighting</h3><p>Office and industrial lighting layouts, designed and installed.</p></div></article>
+          <article class="ckt" style="--i:2"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 03</span><h3>Site &amp; parking-lot lighting</h3><p>We design, install and maintain outdoor poles so your property stays lit and secure, day and night.</p></div></article>
+          <article class="ckt" style="--i:3"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 04</span><h3>Generator standby systems</h3><p>Full-service authorized Generac dealer: sales, installation and service by factory-trained technicians.</p></div></article>
+          <article class="ckt" style="--i:4"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 05</span><h3>Design/build</h3><p>Projects designed in-house and built in the field, so you are part of the job from the start to completion.</p></div></article>
+          <article class="ckt" style="--i:5"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 06</span><h3>Structured cabling</h3><p>Neat, clean and timely installs, from a single data drop to complete infrastructure.</p></div></article>
+          <article class="ckt" style="--i:6"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 07</span><h3>Fire alarm &amp; security</h3><p>Fire alarm, security, telephone and data systems as part of the build.</p></div></article>
+          <article class="ckt" style="--i:7"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 08</span><h3>Motor controls</h3><p>Controls and power for the equipment that keeps a plant or quarry running.</p></div></article>
+          <article class="ckt" style="--i:8"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 09</span><h3>Maintenance</h3><p>We stay on after the project is complete, with ongoing electrical maintenance, service and repair.</p></div></article>
+          <article class="ckt" style="--i:9"><span class="brk" aria-hidden="true"><i></i><b></b></span><div><span class="ckt-no">Circuit 10</span><h3>24/7 emergency service</h3><p>Qualified service technicians who respond promptly, with access to electrical supplies at all times.</p></div></article>
+        </div>
+      </div>
+      <div class="sv-note rv">
+        <a class="btn btn-navy" href="#contact">Get a quote for your project<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p>Up-front pricing, working within your constraints.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STANDBY POWER -->
+  <section class="standby dark" id="standby" aria-labelledby="sb-h">
+    <div class="wrap">
+      <div class="sb-grid">
+        <div class="rv">
+          <p class="kick">Standby power</p>
+          <h2 id="sb-h">When the power goes out, will you keep running?</h2>
+          <p class="intro">We are a full-service authorized Generac dealer. Standby generators supply electricity during an outage, so your business or home stays secure and moving.</p>
+          <ul class="sb-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sales, professional installation and service</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Factory-trained technicians to maintain your generator</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Commercial systems and whole-house solutions</li>
+          </ul>
+        </div>
+
+        <div class="rv">
+          <div class="scene-wrap">
+            <svg class="scene" id="scene" viewBox="0 0 800 380" role="img" aria-label="Animation: a store and its parking-lot lights go dark in a storm, then a standby generator starts and the lights come back on">
+              <defs>
+                <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a0"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+                <radialGradient id="lampglow"><stop offset="0" stop-color="#fff1c4" stop-opacity=".95"/><stop offset=".4" stop-color="#ffc56b" stop-opacity=".35"/><stop offset="1" stop-color="#ffc56b" stop-opacity="0"/></radialGradient>
+                <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd58a" stop-opacity=".42"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></linearGradient>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#16223b"/></linearGradient>
+              </defs>
+              <rect width="800" height="380" fill="url(#sky)"/>
+              <rect class="flash" width="800" height="380" fill="#c9d6ff"/>
+              <path class="flash" d="M470 0 L452 44 L470 48 L440 104 L458 108 L420 176 L478 96 L460 92 L486 46 L468 42 L492 0Z" fill="#fff"/>
+              <path d="M0 300 Q200 286 400 296 T800 292 V380 H0Z" fill="#0d1628"/>
+              <!-- utility pole + line -->
+              <path d="M38 300 V96 M20 110 H56" stroke="#3a4866" stroke-width="5" fill="none"/>
+              <path d="M56 110 Q120 150 168 150" stroke="#3a4866" stroke-width="1.6" fill="none"/>
+              <!-- building -->
+              <rect x="150" y="126" width="430" height="176" fill="#1f2c48"/>
+              <rect x="140" y="114" width="450" height="16" fill="#2a3a5e"/>
+              <rect x="250" y="142" width="230" height="28" rx="2" fill="#141e33"/>
+              <rect class="sign-lit" x="250" y="142" width="230" height="28" rx="2" fill="#d23a2e"/>
+              <g fill="#0f182b">
+                <rect x="172" y="196" width="42" height="66"/><rect x="224" y="196" width="42" height="66"/><rect x="276" y="196" width="42" height="66"/>
+                <rect x="412" y="196" width="42" height="66"/><rect x="464" y="196" width="42" height="66"/><rect x="516" y="196" width="42" height="66"/>
+                <rect x="336" y="200" width="58" height="102"/>
+              </g>
+              <g fill="url(#win)">
+                <rect class="lit" style="--d:0" x="172" y="196" width="42" height="66"/><rect class="lit" style="--d:1" x="224" y="196" width="42" height="66"/><rect class="lit" style="--d:2" x="276" y="196" width="42" height="66"/>
+                <rect class="lit" style="--d:3" x="336" y="200" width="58" height="102" opacity=".9"/>
+                <rect class="lit" style="--d:4" x="412" y="196" width="42" height="66"/><rect class="lit" style="--d:5" x="464" y="196" width="42" height="66"/><rect class="lit" style="--d:6" x="516" y="196" width="42" height="66"/>
+              </g>
+              <path d="M365 200 V302" stroke="#1f2c48" stroke-width="2"/>
+              <!-- generator -->
+              <g class="genbox">
+                <rect x="604" y="252" width="86" height="50" rx="3" fill="#cfd5df"/>
+                <path d="M614 262 H650 M614 270 H650 M614 278 H650 M614 286 H650" stroke="#8c95a6" stroke-width="2"/>
+                <circle cx="674" cy="266" r="5" fill="#3b4459"/>
+                <circle class="led-g" cx="674" cy="266" r="5" fill="#5df08a"/>
+                <circle class="led-g" cx="674" cy="266" r="12" fill="#5df08a" opacity=".25"/>
+              </g>
+              <path d="M604 280 H580" stroke="#3a4866" stroke-width="3"/>
+              <!-- lot poles -->
+              <g stroke="#3a4866" stroke-width="4" fill="none"><path d="M96 340 V176 H124"/><path d="M730 340 V176 H702"/></g>
+              <polygon class="cone" points="112,182 136,182 186,346 62,346" fill="url(#beam)"/>
+              <polygon class="cone" points="690,182 714,182 764,346 640,346" fill="url(#beam)"/>
+              <circle class="lamp-g" cx="124" cy="182" r="26" fill="url(#lampglow)"/>
+              <circle class="lamp-g" cx="702" cy="182" r="26" fill="url(#lampglow)"/>
+              <rect x="112" y="176" width="24" height="7" rx="2" fill="#56627f"/><rect x="690" y="176" width="24" height="7" rx="2" fill="#56627f"/>
+              <!-- lot stripes -->
+              <g stroke="#2a3756" stroke-width="3"><path d="M210 346 L196 372"/><path d="M290 346 L284 372"/><path d="M370 346 L370 372"/><path d="M450 346 L456 372"/><path d="M530 346 L544 372"/></g>
+            </svg>
+            <div class="readout" aria-live="polite">
+              <div>Utility<b id="r-util"><i></i>On</b></div>
+              <div>Generator<b id="r-gen" class="idle"><i></i>Standby</b></div>
+              <div>Lights<b id="r-lights"><i></i>On</b></div>
+            </div>
+            <button class="replay" id="replay" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Run the outage test again</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sos rv">
+        <div>
+          <h3>24/7 emergency service</h3>
+          <p>Power down at the plant or the store? Qualified service technicians respond to your call promptly, any hour.</p>
+        </div>
+        <a class="btn" href="tel:+12606254545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (260) 625-4545</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects" aria-labelledby="pj-h">
+    <div class="wrap">
+      <div class="pj-head">
+        <div class="rv">
+          <p class="kick">Featured projects</p>
+          <h2 id="pj-h">Banks, churches, stores and a stadium.</h2>
+        </div>
+        <p class="intro rv">A few of the commercial projects on the Hambrock Electric project list, from stadium lighting at the University of Saint Francis to the stores and churches around town.</p>
+      </div>
+      <div class="pj-grid rv">
+        <figure class="pj wide"><img src="assets/p-stfrancis.webp" alt="Football stadium under bright field lighting at night" width="650" height="277" loading="lazy"><figcaption><span>Stadium lighting</span>University of Saint Francis</figcaption></figure>
+        <figure class="pj"><img src="assets/p-towerbank.webp" alt="Tower Bank branch building" width="650" height="486" loading="lazy"><figcaption><span>Banking</span>Tower Bank</figcaption></figure>
+        <figure class="pj"><img src="assets/p-scotts.webp" alt="Scott's grocery store and parking lot with light poles" width="650" height="486" loading="lazy"><figcaption><span>Grocery</span>Scott's</figcaption></figure>
+        <figure class="pj"><img src="assets/p-glenbrook.webp" alt="Glenbrook car dealership storefront" width="650" height="486" loading="lazy"><figcaption><span>Dealership</span>Glenbrook Dodge</figcaption></figure>
+        <figure class="pj"><img src="assets/p-pathway.webp" alt="Pathway Community Church sign and campus" width="650" height="485" loading="lazy"><figcaption><span>Church</span>Pathway Community Church</figcaption></figure>
+        <figure class="pj"><img src="assets/p-pinehills.webp" alt="Pine Hills church sign and building" width="650" height="485" loading="lazy"><figcaption><span>Church</span>Pine Hills</figcaption></figure>
+        <figure class="pj"><img src="assets/p-lifevillages.webp" alt="Lutheran Life Villages entrance sign" width="650" height="485" loading="lazy"><figcaption><span>Campus</span>Lutheran Life Villages</figcaption></figure>
+        <figure class="pj wide full"><img src="assets/p-afdent.webp" alt="Afdent office building at sunset" width="650" height="486" loading="lazy" style="object-position:50% 55%"><figcaption><span>Commercial</span>Afdent</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAMILY -->
+  <section class="family dark" id="family" aria-labelledby="fm-h">
+    <div class="wrap">
+      <div class="fm-grid">
+        <figure class="fm-photo rv"><div class="frame"><img src="assets/crew.webp" alt="The Hambrock Electric crew standing in front of the company's navy service vans" width="574" height="330" loading="lazy"></div></figure>
+        <div class="rv">
+          <p class="kick" id="fm-h">In the family's words</p>
+          <blockquote class="quote">
+            <p>The best compliment of all is to have the customer call us back to do more work.</p>
+            <footer>Chris Hambrock</footer>
+          </blockquote>
+          <blockquote class="quote2">
+            <p>&ldquo;We are maintenance- and relationship-driven. Several of our clients trust us enough that we do all their electrical maintenance, along with any new construction they may need done.&rdquo;</p>
+            <footer>Ken Hambrock</footer>
+          </blockquote>
+        </div>
+      </div>
+      <div class="creds rv">
+        <div class="cred"><b>1927</b><span>Founded in Fort Wayne</span></div>
+        <div class="cred"><b>A+</b><span>BBB Accredited since 2004</span></div>
+        <div class="cred"><b>Generac</b><span>Authorized dealer</span></div>
+        <div class="cred"><b>Chamber</b><span>Fort Wayne &amp; Indiana Chambers of Commerce</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-labelledby="ct-h">
+    <div class="wrap">
+      <div class="ct-grid">
+        <div class="rv">
+          <p class="kick">Get in touch</p>
+          <h2 id="ct-h">The number changed. The family didn't.</h2>
+          <p class="then">The early trucks said <s>Phone H-4191</s>. Today:</p>
+          <a class="bignum" href="tel:+12606254545">(260) 625-4545</a>
+          <div><span class="status" id="status"><i></i><span>Office Mon to Fri, 7 am to 4 pm</span></span></div>
+          <ul class="info">
+            <li><span class="k">Email</span><span><a href="mailto:kenh@hambrockelectric.com">kenh@hambrockelectric.com</a></span></li>
+            <li><span class="k">Office</span><span>14425 W State Road 14 (Illinois Rd)<br>Fort Wayne, IN 46814<br><a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=14425+W+State+Road+14+Fort+Wayne+IN+46814" target="_blank" rel="noopener">Get directions &rarr;</a></span></li>
+            <li><span class="k">Hours</span>
+              <table class="hours" id="hours"><tbody>
+                <tr data-d="1"><td>Monday</td><td>7 am to 4 pm</td></tr>
+                <tr data-d="2"><td>Tuesday</td><td>7 am to 4 pm</td></tr>
+                <tr data-d="3"><td>Wednesday</td><td>7 am to 4 pm</td></tr>
+                <tr data-d="4"><td>Thursday</td><td>7 am to 4 pm</td></tr>
+                <tr data-d="5"><td>Friday</td><td>7 am to 4 pm</td></tr>
+                <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+                <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+              </tbody></table>
+            </li>
+            <li><span class="k">Emergency</span><span>24/7 emergency service<br><a href="tel:+12606254545" style="white-space:nowrap">(260) 625-4545</a></span></li>
+          </ul>
+        </div>
+
+        <form class="form rv" id="quote-form" novalidate>
+          <h3>Request a quote</h3>
+          <p>Tell us about the job. A Hambrock will get back to you.</p>
+          <div class="f-row">
+            <div class="fld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+            <div class="fld"><label for="f-co">Company</label><input id="f-co" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="f-row">
+            <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+            <div class="fld"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+          </div>
+          <div class="fld"><label for="f-type">Project type</label>
+            <select id="f-type" name="type">
+              <option>New construction</option><option>Renovation or remodel</option><option>Service or repair</option><option>Standby generator</option><option>Site or parking-lot lighting</option><option>Structured cabling</option><option>Maintenance agreement</option>
+            </select>
+          </div>
+          <div class="fld"><label for="f-msg">Project details</label><textarea id="f-msg" name="message" placeholder="Location, timeline, what you need"></textarea></div>
+          <button class="btn btn-red" type="submit">Send request<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="form-note" id="form-note" role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>This is a preview. On the live site this goes straight to your inbox.</span></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="ft-top">
+      <img src="assets/logo-cream.webp" alt="Hambrock Electric Inc. since 1927" width="369" height="191" loading="lazy">
+      <div class="ft-cols">
+        <div><h4>Call</h4><a href="tel:+12606254545">(260) 625-4545</a><br><span>24/7 emergency service</span></div>
+        <div><h4>Email</h4><a href="mailto:kenh@hambrockelectric.com">kenh@hambrockelectric.com</a></div>
+        <div><h4>Office</h4><p>14425 W State Road 14<br>Fort Wayne, IN 46814<br>Mon to Fri, 7 am to 4 pm</p></div>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <p>&copy; Hambrock Electric, Inc. Photos: Hambrock Electric family archive and project photos.</p>
+      <p>Concept preview by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="tel:+12606254545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a href="mailto:kenh@hambrockelectric.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email</a>
+  <a class="go" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17 12 12v3l10-6-8 8v-3z" fill="currentColor"/></svg>Get a quote</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, html=d.documentElement;
+  html.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(id){return d.getElementById(id)}
+
+  /* hero: odometer roll 1927 -> 2027, then let the glow breathe */
+  var odo=$('odo'), lamp=$('lamp');
+  if(reduce){odo.classList.add('roll');}
+  else{
+    setTimeout(function(){odo.classList.add('roll')},1400);
+    setTimeout(function(){lamp.classList.add('breathe')},1800);
+  }
+
+  /* office status, Fort Wayne (Eastern) time, from listed hours Mon-Fri 7-16 */
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());
+    var wd=parts.find(function(p){return p.type==='weekday'}).value, hr=parseInt(parts.find(function(p){return p.type==='hour'}).value,10)%24;
+    var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(wd);
+    var st=$('status'), txt=st.querySelector('span');
+    if(day>=1&&day<=5&&hr>=7&&hr<16){st.classList.add('open');txt.textContent='Office open · until 4 pm';}
+    else{txt.textContent='Office closed · 24/7 line open';}
+    var row=d.querySelector('#hours tr[data-d="'+day+'"]'); if(row) row.classList.add('today');
+  }catch(e){}
+
+  /* reveals */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+  d.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+  /* breaker panel flips on */
+  var panel=$('panel');
+  var pio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){panel.classList.add('live');pio.disconnect();}})},{threshold:.2});
+  pio.observe(panel);
+
+  /* century circuit: current runs with scroll */
+  var nav=$('nav'), mbar=$('mbar'), circuit=$('circuit'), nodesEl=$('nodes'), cur=$('rail-cur'), spark=$('rail-spark');
+  var nodes=[].slice.call(nodesEl.querySelectorAll('.node'));
+  var strip=$('yb-strip'), sub=$('yb-sub'), needle=$('needle');
+  var lastIdx=-2, ticking=false;
+  function frame(){
+    ticking=false;
+    var y=window.scrollY, vh=window.innerHeight;
+    nav.classList.toggle('solid',y>30);
+    mbar.classList.toggle('show',y>vh*.6);
+    var r=nodesEl.getBoundingClientRect();
+    var h=r.height, p=reduce?1:Math.min(1,Math.max(0,(vh*.6-r.top)/h));
+    var run=p*h;
+    cur.style.transform='scaleY('+p.toFixed(4)+')';
+    spark.style.transform='translateY('+run.toFixed(1)+'px)';
+    circuit.classList.toggle('live',p>0&&p<1);
+    var idx=-1;
+    for(var i=0;i<nodes.length;i++){
+      var on=nodes[i].offsetTop+14<=run+1;
+      nodes[i].classList.toggle('on',on);
+      if(on) idx=i;
+    }
+    if(idx!==lastIdx){
+      lastIdx=idx; var k=Math.max(0,idx);
+      strip.style.transform='translateY('+(-k*1.12)+'em)';
+      sub.style.transform='translateY('+(-k*1.6)+'em)';
+    }
+    needle.style.transform='rotate('+(-90+180*p).toFixed(2)+'deg)';
+  }
+  function req(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  frame();
+
+  /* standby: outage test */
+  var scene=$('scene'), rU=$('r-util'), rG=$('r-gen'), rL=$('r-lights'), timers=[];
+  function setR(el,txt,cls){el.className=cls||'';el.lastChild.textContent=txt;}
+  function at(ms,fn){timers.push(setTimeout(fn,ms))}
+  function outage(){
+    timers.forEach(clearTimeout); timers=[];
+    scene.setAttribute('class','scene');
+    setR(rU,'On');setR(rG,'Standby','idle');setR(rL,'On');
+    if(reduce){scene.setAttribute('class','scene gen restore');setR(rG,'Running');return;}
+    at(350,function(){scene.setAttribute('class','scene strike out');setR(rU,'Lost','warn');setR(rL,'Out','warn');setR(rG,'Starting','idle');});
+    at(1900,function(){scene.setAttribute('class','scene out gen');setR(rG,'Running');});
+    at(2700,function(){scene.setAttribute('class','scene gen restore');setR(rL,'Back on');});
+  }
+  var sio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){outage();sio.disconnect();}})},{threshold:.55});
+  sio.observe(scene);
+  $('replay').addEventListener('click',outage);
+
+  /* form: preview only, sends nothing */
+  var form=$('quote-form'), note=$('form-note');
+  form.addEventListener('submit',function(e){e.preventDefault();note.classList.add('show');note.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});});
+})();
+</script>
+</body>
+</html>

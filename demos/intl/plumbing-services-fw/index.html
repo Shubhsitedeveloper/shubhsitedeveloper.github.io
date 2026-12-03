@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plumbing Services Inc | Fort Wayne Plumbers Since 1994</title>
+<meta name="description" content="Plumbing Services Inc, Fort Wayne, Indiana. Water heaters, boiler repair and cleaning, water softening, pipe inspection, fixtures and commercial plumbing since 1994.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c2224">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2224'/%3E%3Cpath d='M20 52V14h13a11 11 0 0 1 0 22H20' fill='none' stroke='%23d47c45' stroke-width='7.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M46 38c-3.5 4-5 6.6-5 8.8a5 5 0 0 0 10 0c0-2.2-1.5-4.8-5-8.8z' fill='%235fd3c4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<style>
+:root{
+  --petrol:#0c2224; --petrol-2:#0f2a2c; --petrol-3:#163a3b; --stage:#0e2628; --line-d:rgba(214,238,232,.13);
+  --cream:#f4eee4; --cream-2:#ebe2d3; --line:#d9cdbb; --ink:#13201f; --muted:#56625f; --muted-d:#9db8b3;
+  --copper:#d47c45; --copper-2:#e5925c; --copper-deep:#9c4f24; --verd:#5fd3c4; --verd-2:#a9efe5;
+  --hot:#e5793f; --heat:#d65a37; --steel:#c9cfcb;
+  --ribbon:40px; --nav:62px; --top:calc(var(--ribbon) + var(--nav)); --gut:16px; --wrap:1240px;
+  --ease:cubic-bezier(.2,.75,.15,1); --ease-io:cubic-bezier(.65,0,.35,1);
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif; --body:"Schibsted Grotesk",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 8px);-webkit-text-size-adjust:100%;background:var(--petrol)}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--petrol);color:#e8f1ee;font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--display);margin:0;font-weight:900;line-height:.9;letter-spacing:.005em;text-transform:uppercase}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:#fff;color:#000;padding:.7rem 1rem;border-radius:8px}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--verd);outline-offset:3px;border-radius:6px}
+.kick{display:inline-flex;align-items:center;gap:.6rem;font:600 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--verd);margin-bottom:1rem}
+.kick::before{content:"";width:18px;height:6px;border-radius:3px;background:currentColor}
+.light .kick{color:var(--copper-deep)}
+.h2{font-size:clamp(2.9rem,12.5vw,6.2rem);font-weight:900}
+.h2 .c{color:var(--copper)}
+.light .h2 .c{color:var(--copper-deep)}
+.lead{font-size:1.06rem;line-height:1.55;color:var(--muted-d);max-width:34rem;margin-top:1rem}
+.light{background:var(--cream);color:var(--ink)}
+.light .lead{color:var(--muted)}
+.pad{padding:84px 0}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:90;background:var(--cream);color:var(--ink);font-size:.7rem;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 12px;border-bottom:1px solid rgba(0,0,0,.08)}
+.ribbon a{color:var(--copper-deep);font-weight:700;text-underline-offset:2px}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:80;height:var(--nav);border-bottom:1px solid transparent;transition:background-color .35s,border-color .35s}
+.nav.solid{background:rgba(12,34,36,.86);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom-color:var(--line-d)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;min-height:44px}
+.mark{width:42px;height:42px;flex:none}
+.brand-t{display:flex;flex-direction:column;line-height:1}
+.brand-t b{font:800 1.2rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase}
+.brand-t small{font:500 .6rem/1 var(--mono);letter-spacing:.16em;color:var(--muted-d);margin-top:5px;text-transform:uppercase;white-space:nowrap}
+@media (max-width:374px){.brand-t b{font-size:1.02rem}.brand-t small{letter-spacing:.08em}.nav .btn{padding:0 .75rem}.mark{width:38px;height:38px}}
+.nav-links{display:none;gap:2rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.93rem;color:#cfe0dc;position:relative;padding:.6rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:.35rem;height:2px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:0 1.45rem;border-radius:12px;border:0;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .25s var(--ease),background-color .2s,box-shadow .25s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-cu{background:var(--copper);color:var(--petrol);box-shadow:0 12px 30px -12px rgba(212,124,69,.85),inset 0 -3px 0 rgba(0,0,0,.14)}
+.btn-cu:hover{background:var(--copper-2);transform:translateY(-2px)}
+.btn-ghost{background:rgba(244,238,228,.06);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(244,238,228,.3)}
+.btn-ghost:hover{background:rgba(244,238,228,.13);transform:translateY(-2px)}
+.light .btn-ghost{color:var(--ink);background:transparent;box-shadow:inset 0 0 0 1.5px rgba(19,32,31,.3)}
+.light .btn-ghost:hover{background:rgba(19,32,31,.05)}
+.nav .btn{min-height:44px;padding:0 .9rem;font-size:.92rem;border-radius:10px}
+.nav .btn .long{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:var(--petrol)}
+.hero-bg{position:absolute;inset:0;z-index:-2;container-type:size;overflow:hidden}
+.hero-media{position:absolute;left:50%;top:50%;width:max(100cqw,66.67cqh);aspect-ratio:2/3;transform:translate(-50%,-50%)}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:heroIn 2.2s var(--ease) both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.14)}to{opacity:1;transform:scale(1)}}
+.flow{position:absolute;top:0;height:97%;width:6.2%;overflow:hidden;border-radius:40px;mix-blend-mode:screen;pointer-events:none}
+.flow.h{left:40.1%}
+.flow.c{left:53.4%}
+.flow i{position:absolute;left:0;right:0;height:26%;top:100%;border-radius:40px;opacity:0;animation:rise 3.6s cubic-bezier(.45,0,.55,1) infinite}
+.flow.h i{background:linear-gradient(to top,rgba(255,140,70,0),rgba(255,150,80,.75) 55%,rgba(255,220,180,.95) 70%,rgba(255,150,80,0))}
+.flow.c i{background:linear-gradient(to top,rgba(95,211,196,0),rgba(95,211,196,.7) 55%,rgba(200,255,248,.95) 70%,rgba(95,211,196,0))}
+.flow i:nth-child(1){animation-delay:1.2s}
+.flow i:nth-child(2){animation-delay:3s}
+.flow.c i:nth-child(1){animation-delay:1.5s}
+.flow.c i:nth-child(2){animation-delay:3.3s}
+@keyframes rise{0%{transform:translateY(0);opacity:0}12%{opacity:1}85%{opacity:.9}100%{transform:translateY(-520%);opacity:0}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  linear-gradient(180deg,rgba(12,34,36,.85) 0%,rgba(12,34,36,.2) 22%,rgba(12,34,36,.1) 36%,rgba(12,34,36,.78) 56%,rgba(12,34,36,.97) 72%,var(--petrol) 100%)}
+.hero-inner{width:100%;padding:calc(var(--top) + 40px) 0 34px}
+.hero .kick{color:var(--verd-2)}
+.h1{font-size:clamp(3.2rem,16.2vw,9.6rem);font-weight:900;line-height:.86;letter-spacing:.004em}
+.h1 .ln{display:block;overflow:hidden;padding-bottom:.04em;margin-bottom:-.04em;white-space:nowrap}
+.h1 .ln>span{display:block;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
+.h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.h1 .cu{color:var(--copper)}
+@keyframes up{to{transform:none}}
+.odo{display:inline-flex;height:.86em;overflow:hidden;vertical-align:top;color:var(--copper)}
+.odo .dg{display:block;height:.86em;overflow:hidden}
+.odo .reel{display:block;transform:translateY(0)}
+.odo .reel b{display:block;height:.86em;line-height:.86em;font-weight:900;text-align:center}
+.hero-lead{margin-top:1.1rem;font-size:1.06rem;line-height:1.5;color:#d3e3df;max-width:31rem}
+.hero-cta{display:grid;grid-template-columns:1fr;gap:10px;margin-top:1.4rem}
+.proof{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;margin:1.2rem 0 0;padding:0;list-style:none;font:500 .74rem/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:#bcd2cd}
+.proof li{display:flex;align-items:center;gap:.45rem}
+.proof .stars{color:var(--copper);letter-spacing:.1em;font-size:.8rem}
+.proof svg{width:15px;height:15px;color:var(--verd)}
+.fu{opacity:0;transform:translateY(16px);animation:fu .9s var(--ease) forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.42s}.d3{animation-delay:.55s}.d4{animation-delay:.7s}
+@keyframes fu{to{opacity:1;transform:none}}
+
+/* nameplate */
+.plate-sec{position:relative}
+.plate-grid{display:grid;gap:34px}
+.plate-photo{display:none}
+.plate{position:relative;border-radius:16px;padding:30px 22px 26px;color:#1d2624;
+  background:linear-gradient(135deg,#e6e9e5 0%,#c3c9c5 38%,#dde1dd 55%,#b8bfbb 100%);
+  box-shadow:0 30px 60px -28px rgba(12,34,36,.55),inset 0 1px 0 rgba(255,255,255,.8),inset 0 -2px 0 rgba(0,0,0,.12)}
+.plate::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.35;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.0) 0 2px,rgba(255,255,255,.35) 2px 3px,rgba(0,0,0,.03) 3px 5px)}
+.plate::after{content:"";position:absolute;inset:9px;border-radius:10px;border:1.5px solid rgba(29,38,36,.28);pointer-events:none}
+.rivet{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,#cfd4d1 30%,#7f8784 75%,#5b6260 100%);box-shadow:0 1px 1px rgba(0,0,0,.35)}
+.rivet.a{top:14px;left:14px}.rivet.b{top:14px;right:14px}.rivet.c{bottom:14px;left:14px}.rivet.d{bottom:14px;right:14px}
+.plate-head{position:relative;text-align:center;padding:4px 10px 14px;border-bottom:1.5px solid rgba(29,38,36,.25)}
+.plate-head b{display:block;font:900 1.85rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase;text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.plate-head small{display:block;margin-top:6px;font:600 .66rem/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#46504d}
+.plate dl{position:relative;margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:0}
+.plate dt,.plate dd{margin:0;padding:9px 0;border-bottom:1px dashed rgba(29,38,36,.22);font:600 .72rem/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.plate dt{color:#55605c;padding-right:14px}
+.plate dd{text-align:right;color:#161e1c}
+.plate dd.big{font:900 1.5rem/1 var(--display);letter-spacing:.04em}
+.plate dl>*:nth-last-child(-n+2){border-bottom:0}
+.plate .st{color:var(--copper-deep)}
+.plate-foot{position:relative;margin-top:12px;text-align:center;font:500 .58rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#5b6461}
+.js .plate[data-p] .rivet{transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.js .plate[data-p] dt,.js .plate[data-p] dd{opacity:0;transform:translateX(-8px);transition:opacity .5s,transform .6s var(--ease)}
+.js .plate[data-p].in .rivet{transform:none}
+.js .plate[data-p].in dt,.js .plate[data-p].in dd{opacity:1;transform:none}
+
+/* follow the water */
+.fw{position:relative;background:var(--stage)}
+.fw-head{padding-top:84px}
+.fw-pin{position:relative}
+.fw-stage{position:relative;margin:26px auto 0;max-width:440px}
+.fw-stage svg{display:block;width:100%;height:auto;overflow:visible}
+.fw-steps{list-style:none;margin:30px 0 0;padding:0 0 84px;display:grid;gap:14px}
+.step{display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:start;padding:16px;border-radius:16px;background:rgba(244,238,228,.04);box-shadow:inset 0 0 0 1px var(--line-d)}
+.step img{width:76px;height:76px;object-fit:cover;border-radius:12px}
+.step .no{display:block;font:600 .68rem/1 var(--mono);letter-spacing:.14em;color:var(--verd);text-transform:uppercase}
+.step h3{font-size:1.75rem;font-weight:800;margin:.35rem 0 .35rem}
+.step p{font-size:.95rem;line-height:1.5;color:#bcd0cc}
+.rail{display:none}
+/* pinned mode */
+.fw.pin .fw-head{display:none}
+.fw.pin .fw-track{height:calc(100svh - var(--top) + 5 * 72svh)}
+.fw.pin .fw-pin{position:sticky;top:var(--top);height:calc(100svh - var(--top));display:flex;flex-direction:column;padding:14px var(--gut) calc(78px + env(safe-area-inset-bottom));overflow:hidden}
+.fw-mini{display:none}
+.fw.pin .fw-mini{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.fw-mini h2{font-size:clamp(2rem,9vw,3.4rem);font-weight:900}
+.fw-mini .ct{font:600 .74rem/1 var(--mono);letter-spacing:.12em;color:var(--muted-d);padding-bottom:4px;white-space:nowrap}
+.fw-mini .ct b{color:var(--verd);font-weight:600}
+.fw.pin .fw-stage{flex:1 1 auto;min-height:0;margin:8px auto 0;width:100%;max-width:none;display:flex;justify-content:center}
+.fw.pin .fw-stage svg{height:100%;width:auto;max-width:100%}
+.fw.pin .fw-steps{position:relative;margin:6px 0 0;padding:0;height:182px;flex:none;display:block}
+.fw.pin .step{position:absolute;left:0;right:0;top:0;opacity:0;transform:translateY(14px);transition:opacity .45s,transform .55s var(--ease);pointer-events:none;align-content:start}
+.fw.pin .step.on{opacity:1;transform:none;pointer-events:auto}
+.fw.pin .rail{display:flex;gap:6px;margin-top:10px;flex:none}
+.rail i{flex:1;height:4px;border-radius:2px;background:rgba(244,238,228,.14);overflow:hidden;position:relative}
+.rail i b{position:absolute;inset:0;background:linear-gradient(90deg,var(--verd),var(--copper));transform:scaleX(0);transform-origin:left}
+/* svg parts */
+.seg,.fit,.app,.cam,.ring{transform-box:view-box}
+.fit{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .45s cubic-bezier(.3,1.7,.5,1)}
+.fit.on{transform:none}
+.app{transform-box:fill-box;transform-origin:50% 100%;opacity:0;transform:translateY(6px) scale(.9);transition:opacity .6s,transform .7s var(--ease)}
+.app.on{opacity:1;transform:none}
+.house{opacity:0;transform:translateY(10px);transition:opacity 1s,transform 1.2s var(--ease)}
+.house.on{opacity:1;transform:none}
+.flame{transform-box:fill-box;transform-origin:50% 100%}
+.app.on .flame{animation:flick .5s ease-in-out infinite alternate}
+@keyframes flick{from{transform:scale(.85,.8);opacity:.75}to{transform:scale(1.05,1.12);opacity:1}}
+.dots circle{opacity:0}
+.dots.run circle{animation:mv var(--t) linear infinite;animation-delay:var(--d)}
+@keyframes mv{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(var(--dx),var(--dy));opacity:0}}
+.cam{opacity:0}
+.cam.run{opacity:1;animation:cam 5s var(--ease-io) infinite alternate}
+@keyframes cam{from{transform:translateX(0)}to{transform:translateX(-112px)}}
+.ring{transform-box:fill-box;transform-origin:center;opacity:0}
+.ring.act{animation:ring 2.2s ease-out infinite}
+@keyframes ring{0%{transform:scale(.55);opacity:.85}100%{transform:scale(1.35);opacity:0}}
+.warm{opacity:0;transition:opacity 1.2s}
+.warm.on{opacity:1}
+.wave{opacity:0}
+.warm.on~.wave,.wave.on{animation:wave 2.4s ease-out infinite}
+@keyframes wave{0%{transform:translateY(4px);opacity:0}30%{opacity:.7}100%{transform:translateY(-12px);opacity:0}}
+.drop{opacity:0}
+.drop.run{animation:drop 1.6s cubic-bezier(.5,0,.9,.5) infinite}
+@keyframes drop{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translateY(12px);opacity:0}}
+.bead{opacity:0;transition:opacity .4s}
+.app.on .bead{opacity:1}
+
+/* homes and businesses */
+.hb-grid{display:grid;gap:18px;margin-top:34px}
+.hb{position:relative;border-radius:18px;overflow:hidden;background:var(--petrol);color:#eef5f3;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.hb-img{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hb-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.hb:hover .hb-img img{transform:scale(1.03)}
+.hb::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,34,36,0) 25%,rgba(12,34,36,.6) 55%,rgba(12,34,36,.96) 100%)}
+.hb-wipe{position:absolute;inset:0;z-index:2;background:var(--copper);transform-origin:right;transform:scaleX(0);pointer-events:none}
+.js .hb[data-w] .hb-wipe{transform:scaleX(1);transform-origin:right}
+.js .hb[data-w].in .hb-wipe{transform:scaleX(0);transition:transform 1.1s var(--ease-io) .1s}
+.js .hb[data-w] .hb-img img{transform:scale(1.12)}
+.js .hb[data-w].in .hb-img img{transform:scale(1);transition:transform 1.6s var(--ease) .2s}
+.js .hb[data-w].in:hover .hb-img img{transform:scale(1.03);transition:transform 1.2s var(--ease)}
+.hb-body{padding:22px 20px 22px}
+.hb-tag{font:600 .68rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--verd-2)}
+.hb h3{font-size:2.4rem;font-weight:900;margin:.45rem 0 .5rem}
+.hb p{font-size:.98rem;line-height:1.5;color:#cfe0dc;max-width:30rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:14px 0 0;padding:0}
+.chips li{font:600 .66rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:.55rem .7rem;border-radius:8px;background:rgba(244,238,228,.1);box-shadow:inset 0 0 0 1px rgba(244,238,228,.18)}
+
+/* statement */
+.stmt{background:var(--copper);color:var(--petrol);overflow:hidden;position:relative}
+.stmt .kick{color:var(--petrol)}
+.big-words{margin:6px 0 0;padding:0;list-style:none}
+.big-words li{position:relative;font:900 clamp(3.3rem,15.5vw,10.5rem)/.88 var(--display);text-transform:uppercase;letter-spacing:.005em;padding:.06em 0 .14em}
+.big-words li span{display:block;opacity:.22;transition:opacity .25s linear}
+.big-words li i{position:absolute;left:0;bottom:.02em;height:6px;width:100%;border-radius:3px;background:var(--petrol);transform:scaleX(0);transform-origin:left}
+.stmt-body{display:grid;gap:22px;margin-top:30px}
+.stmt-body p{font-size:1.12rem;line-height:1.5;font-weight:500;max-width:36rem}
+.stmt-body p b{font-weight:700}
+.seal{display:flex;align-items:center;gap:14px}
+.seal svg{width:92px;height:92px;flex:none}
+.seal span{font:600 .74rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.seal .rot{transform-origin:50% 50%;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* reviews */
+.rev{background:var(--petrol-2)}
+.score{display:flex;align-items:center;gap:18px;margin-top:26px}
+.score b{font:900 5.4rem/.8 var(--display);color:var(--copper)}
+.score .stars{color:var(--copper);font-size:1.25rem;letter-spacing:.12em}
+.score small{display:block;font:500 .74rem/1.45 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted-d);margin-top:4px}
+.score a{color:var(--verd-2);text-underline-offset:3px}
+.cards{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px calc(var(--gut) * -1) 0;padding:4px var(--gut) 10px;scrollbar-width:none;overscroll-behavior-x:contain}
+.cards::-webkit-scrollbar{display:none}
+.card{flex:0 0 84%;scroll-snap-align:center;border-radius:16px;padding:24px 20px 20px;background:rgba(244,238,228,.05);box-shadow:inset 0 0 0 1px var(--line-d);display:flex;flex-direction:column;gap:16px;transition:transform .35s var(--ease),background-color .3s}
+.card:hover{transform:translateY(-2px);background:rgba(244,238,228,.08)}
+.card svg{width:28px;height:28px;color:var(--copper);flex:none}
+.card blockquote{margin:0;font-size:1.02rem;line-height:1.55;color:#e6efec;flex:1}
+.card cite{font:500 .68rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted-d);font-style:normal}
+.card cite b{color:var(--verd-2);font-weight:600}
+.dots-nav{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.dots-nav i{width:8px;height:8px;border-radius:50%;background:rgba(244,238,228,.22);transition:transform .3s,background-color .3s}
+.dots-nav i.on{background:var(--copper);transform:scale(1.35)}
+
+/* contact */
+.ct-grid{display:grid;gap:34px}
+.phone-big{display:inline-block;margin-top:18px;white-space:nowrap;font:900 clamp(2.4rem,11.2vw,4.6rem)/.9 var(--display);color:var(--ink);text-decoration:none;letter-spacing:.01em;position:relative}
+.phone-big::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:5px;border-radius:3px;background:var(--copper);transform:scaleX(.18);transform-origin:left;transition:transform .5s var(--ease)}
+.phone-big:hover::after{transform:scaleX(1)}
+.status{display:inline-flex;align-items:center;gap:.5rem;margin-top:22px;padding:.5rem .8rem;border-radius:999px;font:600 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(19,32,31,.06)}
+.status i{width:9px;height:9px;border-radius:50%;background:#9aa3a0}
+.status.open i{background:#1f9e6a;box-shadow:0 0 0 0 rgba(31,158,106,.5);animation:pulse 2s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 10px rgba(31,158,106,0)}}
+.info{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.info li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.45}
+.info li>span:first-child{font:600 .68rem/1.9 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.info a{color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--copper);text-decoration-thickness:2px;word-break:break-word}
+.info .go{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.hours{display:grid;grid-template-columns:auto auto;gap:2px 16px;justify-content:start}
+.form{background:#fff;border-radius:20px;padding:24px 18px;box-shadow:0 30px 60px -36px rgba(12,34,36,.45),inset 0 0 0 1px rgba(19,32,31,.08)}
+.form h3{font-size:2.1rem;font-weight:900}
+.form .hint{color:var(--muted);font-size:.94rem;margin:.4rem 0 1.2rem}
+.f{display:grid;gap:6px;margin-bottom:14px}
+.f label{font:600 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.f input,.f select,.f textarea{width:100%;min-height:50px;border-radius:10px;border:1.5px solid #d6cdbf;background:#fbf8f3;padding:.7rem .85rem;font-size:16px;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.f textarea{min-height:104px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--copper);box-shadow:0 0 0 4px rgba(212,124,69,.2)}
+.row2{display:grid;gap:0 12px}
+.form .btn{width:100%;margin-top:4px}
+.sent{display:none;margin-top:14px;padding:14px;border-radius:12px;background:#e7f6f2;color:#0f4a3f;font-weight:600;font-size:.95rem;line-height:1.45}
+.sent.show{display:block;animation:fu .5s var(--ease) both}
+
+/* footer */
+footer{background:#081819;color:#b9ccc8;padding:56px 0 calc(110px + env(safe-area-inset-bottom));font-size:.94rem}
+.foot{display:grid;gap:28px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.foot a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.foot a:hover{color:#fff}
+.fine{margin-top:34px;padding-top:22px;border-top:1px solid var(--line-d);font-size:.8rem;line-height:1.6;color:#8eaaa5}
+.fine a{color:var(--verd-2)}
+
+/* mobile action bar */
+.bar-m{position:fixed;left:0;right:0;bottom:0;z-index:85;display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:1px;background:var(--line-d);border-top:2px solid var(--copper);padding-bottom:env(safe-area-inset-bottom);transform:translateY(110%);transition:transform .55s var(--ease)}
+.bar-m.show{transform:none}
+.bar-m a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:60px;text-decoration:none;font-weight:700;font-size:.92rem;color:#fff;background:rgba(12,34,36,.97)}
+.bar-m a.call{background:var(--copper);color:var(--petrol)}
+.bar-m svg{width:19px;height:19px}
+
+/* reveals */
+.js [data-r]{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform 1s var(--ease)}
+.js [data-r].in{opacity:1;transform:none}
+.js [data-r="2"]{transition-delay:.1s}.js [data-r="3"]{transition-delay:.2s}.js [data-r="4"]{transition-delay:.3s}
+.mask{display:block;overflow:hidden;padding-bottom:.04em;margin-bottom:-.04em}
+.mask>span{display:block}
+.js .h2[data-m] .mask>span{transform:translateY(105%);transition:transform 1s var(--ease)}
+.js .h2[data-m] .mask:nth-child(2)>span{transition-delay:.09s}
+.js .h2[data-m] .mask:nth-child(3)>span{transition-delay:.18s}
+.js .h2[data-m].in .mask>span{transform:none}
+
+@media (min-width:600px){
+  .hero-cta{grid-template-columns:auto auto;justify-content:start}
+  .row2{grid-template-columns:1fr 1fr}
+  .card{flex-basis:46%}
+}
+@media (min-width:900px){
+  :root{--gut:40px;--nav:76px;--ribbon:34px}
+  .ribbon{font-size:.8rem}
+  .nav-links{display:flex}
+  .nav .btn .long{display:inline}
+  .nav .btn .short{display:none}
+  .pad{padding:120px 0}
+  .hero{align-items:center}
+  .hero-bg{left:50%;border-left:1px solid var(--line-d)}
+  .hero::before{background:
+    linear-gradient(90deg,var(--petrol) 0%,var(--petrol) 50%,rgba(12,34,36,.35) 62%,rgba(12,34,36,0) 78%),
+    linear-gradient(180deg,rgba(12,34,36,.7) 0%,rgba(12,34,36,0) 20%,rgba(12,34,36,0) 80%,rgba(12,34,36,.6) 100%)}
+  .hero-inner{padding:calc(var(--top) + 30px) 0 60px}
+  .hero-copy{max-width:680px}
+  .h1{font-size:clamp(5rem,7.1vw,7rem)}
+  .hero-lead{font-size:1.15rem}
+  .plate-grid{grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .plate-photo{display:block;margin-top:34px;border-radius:16px;overflow:hidden;aspect-ratio:16/10}
+  .plate-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transition:transform 1.2s var(--ease)}
+  .plate-photo:hover img{transform:scale(1.03)}
+  .plate{padding:40px 38px 34px}
+  .plate-head b{font-size:2.5rem}
+  .plate dt,.plate dd{font-size:.8rem;padding:11px 0}
+  .plate dd.big{font-size:1.9rem}
+  .fw.pin .fw-track{height:calc(100vh - var(--top) + 5 * 75vh)}
+  .fw.pin .fw-pin{padding:30px var(--gut) 34px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr auto;column-gap:56px;align-items:stretch}
+  .fw.pin .fw-mini{grid-column:1;grid-row:1;flex-direction:column;align-items:flex-start;gap:16px}
+  .fw-mini h2{font-size:clamp(3.4rem,5.4vw,5.6rem)}
+  .fw.pin .fw-stage{grid-column:2;grid-row:1 / span 3;margin:0}
+  .fw.pin .fw-steps{grid-column:1;grid-row:2;margin-top:30px}
+  .fw.pin .step{grid-template-columns:1fr;gap:18px;padding:0;background:none;box-shadow:none}
+  .fw.pin .step img{width:100%;height:auto;aspect-ratio:16/9;max-height:min(30vh,240px);border-radius:14px}
+  .fw.pin .step h3{font-size:2.6rem}
+  .fw.pin .step p{font-size:1.05rem;max-width:30rem}
+  .fw.pin .rail{grid-column:1;grid-row:3}
+  .fw-steps{grid-template-columns:1fr 1fr}
+  .hb-grid{grid-template-columns:1fr 1fr;gap:22px}
+  .hb{min-height:620px}
+  .hb-body{padding:34px}
+  .hb h3{font-size:3.4rem}
+  .stmt-body{grid-template-columns:1fr auto;align-items:end;gap:60px}
+  .stmt-body p{font-size:1.3rem}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:44px 0 0;padding:0;gap:18px}
+  .card{padding:30px 28px 26px}
+  .dots-nav{display:none}
+  .ct-grid{grid-template-columns:1.05fr .95fr;gap:80px;align-items:start}
+  .form{padding:34px 30px}
+  .foot{grid-template-columns:1.4fr 1fr 1fr}
+  footer{padding-bottom:56px}
+  .bar-m{display:none}
+}
+@media (min-width:900px) and (max-height:760px){
+  .fw.pin .step img{max-height:18vh}
+}
+@media (max-width:899px) and (max-height:700px){
+  .step img{width:58px;height:58px}
+  .fw.pin .step{grid-template-columns:58px 1fr}
+  .step h3{font-size:1.45rem}
+  .step p{font-size:.88rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .flow{display:none}
+  .h1 .ln>span,.fu{transform:none;opacity:1}
+  .big-words li span{opacity:1}
+  .big-words li i{transform:scaleX(1)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="ribbon" role="note"><span>Concept preview made for Plumbing Services Inc by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Plumbing Services Inc, home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="11" fill="#0c2224" stroke="rgba(244,238,228,.25)"/><path d="M16 39V11h9.5a8.5 8.5 0 0 1 0 17H16" fill="none" stroke="#d47c45" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 30.5c-2.6 3-3.9 5-3.9 6.7a3.9 3.9 0 0 0 7.8 0c0-1.7-1.3-3.7-3.9-6.7z" fill="#5fd3c4"/></svg>
+      <span class="brand-t"><b>Plumbing Services</b><small>Inc &middot; Fort Wayne &middot; 1994</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#water">Services</a></li>
+      <li><a href="#shop">The shop</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-cu" href="tel:+12607472175" aria-label="Call (260) 747-2175"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="short">Call</span><span class="long">(260) 747-2175</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-media">
+      <img src="assets/hero.webp" alt="" width="1200" height="1800" fetchpriority="high">
+      <span class="flow h"><i></i><i></i></span>
+      <span class="flow c"><i></i><i></i></span>
+    </div>
+  </div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="kick fu d1">Fort Wayne, Indiana &middot; Est. 1994</p>
+        <h1 class="h1">
+          <span class="ln"><span>Fort Wayne's</span></span>
+          <span class="ln"><span>plumbers</span></span>
+          <span class="ln"><span>since <span class="sr">1994</span><span class="odo" aria-hidden="true" id="odo" data-year="1994"></span><span class="cu">.</span></span></span>
+        </h1>
+        <p class="hero-lead fu d2">Water heaters, boilers, softeners, pipe inspection and commercial plumbing. Reliability, cleanliness and quality performance, from repairs to remodels.</p>
+        <div class="hero-cta fu d3">
+          <a class="btn btn-cu" href="tel:+12607472175"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (260) 747-2175</a>
+          <a class="btn btn-ghost" href="#contact">Request an estimate</a>
+        </div>
+        <ul class="proof fu d4">
+          <li><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>5.0 &middot; 51 reviews on Birdeye</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Licensed in Allen County</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plate-sec light pad" id="shop">
+  <div class="wrap plate-grid">
+    <div>
+      <p class="kick" data-r>The shop on Smith Road</p>
+      <h2 class="h2" data-m><span class="mask"><span>Thirty-two</span></span><span class="mask"><span>years on</span></span><span class="mask"><span class="c">the job.</span></span></h2>
+      <p class="lead" data-r="2">Plumbing Services Inc has served Fort Wayne and the surrounding area since 1994, with only the best trained journeymen and skilled apprentices on the crew.</p>
+      <div class="plate-photo" data-r="3"><img src="assets/gauge.webp" alt="A red valve handle and a pressure gauge on a plumbing line" width="900" height="1200" loading="lazy"></div>
+    </div>
+    <div class="plate" data-p data-r="2">
+      <span class="rivet a"></span><span class="rivet b"></span><span class="rivet c"></span><span class="rivet d"></span>
+      <div class="plate-head"><b>Plumbing Services Inc</b><small>Fort Wayne, Indiana</small></div>
+      <dl>
+        <dt>Established</dt><dd class="big">1994</dd>
+        <dt>Years in business</dt><dd class="big"><span data-count="32">32</span></dd>
+        <dt>Allen Co. license</dt><dd>Plumbing contractor BD-6016</dd>
+        <dt>License current to</dt><dd>07/28/2027</dd>
+        <dt>Rating</dt><dd><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 &middot; 51 reviews</dd>
+        <dt>Shop</dt><dd>6008 Smith Rd, 46809</dd>
+        <dt>Hours</dt><dd>Mon&ndash;Fri 8:00&ndash;4:30</dd>
+        <dt>Payment</dt><dd>Visa &middot; MC &middot; Amex &middot; Discover &middot; Check &middot; Cash</dd>
+      </dl>
+      <p class="plate-foot">Residential &middot; Commercial &middot; Industrial</p>
+    </div>
+  </div>
+</section>
+
+<section class="fw" id="water" aria-labelledby="fwTitle">
+  <div class="wrap fw-head">
+    <p class="kick" data-r>Your plumbing, start to finish</p>
+    <h2 class="h2" id="fwTitle">Follow <span class="c">the water.</span></h2>
+    <p class="lead">Every service we offer, in the order your water meets it.</p>
+  </div>
+  <div class="fw-track" id="fwTrack">
+    <div class="wrap fw-pin" id="fwPin">
+      <div class="fw-mini" aria-hidden="true">
+        <div><p class="kick" style="margin-bottom:.6rem">Your plumbing, start to finish</p><h2>Follow <span style="color:var(--copper)">the water.</span></h2></div>
+        <span class="ct"><b id="fwNo">01</b> / 05</span>
+      </div>
+      <div class="fw-stage" aria-hidden="true">
+        <svg id="house" viewBox="0 0 360 440" role="presentation"></svg>
+      </div>
+      <ol class="fw-steps" id="fwSteps">
+        <li class="step on">
+          <img src="assets/lines.webp" alt="Exposed water and drain lines inside an opened wall" width="700" height="933" loading="lazy">
+          <div><span class="no">01 &middot; Pipe &amp; pipe inspection</span><h3>In from the street</h3><p>Water comes in through the main and leaves through the sewer line. We inspect the pipe and fix what&rsquo;s wrong in between.</p></div>
+        </li>
+        <li class="step">
+          <img src="assets/tap.webp" alt="Water running from a copper faucet into a basin" width="900" height="600" loading="lazy">
+          <div><span class="no">02 &middot; Water softening &amp; conditioning</span><h3>Softened at the start</h3><p>Softening and conditioning equipment, installed and serviced, to keep scale out of your pipes, heater and fixtures.</p></div>
+        </li>
+        <li class="step">
+          <img src="assets/heater.webp" alt="A wrench on the fittings above a white water heater tank" width="800" height="720" loading="lazy">
+          <div><span class="no">03 &middot; Water heaters</span><h3>Hot water, on tap</h3><p>Water heaters repaired, replaced and installed, so the hot line upstairs runs hot again.</p></div>
+        </li>
+        <li class="step">
+          <img src="assets/boiler.webp" alt="A boiler room with insulated pipes, valves and gauges" width="900" height="598" loading="lazy">
+          <div><span class="no">04 &middot; Boiler repair &amp; cleaning</span><h3>Heat that circulates</h3><p>Boilers repaired and cleaned, so the radiators keep up when a Fort Wayne winter sets in.</p></div>
+        </li>
+        <li class="step">
+          <img src="assets/brass.webp" alt="A brass faucet above a bathtub" width="700" height="1050" loading="lazy">
+          <div><span class="no">05 &middot; Fixtures, parts &amp; supplies</span><h3>Right to the tap</h3><p>Faucets, sinks, toilets and the parts behind them. From repairs to remodels, nobody does it better.</p></div>
+        </li>
+      </ol>
+      <div class="rail" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="light pad" id="work">
+  <div class="wrap">
+    <p class="kick" data-r>Residential &amp; commercial</p>
+    <h2 class="h2" data-m><span class="mask"><span>Homes and</span></span><span class="mask"><span class="c">businesses.</span></span></h2>
+    <p class="lead" data-r="2">Proudly serving Fort Wayne and the surrounding area, with licensed plumbers for repairs, service and remodeling work.</p>
+    <div class="hb-grid">
+      <article class="hb" data-w>
+        <div class="hb-img"><img src="assets/home.webp" alt="A plumber with a toolbox working in a bathroom" width="1400" height="934" loading="lazy" style="object-position:62% 50%"></div>
+        <span class="hb-wipe" aria-hidden="true"></span>
+        <div class="hb-body">
+          <span class="hb-tag">For your home</span>
+          <h3>Residential</h3>
+          <p>From a leak under the sink to a new bathroom: repairs, service and remodeling for Fort Wayne homes.</p>
+          <ul class="chips"><li>Repairs</li><li>Water heaters</li><li>Softeners</li><li>Remodels</li></ul>
+        </div>
+      </article>
+      <article class="hb" data-w>
+        <div class="hb-img"><img src="assets/commercial.webp" alt="A mechanical room with a large boiler tank, valves and insulated pipes" width="1100" height="1466" loading="lazy" style="object-position:50% 62%"></div>
+        <span class="hb-wipe" aria-hidden="true"></span>
+        <div class="hb-body">
+          <span class="hb-tag">For your building</span>
+          <h3>Commercial &amp; industrial</h3>
+          <p>Commercial and industrial plumbing, from boilers and water heaters to pipe inspection and fixtures, by an Allen County licensed plumbing contractor.</p>
+          <ul class="chips"><li>Boilers</li><li>Pipe inspection</li><li>Fixtures &amp; parts</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="stmt pad" id="promise">
+  <div class="wrap">
+    <p class="kick" data-r>What Fort Wayne should expect</p>
+    <ul class="big-words" id="words" aria-label="Reliability. Cleanliness. Quality performance.">
+      <li aria-hidden="true"><span>Reliability.</span><i></i></li>
+      <li aria-hidden="true"><span>Cleanliness.</span><i></i></li>
+      <li aria-hidden="true"><span>Quality performance.</span><i></i></li>
+    </ul>
+    <div class="stmt-body">
+      <p data-r>That's what you should expect from your plumbing professional. It's why we employ only <b>the best trained journeymen and skilled apprentices</b> in the area, retain only highly qualified, licensed plumbers, and <b>guarantee our work</b>.</p>
+      <div class="seal" data-r="2">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="sc" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0"/></defs>
+          <circle cx="50" cy="50" r="48" fill="#0c2224"/>
+          <g class="rot"><text font-family="IBM Plex Mono,monospace" font-size="8.6" font-weight="600" letter-spacing="2.4" fill="#f4eee4"><textPath href="#sc">WE GUARANTEE OUR WORK &#8226; FORT WAYNE &#8226; </textPath></text></g>
+          <path d="M41 66V35h9a8 8 0 0 1 0 16h-9" fill="none" stroke="#d47c45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 54c-2.4 2.8-3.6 4.6-3.6 6.2a3.6 3.6 0 0 0 7.2 0c0-1.6-1.2-3.4-3.6-6.2z" fill="#5fd3c4"/>
+        </svg>
+        <span>Since 1994<br>Fort Wayne, IN</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rev pad" id="reviews">
+  <div class="wrap">
+    <p class="kick" data-r>Customer reviews</p>
+    <h2 class="h2" data-m><span class="mask"><span>Ask the</span></span><span class="mask"><span class="c">neighbors.</span></span></h2>
+    <div class="score" data-r="2">
+      <b>5.0</b>
+      <div><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>Average across 51 reviews collected on <a href="https://reviews.birdeye.com/plumbing-services-inc-768527680" rel="noopener" target="_blank">Birdeye</a></small></div>
+    </div>
+    <div class="cards" id="cards">
+      <figure class="card" data-r style="margin:0">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5.5C4 8 6.4 5.4 10 5l.6 1.8C8.4 7.4 7.3 9 7.2 11H10v7H4Zm10 0v-5.5C14 8 16.4 5.4 20 5l.6 1.8c-2.2.6-3.3 2.2-3.4 4.2H20v7h-6Z"/></svg>
+        <blockquote>Fast, excellent and courteous service. They diagnosed and solved my plumbing problem in about an hour at the quoted price. Plumbing Services Inc will be my first call next time I have a plumbing issue.</blockquote>
+        <cite><b>Customer review</b> &middot; J., via YellowBot</cite>
+      </figure>
+      <figure class="card" data-r="2" style="margin:0">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5.5C4 8 6.4 5.4 10 5l.6 1.8C8.4 7.4 7.3 9 7.2 11H10v7H4Zm10 0v-5.5C14 8 16.4 5.4 20 5l.6 1.8c-2.2.6-3.3 2.2-3.4 4.2H20v7h-6Z"/></svg>
+        <blockquote>They were at my place in 30 mins, out in 20. Fast, easy to work with, showed me what was wrong and explained what happened. The price was right and they were just plain honest people.</blockquote>
+        <cite><b>Customer review</b> &middot; Anonymous, via Superpages</cite>
+      </figure>
+      <figure class="card" data-r="3" style="margin:0">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5.5C4 8 6.4 5.4 10 5l.6 1.8C8.4 7.4 7.3 9 7.2 11H10v7H4Zm10 0v-5.5C14 8 16.4 5.4 20 5l.6 1.8c-2.2.6-3.3 2.2-3.4 4.2H20v7h-6Z"/></svg>
+        <blockquote>Excellent! Quality work, timely service, and friendly. A true life saver. The plumber understood the issues, explained the source and potential solutions. He explained the work once it was completed.</blockquote>
+        <cite><b>Customer review</b> &middot; A., via YellowBot</cite>
+      </figure>
+      <figure class="card" data-r style="margin:0">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5.5C4 8 6.4 5.4 10 5l.6 1.8C8.4 7.4 7.3 9 7.2 11H10v7H4Zm10 0v-5.5C14 8 16.4 5.4 20 5l.6 1.8c-2.2.6-3.3 2.2-3.4 4.2H20v7h-6Z"/></svg>
+        <blockquote>Your tech was outstanding. He was friendly but professional. He gave us advice regarding our system and how we could make improvements. Expedient and timely service.</blockquote>
+        <cite><b>Customer review</b> &middot; C., via YellowBot</cite>
+      </figure>
+      <figure class="card" data-r="2" style="margin:0">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5.5C4 8 6.4 5.4 10 5l.6 1.8C8.4 7.4 7.3 9 7.2 11H10v7H4Zm10 0v-5.5C14 8 16.4 5.4 20 5l.6 1.8c-2.2.6-3.3 2.2-3.4 4.2H20v7h-6Z"/></svg>
+        <blockquote>I called Plumbing Services Inc for a leak under the sink. He came out and fixed it in no time. 100% professional!! Extremely clean!!!</blockquote>
+        <cite><b>Customer review</b> &middot; Anonymous, via Superpages</cite>
+      </figure>
+      <figure class="card" data-r="3" style="margin:0">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5.5C4 8 6.4 5.4 10 5l.6 1.8C8.4 7.4 7.3 9 7.2 11H10v7H4Zm10 0v-5.5C14 8 16.4 5.4 20 5l.6 1.8c-2.2.6-3.3 2.2-3.4 4.2H20v7h-6Z"/></svg>
+        <blockquote>I have called Plumbing Services Inc on numerous occasions for multiple plumbing repairs in my condo. Everytime they arrived, they were on time-explained the repair-provided an estimate prior to beginning work and completed the repair without issue.</blockquote>
+        <cite><b>Customer review</b> &middot; S., via YellowBot</cite>
+      </figure>
+    </div>
+    <div class="dots-nav" id="cardDots" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="light pad" id="contact">
+  <div class="wrap ct-grid">
+    <div>
+      <p class="kick" data-r>Contact</p>
+      <h2 class="h2" data-m><span class="mask"><span>Call</span></span><span class="mask"><span class="c">the shop.</span></span></h2>
+      <a class="phone-big" href="tel:+12607472175" data-r="2">(260) 747-2175</a>
+      <div><span class="status" id="status"><i></i><span id="statusT">Mon&ndash;Fri, 8:00 am &ndash; 4:30 pm</span></span></div>
+      <ul class="info" data-r="3">
+        <li><span>Shop</span><span>6008 Smith Rd<br>Fort Wayne, IN 46809<br><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=6008+Smith+Rd+Fort+Wayne+IN+46809" target="_blank" rel="noopener">Get directions &rarr;</a></span></li>
+        <li><span>Hours</span><span class="hours"><span>Mon&ndash;Fri</span><span>8:00 am &ndash; 4:30 pm</span><span>Sat&ndash;Sun</span><span>Closed</span></span></li>
+        <li><span>Email</span><span><a href="mailto:plumbing.services.inc@frontier.com">plumbing.services.inc@frontier.com</a></span></li>
+        <li><span>Fax</span><span>(260) 747-5578</span></li>
+        <li><span>Payment</span><span>Visa, MasterCard, Amex, Discover, check or cash</span></li>
+      </ul>
+    </div>
+    <form class="form" id="est" data-r="2" novalidate>
+      <h3>Request an estimate</h3>
+      <p class="hint">Tell us what's going on and we'll get back to you during shop hours.</p>
+      <div class="row2">
+        <div class="f"><label for="nm">Name</label><input id="nm" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="ph">Phone</label><input id="ph" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="f"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email"></div>
+      <div class="f"><label for="sv">What do you need?</label>
+        <select id="sv" name="service">
+          <option>Water heater</option>
+          <option>Boiler repair or cleaning</option>
+          <option>Water softener or conditioning</option>
+          <option>Pipe inspection or repair</option>
+          <option>Fixtures, faucets or toilets</option>
+          <option>Remodel</option>
+          <option>Commercial or industrial job</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="f"><label for="ms">Details</label><textarea id="ms" name="details" placeholder="e.g. no hot water since this morning, 40-gallon tank in the basement"></textarea></div>
+      <button class="btn btn-cu" type="submit">Send my request</button>
+      <p class="sent" id="sent" role="status">This is a preview. On the live site this goes straight to your inbox.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Back to top">
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="11" fill="#0c2224" stroke="rgba(244,238,228,.25)"/><path d="M16 39V11h9.5a8.5 8.5 0 0 1 0 17H16" fill="none" stroke="#d47c45" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 30.5c-2.6 3-3.9 5-3.9 6.7a3.9 3.9 0 0 0 7.8 0c0-1.7-1.3-3.7-3.9-6.7z" fill="#5fd3c4"/></svg>
+          <span class="brand-t"><b>Plumbing Services</b><small>Inc &middot; Fort Wayne &middot; 1994</small></span>
+        </a>
+        <p style="margin-top:14px;max-width:24rem">Residential, commercial and industrial plumbing for Fort Wayne and the surrounding area since 1994. Allen County plumbing contractor license BD-6016.</p>
+      </div>
+      <ul>
+        <li><a href="tel:+12607472175">(260) 747-2175</a></li>
+        <li><a href="mailto:plumbing.services.inc@frontier.com">plumbing.services.inc@frontier.com</a></li>
+        <li>6008 Smith Rd, Fort Wayne, IN 46809</li>
+      </ul>
+      <ul>
+        <li><a href="#water">Services</a></li>
+        <li><a href="#shop">The shop</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <p class="fine">Concept preview made for Plumbing Services Inc by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website. Photos: Unsplash. Rating and review quotes as published on Birdeye; license details from Allen County public records.</p>
+  </div>
+</footer>
+
+<nav class="bar-m" id="barM" aria-label="Quick contact">
+  <a class="call" href="tel:+12607472175"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call now</a>
+  <a href="mailto:plumbing.services.inc@frontier.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l1 3h3v15H5V6h3z"/><path d="M9 12h6M9 16h4"/></svg>Estimate</a>
+</nav>
+
+<script>
+(function(){
+  var doc=document.documentElement; doc.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav=document.getElementById('nav'), bar=document.getElementById('barM'), hero=document.getElementById('top');
+
+  /* odometer: digits roll like a water meter register */
+  var odo=document.getElementById('odo'), yr=odo.getAttribute('data-year');
+  yr.split('').forEach(function(ch,i){
+    var d=+ch, dg=document.createElement('span'); dg.className='dg';
+    var reel=document.createElement('span'); reel.className='reel';
+    var n=10+d+1; for(var k=0;k<n;k++){var b=document.createElement('b'); b.textContent=k%10; reel.appendChild(b);}
+    dg.appendChild(reel); odo.appendChild(dg);
+    var end='translateY(-'+((n-1)/n*100)+'%)';
+    if(reduce){reel.style.transform=end;return;}
+    reel.animate([{transform:'translateY(0)'},{transform:end}],{duration:1500+i*380,delay:380,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'});
+  });
+  function sizeOdo(){
+    [].forEach.call(odo.children,function(dg){
+      var reel=dg.firstChild, last=reel.lastChild, rg=document.createRange();
+      reel.style.width='';reel.style.marginLeft='';dg.style.width='';
+      rg.selectNodeContents(last); var w=rg.getBoundingClientRect().width, rw=reel.getBoundingClientRect().width;
+      if(w>0&&rw>0){dg.style.width=w+'px';reel.style.width=rw+'px';reel.style.marginLeft=((w-rw)/2)+'px';}
+    });
+  }
+  sizeOdo(); if(document.fonts&&document.fonts.ready)document.fonts.ready.then(sizeOdo); window.addEventListener('resize',sizeOdo);
+
+  /* reveals */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.hasAttribute('data-p'))countUp(e.target);}})},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('[data-r],[data-m],[data-w],[data-p]').forEach(function(el){ if(reduce){el.classList.add('in');} else io.observe(el); });
+
+  function countUp(root){
+    var el=root.querySelector('[data-count]'); if(!el||reduce)return;
+    var to=+el.getAttribute('data-count'), t0=null;
+    function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f);}
+    requestAnimationFrame(f);
+  }
+  /* stagger plate rows */
+  document.querySelectorAll('.plate dt,.plate dd').forEach(function(el,i){el.style.transitionDelay=(.25+Math.floor(i/2)*.07)+'s';});
+  document.querySelectorAll('.plate .rivet').forEach(function(el,i){el.style.transitionDelay=(.15+i*.09)+'s';});
+
+  /* ---------- Follow the water: the house plumbs itself ---------- */
+  var NS='http://www.w3.org/2000/svg', svg=document.getElementById('house');
+  function el(tag,attrs,parent){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+  var COL={hard:'#86a2a6',soft:'#5fd3c4',hot:'#e5793f',heat:'#d65a37',ret:'#a9543a',drain:'#7c8786'};
+  var defs=el('defs',{},svg);
+  var pat=el('pattern',{id:'earth',width:'8',height:'8',patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'},defs);
+  el('rect',{width:'8',height:'8',fill:'#0b2022'},pat); el('line',{x1:'0',y1:'0',x2:'0',y2:'8',stroke:'rgba(214,238,232,.06)','stroke-width':'2'},pat);
+  var gl=el('radialGradient',{id:'glow'},defs); el('stop',{offset:'0','stop-color':'rgba(229,121,63,.55)'},gl); el('stop',{offset:'1','stop-color':'rgba(229,121,63,0)'},gl);
+
+  /* house shell */
+  var H=el('g',{'class':'house'},svg), ln='rgba(214,238,232,.28)';
+  el('rect',{x:0,y:290,width:360,height:150,fill:'url(#earth)'},H);
+  el('rect',{x:44,y:291,width:272,height:121,fill:'#112e30'},H);
+  el('rect',{x:40,y:100,width:280,height:190,fill:'#10292b'},H);
+  el('path',{d:'M24 100 L180 26 L336 100 Z',fill:'#132f31',stroke:ln,'stroke-width':1.5,'stroke-linejoin':'round'},H);
+  el('rect',{x:256,y:44,width:16,height:30,fill:'#132f31',stroke:ln,'stroke-width':1.5},H);
+  el('path',{d:'M40 100V290M320 100V290M40 178H320M150 100V178M0 290H360',stroke:ln,'stroke-width':1.5,fill:'none'},H);
+  el('path',{d:'M42 290V414M318 290V414M40 413H320',stroke:'rgba(214,238,232,.2)','stroke-width':4,fill:'none'},H);
+  el('rect',{x:64,y:112,width:36,height:28,rx:2,fill:'rgba(169,239,229,.07)',stroke:ln},H);
+  el('rect',{x:64,y:198,width:36,height:40,rx:2,fill:'rgba(169,239,229,.07)',stroke:ln},H);
+  el('rect',{x:292,y:228,width:20,height:62,rx:1,fill:'none',stroke:ln},H);
+  el('path',{d:'M300 64 q-6 -8 0 -16 q6 -8 0 -16',stroke:'rgba(214,238,232,.18)','stroke-width':2,fill:'none','class':'smoke'},H);
+  el('path',{d:'M332 290v-8M338 290v-5M346 290v-9M354 290v-6M6 290v-7M14 290v-4M22 290v-8',stroke:'rgba(95,211,196,.35)','stroke-width':1.4},H);
+
+  /* layers */
+  var Ldrain=el('g',{},svg), Lpipe=el('g',{},svg), Lapp=el('g',{},svg), Lfit=el('g',{},svg), Ldot=el('g',{},svg), Lfx=el('g',{},svg);
+
+  /* segments: step, x1,y1,x2,y2, kind, opts */
+  var S=[
+    [0,360,330,276,330,'hard',{f:1}],
+    [0,360,424,222,424,'drain',{f:1}],
+    [0,222,424,222,404,'drain',{}],
+    [1,260,318,260,306,'soft',{}],
+    [1,260,306,176,306,'soft',{s:1,f:1}],
+    [1,176,306,176,318,'soft',{}],
+    [1,246,306,246,128,'soft',{s:1,f:1}],
+    [2,196,318,196,128,'hot',{f:1}],
+    [3,106,340,106,162,'heat',{f:1}],
+    [3,106,162,100,162,'heat',{}],
+    [3,106,276,100,276,'heat',{s:1}],
+    [3,58,162,52,162,'ret',{}],
+    [3,52,162,52,372,'ret',{s:1,f:1}],
+    [3,58,276,52,276,'ret',{}],
+    [3,52,372,60,372,'ret',{}],
+    [4,196,128,213,128,'hot',{}],
+    [4,246,128,231,128,'soft',{}],
+    [4,196,244,213,244,'hot',{s:1}],
+    [4,246,244,231,244,'soft',{s:1}],
+    [4,246,152,276,152,'soft',{s:1}],
+    [4,222,178,222,404,'drain',{}]
+  ];
+  var steps=[[],[],[],[],[]];
+  S.forEach(function(s){
+    var st=s[0],x1=s[1],y1=s[2],x2=s[3],y2=s[4],k=s[5],o=s[6],horiz=y1===y2,len=Math.abs(x2-x1)+Math.abs(y2-y1);
+    var w=k==='drain'?7:5.5, layer=k==='drain'?Ldrain:Lpipe;
+    var g=el('g',{'class':'seg'},layer);
+    g.style.transformOrigin=x1+'px '+y1+'px';
+    el('line',{x1:x1,y1:y1,x2:x2,y2:y2,stroke:'#0e2628','stroke-width':w+5},g);
+    el('line',{x1:x1,y1:y1,x2:x2,y2:y2,stroke:COL[k],'stroke-width':w},g);
+    var hx=horiz?0:-1.3, hy=horiz?-1.3:0;
+    el('line',{x1:x1+hx,y1:y1+hy,x2:x2+hx,y2:y2+hy,stroke:'rgba(255,255,255,.32)','stroke-width':1.1},g);
+    var item={g:g,horiz:horiz,len:len,fits:[],step:st};
+    function fit(x,y){var c=el('circle',{cx:x,cy:y,r:w*.72,fill:COL[k],stroke:'rgba(255,255,255,.4)','stroke-width':1,'class':'fit'},Lfit);return c;}
+    if(o.s)item.sfit=fit(x1,y1);
+    if(o.f)item.efit=fit(x2,y2);
+    if(len>60){
+      var dg=el('g',{'class':'dots','data-step':st},Ldot);
+      for(var j=0;j<2;j++){
+        var c=el('circle',{cx:x1,cy:y1,r:k==='drain'?2:1.7,fill:k==='hard'?'#d7e2dc':(k==='drain'?'#b6c0bf':'#fff')},dg);
+        var t=(len/48).toFixed(2);
+        c.style.setProperty('--dx',(x2-x1)+'px');c.style.setProperty('--dy',(y2-y1)+'px');
+        c.style.setProperty('--t',t+'s');c.style.setProperty('--d',(-j*t/2)+'s');
+      }
+      item.dots=dg;
+    }
+    steps[st].push(item);
+  });
+  steps.forEach(function(list){var tot=0;list.forEach(function(it){it.a=tot;tot+=it.len;});list.forEach(function(it){it.a/=tot;it.b=it.a+it.len/tot;});});
+
+  /* appliances */
+  var A=[];
+  function app(step){var g=el('g',{'class':'app'},Lapp);A.push([step,g]);return g;}
+  // 0 meter + curb stop
+  var m=app(0);
+  el('circle',{cx:304,cy:330,r:8,fill:'#0e2628',stroke:'#c9cfcb','stroke-width':1.6},m);
+  el('path',{d:'M304 330l4 -4',stroke:'#5fd3c4','stroke-width':1.6,'stroke-linecap':'round'},m);
+  el('path',{d:'M340 292V322',stroke:'rgba(214,238,232,.35)','stroke-width':2,'stroke-dasharray':'3 3'},m);
+  el('rect',{x:335,y:322,width:10,height:8,rx:1.5,fill:'#c9cfcb'},m);
+  // 1 softener + brine
+  var sf=app(1);
+  el('rect',{x:246,y:318,width:28,height:88,rx:12,fill:'#173d3e',stroke:'#5fd3c4','stroke-width':1.6},sf);
+  el('rect',{x:251,y:310,width:18,height:9,rx:2,fill:'#c9cfcb'},sf);
+  for(var r=0;r<14;r++){el('circle',{cx:252+(r%4)*5.5,cy:372+Math.floor(r/4)*7.5,r:1.9,fill:'rgba(169,239,229,.65)','class':'bead'},sf);}
+  el('rect',{x:278,y:352,width:18,height:54,rx:3,fill:'#173d3e',stroke:'rgba(214,238,232,.4)','stroke-width':1.4},sf);
+  el('path',{d:'M281 378h12',stroke:'rgba(214,238,232,.25)','stroke-width':1},sf);
+  // 2 water heater
+  var wh=app(2);
+  el('rect',{x:166,y:318,width:40,height:88,rx:9,fill:'#1a3e3f',stroke:'#e5793f','stroke-width':1.6},wh);
+  el('path',{d:'M172 336h28M172 340h28',stroke:'rgba(229,121,63,.35)','stroke-width':1},wh);
+  el('rect',{x:178,y:386,width:16,height:12,rx:2,fill:'#0b1f20'},wh);
+  el('path',{d:'M186 396c-4-3-3-7 0-10c3 3 4 7 0 10z',fill:'#ffb15c','class':'flame'},wh);
+  el('circle',{cx:186,cy:350,r:22,fill:'url(#glow)',opacity:.6},wh);
+  // 3 boiler + radiators
+  var bo=app(3);
+  el('rect',{x:60,y:338,width:52,height:68,rx:5,fill:'#1a3e3f',stroke:'#d65a37','stroke-width':1.6},bo);
+  el('rect',{x:72,y:380,width:28,height:16,rx:2,fill:'#0b1f20'},bo);
+  el('path',{d:'M80 394c-3-3-2-6 0-9c2 3 3 6 0 9zM86 394c-4-4-3-8 0-12c3 4 4 8 0 12zM92 394c-3-3-2-6 0-9c2 3 3 6 0 9z',fill:'#ffb15c','class':'flame'},bo);
+  el('circle',{cx:98,cy:352,r:6,fill:'#0e2628',stroke:'#c9cfcb','stroke-width':1.3},bo);
+  el('path',{d:'M98 352l3-3',stroke:'#e5793f','stroke-width':1.4,'stroke-linecap':'round'},bo);
+  [[150],[264]].forEach(function(p){
+    var y=p[0], rg=el('g',{},bo);
+    el('rect',{x:58,y:y,width:42,height:22,rx:3,fill:'#173d3e',stroke:'rgba(214,238,232,.45)','stroke-width':1.3},rg);
+    for(var i=0;i<6;i++)el('line',{x1:64+i*6.4,y1:y+4,x2:64+i*6.4,y2:y+18,stroke:'rgba(214,238,232,.35)','stroke-width':1.6},rg);
+    var w=el('rect',{x:58,y:y,width:42,height:22,rx:3,fill:'rgba(229,121,63,.45)','class':'warm'},rg);
+    for(var j=0;j<3;j++){var wv=el('path',{d:'M'+(66+j*13)+' '+(y-3)+'q-3 -4 0 -8q3 -4 0 -8',stroke:'rgba(255,177,92,.7)','stroke-width':1.4,fill:'none','class':'wave'},rg);wv.style.animationDelay=(j*.5)+'s';}
+  });
+  // 4 fixtures
+  var fx=app(4);
+  // bath sink (pedestal)
+  el('rect',{x:216,y:146,width:12,height:32,rx:2,fill:'#d9dedb'},fx);
+  el('path',{d:'M203 138h38a2 2 0 0 1 2 2c0 5-4 8-9 8h-24c-5 0-9-3-9-8a2 2 0 0 1 2-2z',fill:'#eef1ef'},fx);
+  el('rect',{x:213,y:124,width:18,height:8,rx:2,fill:'#c9cfcb'},fx);
+  el('path',{d:'M222 124v-4h6',stroke:'#c9cfcb','stroke-width':2.4,fill:'none','stroke-linecap':'round'},fx);
+  // toilet
+  el('rect',{x:276,y:134,width:16,height:24,rx:2,fill:'#eef1ef'},fx);
+  el('path',{d:'M258 158h34v4c0 6-6 9-12 9h-12c-6 0-10-5-10-10z',fill:'#e3e7e5'},fx);
+  el('rect',{x:268,y:170,width:14,height:8,fill:'#d9dedb'},fx);
+  // kitchen counter + sink + faucet
+  el('rect',{x:184,y:262,width:96,height:28,rx:2,fill:'#173d3e',stroke:'rgba(214,238,232,.4)','stroke-width':1.2},fx);
+  el('path',{d:'M206 262v28M258 262v28',stroke:'rgba(214,238,232,.22)'},fx);
+  el('rect',{x:180,y:256,width:104,height:7,rx:2,fill:'#c9cfcb'},fx);
+  el('rect',{x:206,y:257,width:32,height:5,rx:1,fill:'#7c8786'},fx);
+  el('rect',{x:213,y:240,width:18,height:8,rx:2,fill:'#c9cfcb'},fx);
+  el('path',{d:'M222 240v-10a5 5 0 0 1 10 0v8',stroke:'#c9cfcb','stroke-width':2.6,fill:'none','stroke-linecap':'round'},fx);
+  var drop=el('circle',{cx:232,cy:241,r:1.9,fill:'#5fd3c4','class':'drop'},Lfx);
+  var drop2=el('circle',{cx:228,cy:121,r:1.6,fill:'#5fd3c4','class':'drop'},Lfx); drop2.style.animationDelay='.8s';
+  // camera crawler on the sewer line
+  var cam=el('g',{'class':'cam'},Lfx);
+  el('rect',{x:344,y:419,width:13,height:10,rx:3,fill:'#c9cfcb'},cam);
+  el('circle',{cx:344,cy:424,r:3.4,fill:'#5fd3c4'},cam);
+  el('path',{d:'M357 424h6',stroke:'#5fd3c4','stroke-width':1.4},cam);
+  // focus rings
+  var RINGS=[[304,330,26],[260,360,40],[186,360,40],[86,372,42],[222,246,30]].map(function(p){return el('circle',{cx:p[0],cy:p[1],r:p[2],fill:'none',stroke:'#5fd3c4','stroke-width':1.4,'class':'ring'},Lfx);});
+  var warms=svg.querySelectorAll('.warm'), waves=svg.querySelectorAll('.wave'), house=svg.querySelector('.house');
+
+  var sec=document.getElementById('water'), track=document.getElementById('fwTrack'), pin=document.getElementById('fwPin');
+  var stepEls=document.querySelectorAll('#fwSteps .step'), railB=document.querySelectorAll('.rail b'), fwNo=document.getElementById('fwNo');
+  var active=-1;
+
+  function paint(local){ // local[s] in 0..1 for each step
+    for(var s=0;s<5;s++){
+      var L=local[s];
+      steps[s].forEach(function(it){
+        var p=Math.max(0,Math.min(1,(L-it.a)/(it.b-it.a)));
+        it.g.style.transform=it.horiz?'scale('+p+',1)':'scale(1,'+p+')';
+        if(it.sfit)it.sfit.classList.toggle('on',p>0);
+        if(it.efit)it.efit.classList.toggle('on',p>=1);
+        if(it.dots)it.dots.classList.toggle('run',L>=1);
+      });
+      A.forEach(function(a){if(a[0]===s)a[1].classList.toggle('on',L>0.02);});
+    }
+    var heat=local[3]>=1; warms.forEach(function(w){w.classList.toggle('on',heat);}); waves.forEach(function(w){w.classList.toggle('on',heat);});
+    cam.classList.toggle('run',local[0]>=1);
+    drop.classList.toggle('run',local[4]>=1); drop2.classList.toggle('run',local[4]>=1);
+  }
+  function setActive(i){
+    if(i===active)return; active=i;
+    stepEls.forEach(function(e,k){e.classList.toggle('on',k===i);});
+    RINGS.forEach(function(r,k){r.classList.toggle('act',k===i);});
+    fwNo.textContent='0'+(i+1);
+  }
+
+  var pinned=!reduce, stepsBox=document.getElementById('fwSteps');
+  function sizeSteps(){if(!pinned)return;var mx=0;stepEls.forEach(function(e){mx=Math.max(mx,e.offsetHeight);});stepsBox.style.height=mx+'px';}
+  if(pinned){sec.classList.add('pin');sizeSteps();}
+  else{house.classList.add('on');paint([1,1,1,1,1]);}
+
+  function topPx(){return parseFloat(getComputedStyle(pin).top)||0;}
+  var tp=0;
+  function update(){
+    var y=window.scrollY||window.pageYOffset, vh=window.innerHeight;
+    nav.classList.toggle('solid',y>30);
+    bar.classList.toggle('show',y>hero.offsetHeight*.55);
+    if(pinned){
+      var r=track.getBoundingClientRect(), span=track.offsetHeight-pin.offsetHeight, lead=vh*.35;
+      var p=Math.max(0,Math.min(1,(tp+lead-r.top)/(span+lead)));
+      if(r.top<vh*.9)house.classList.add('on');
+      var g=p*5.5, local=[];
+      for(var s=0;s<5;s++)local.push(Math.max(0,Math.min(1,(g-s-.15)/.8)));
+      paint(local);
+      setActive(Math.min(4,Math.max(0,Math.floor(g-.15))));
+      railB.forEach(function(b,k){b.style.transform='scaleX('+local[k]+')';});
+    }
+    words();
+  }
+
+  /* statement: words light up as you scroll */
+  var wSec=document.getElementById('promise'), wl=document.querySelectorAll('#words li');
+  function words(){
+    if(reduce)return;
+    var r=wSec.getBoundingClientRect(), vh=window.innerHeight;
+    var p=Math.max(0,Math.min(1,(vh*.85-r.top)/(vh*.85)));
+    wl.forEach(function(li,i){
+      var k=Math.max(0,Math.min(1,(p*3.4-i*.9)/1));
+      li.firstChild.style.opacity=(.22+.78*k).toFixed(3);
+      li.lastChild.style.transform='scaleX('+k.toFixed(3)+')';
+    });
+  }
+
+  var ticking=false;
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;update();});}}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',function(){sizeSteps();tp=topPx();onScroll();});
+  tp=topPx(); update();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){sizeSteps();tp=topPx();update();});
+
+  /* review dots (mobile) */
+  var cards=document.getElementById('cards'), cd=document.getElementById('cardDots'), cl=cards.children;
+  for(var i=0;i<cl.length;i++)cd.appendChild(document.createElement('i'));
+  function cdot(){var w=cl[0].getBoundingClientRect().width+12, k=Math.round(cards.scrollLeft/w);[].forEach.call(cd.children,function(d,j){d.classList.toggle('on',j===k);});}
+  cards.addEventListener('scroll',function(){requestAnimationFrame(cdot);},{passive:true}); cdot();
+
+  /* open / closed, Fort Wayne time */
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var o={};parts.forEach(function(p){o[p.type]=p.value;});
+    var mins=(+o.hour%24)*60+(+o.minute), wd=o.weekday, weekday=['Mon','Tue','Wed','Thu','Fri'].indexOf(wd)>-1;
+    var st=document.getElementById('status'), stT=document.getElementById('statusT');
+    if(weekday&&mins>=480&&mins<990){st.classList.add('open');stT.textContent='Open now · until 4:30 pm';}
+    else{
+      var next=(weekday&&mins<480)?'today':((wd==='Fri'||wd==='Sat'||wd==='Sun')?'Monday':'tomorrow');
+      stT.textContent='Closed now · opens '+next+' at 8:00 am';
+    }
+  }catch(e){}
+
+  /* estimate form: preview only, nothing is sent */
+  var form=document.getElementById('est'), sent=document.getElementById('sent');
+  form.addEventListener('submit',function(e){e.preventDefault();sent.classList.add('show');sent.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1152 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Met-Pak Specialties | Custom Packaging in Fort Wayne, IN</title>
+<meta name="description" content="Met-Pak Specialties: corrugated and plastic packaging, set-up boxes, partitions, crates and pallets for export and domestic shipping. A committed J.I.T. supplier in Fort Wayne, Indiana since 1996.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#c89f6c">
+<meta property="og:title" content="Met-Pak Specialties | Packaging built to your spec">
+<meta property="og:description" content="Corrugated, plastic corrugated, set-up boxes, partitions, crates and pallets. Run, warehoused and delivered just in time from Fort Wayne.">
+<meta property="og:image" content="assets/setup-boxes.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23c89f6c'/%3E%3Cpath d='M32 12 52 22v22L32 54 12 44V22z' fill='none' stroke='%2315120e' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M12 22l20 10 20-10M32 32v22' fill='none' stroke='%2315120e' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M22 17l20 10' stroke='%231f5aa6' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@800;900&family=IBM+Plex+Mono:wght@500;600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kraft:#c89f6c; --kraft-lt:#d9b688; --kraft-dk:#9c7144; --kraft-ink:#3d2c1a;
+  --liner:#f2ebe0; --liner-2:#e8dece; --label:#fcf9f3; --line:#d8ccb8;
+  --ink:#15120e; --ink-2:#1d1914; --ink-3:#2b251e; --on-ink:#f4ede1; --on-ink-mute:#b6aa97;
+  --blue:#1f5aa6; --blue-dk:#174780; --blue-lt:#6aa6f2;
+  --ribbon:44px; --nav:62px; --gut:16px; --wrap:1240px;
+  --ease:cubic-bezier(.2,.8,.16,1); --ease-io:cubic-bezier(.65,0,.25,1); --pop:cubic-bezier(.3,1.6,.5,1);
+  --stencil:"Big Shoulders Stencil Display",Impact,"Arial Narrow",sans-serif;
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 8px);-webkit-text-size-adjust:100%;background:var(--ink)}
+body{margin:0;background:var(--liner);color:var(--ink);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+@supports (overflow:clip){body{overflow-x:clip}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-weight:900}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+figure{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-90px;z-index:300;background:var(--blue);color:#fff;padding:.75rem 1rem;border-radius:6px;font-weight:700;text-decoration:none}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.dark :focus-visible,.jit :focus-visible,.foot :focus-visible{outline-color:var(--blue-lt)}
+
+/* shared type */
+h2{font-family:var(--stencil);font-weight:900;font-size:clamp(2.7rem,10.5vw,5.4rem);line-height:.9;letter-spacing:.005em;text-transform:uppercase}
+h3{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1.02;text-transform:uppercase;letter-spacing:.01em}
+.kicker{font:600 .74rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:.7rem;margin-bottom:1.1rem;color:var(--blue)}
+.kicker::before{content:"";width:22px;height:10px;flex:none;background:linear-gradient(90deg,currentColor 0 6px,transparent 6px 8px,currentColor 8px 14px,transparent 14px 16px,currentColor 16px)}
+.dark .kicker,.jit .kicker,.promise .kicker{color:var(--blue-lt)}
+.lead{font-size:1.07rem;line-height:1.6;color:#4b3d2e;max-width:36rem}
+.dark .lead,.jit .lead{color:var(--on-ink-mute)}
+
+/* buttons */
+.btn{--bh:54px;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:var(--bh);padding:0 1.35rem;border-radius:6px;border:0;cursor:pointer;text-decoration:none;white-space:nowrap;
+  font:800 1.12rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase;transition:transform .18s var(--ease),background-color .2s,box-shadow .2s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn-ink{background:var(--ink);color:var(--kraft-lt);box-shadow:0 10px 24px -14px rgba(0,0,0,.7)}
+.btn-ink:hover{background:#000;color:#fff}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 12px 28px -14px rgba(31,90,166,.9)}
+.btn-blue:hover{background:#2468bf}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--kraft-lt)}
+.btn-kraft{background:var(--kraft);color:var(--ink)}
+.btn-kraft:hover{background:var(--kraft-lt)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--on-ink);box-shadow:inset 0 0 0 2px rgba(244,237,225,.35)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 2px var(--kraft)}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:120;background:var(--ink);color:#e6dccb;font-size:.72rem;line-height:1.3;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 14px;border-bottom:1px solid #2b251e}
+.ribbon a{color:var(--kraft-lt);font-weight:700;text-underline-offset:2px}
+.ribbon a:hover{color:#fff}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:110;height:var(--nav);transition:background-color .3s,box-shadow .3s}
+.nav.solid{background:rgba(200,159,108,.92);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);box-shadow:0 1px 0 rgba(21,18,14,.18)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.wm{display:inline-flex;flex-direction:column;text-decoration:none;min-height:44px;justify-content:center;line-height:1}
+.wm b{font:900 1.85rem/.86 var(--stencil);letter-spacing:.02em;color:var(--blue-dk)}
+.wm small{font:600 .56rem/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;margin-top:4px;color:var(--ink)}
+.nav-links{display:none}
+.nav-r{display:flex;align-items:center;gap:8px}
+.nav-call{display:none}
+.icon-btn{width:46px;height:46px;border-radius:6px;display:grid;place-items:center;background:var(--ink);color:var(--kraft-lt);border:0;cursor:pointer;text-decoration:none;transition:transform .18s var(--ease)}
+.icon-btn:active{transform:scale(.94)}
+.icon-btn svg{width:21px;height:21px}
+.menu-btn{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.menu-btn .bar{display:block;width:20px;height:2px;background:currentColor;position:relative;transition:transform .3s var(--ease),background-color .2s}
+.menu-btn .bar::before,.menu-btn .bar::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;transition:transform .3s var(--ease)}
+.menu-btn .bar::before{transform:translateY(-6px)}
+.menu-btn .bar::after{transform:translateY(6px)}
+.menu-open .menu-btn .bar{background:transparent}
+.menu-open .menu-btn .bar::before{transform:rotate(45deg)}
+.menu-open .menu-btn .bar::after{transform:rotate(-45deg)}
+.mmenu{position:fixed;inset:calc(var(--ribbon) + var(--nav)) 0 0 0;z-index:105;background:var(--kraft);padding:18px var(--gut) 30px;display:flex;flex-direction:column;gap:2px;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .25s,transform .3s var(--ease),visibility 0s .3s}
+.menu-open .mmenu{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .3s var(--ease)}
+.mmenu a{font:900 2.5rem/1 var(--stencil);text-transform:uppercase;text-decoration:none;padding:.55rem 0;border-bottom:1.5px dashed rgba(21,18,14,.3);display:flex;justify-content:space-between;align-items:center;min-height:56px}
+.mmenu a span{font:600 .75rem var(--mono);letter-spacing:.14em;color:var(--blue-dk)}
+.mmenu a.btn{margin-top:1.2rem;font:800 1.2rem/1 var(--display);letter-spacing:.06em;justify-content:center;border:0;padding:0 1.3rem}
+
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;background:var(--kraft);color:var(--ink);padding:calc(var(--ribbon) + var(--nav) + 18px) 0 64px;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero::after{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(120% 80% at 75% 45%,rgba(255,236,200,.35),transparent 60%),linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(80,50,20,.18))}
+.dieline{position:absolute;z-index:-1;left:50%;top:60%;width:820px;max-width:none;transform:translate(-50%,-50%);color:var(--blue-dk);opacity:var(--dl-o,.13);pointer-events:none}
+.hero-grid{display:grid;gap:0}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem;font:600 .74rem/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:1rem}
+.eyebrow .dot{width:7px;height:7px;background:var(--blue);border-radius:50%}
+.h1{font-family:var(--stencil);font-weight:900;text-transform:uppercase;font-size:clamp(3.9rem,17.5vw,8.6rem);line-height:.84;letter-spacing:.005em;margin:0}
+.h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.h1 .ln>span{display:block}
+.h1 .blue{color:var(--blue-dk)}
+.hero-lead{font-size:1.04rem;line-height:1.55;max-width:31rem;color:#2e2216;margin-top:.2rem}
+.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1.2rem}
+.hero-actions .btn{padding:0 .8rem;font-size:1.04rem}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.3rem}
+.hero-chips li{font:600 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:.6rem .7rem;border:1.5px solid rgba(21,18,14,.55);border-radius:4px;display:flex;align-items:center;gap:.45rem}
+.hero-chips svg{width:14px;height:14px}
+
+/* the 3D box */
+.stage{position:relative;height:286px;margin:0 -8px 4px;display:grid;place-items:center}
+.box{--w:118px;--dp:84px;--h:86px;--f:42px;--s0:.78;--s1:1.42;position:relative;width:10px;height:10px;perspective:900px;perspective-origin:50% 20%;top:-20px}
+.box .float{position:absolute;inset:0;transform-style:preserve-3d;animation:float 6s ease-in-out infinite}
+.box .spin{position:absolute;left:50%;top:50%;transform-style:preserve-3d;transform:rotateY(var(--spin,0deg))}
+.box .rig{position:absolute;left:0;top:0;transform-style:preserve-3d;transform:rotateX(-62deg) rotateY(-20deg) scale3d(var(--s0),var(--s0),var(--s0));transition:transform 1.7s var(--ease-io) .5s}
+.box.built .rig{transform:rotateX(-21deg) rotateY(-36deg) scale3d(var(--s1),var(--s1),var(--s1));transition:transform 2.1s var(--ease-io) .05s}
+.pn{position:absolute;transform-style:preserve-3d}
+.base{width:var(--w);height:var(--dp);left:calc(var(--w) / -2);top:calc(var(--dp) / -2);transform:translateY(calc(var(--h) / 2)) rotateX(90deg);background:#8c6640}
+.shadow{width:calc(var(--w) * 1.9);height:calc(var(--dp) * 1.9);left:calc(var(--w) * -.95);top:calc(var(--dp) * -.95);transform:translateY(calc(var(--h) / 2 + 2px)) rotateX(90deg);background:radial-gradient(closest-side,rgba(40,24,8,.45),rgba(40,24,8,.18) 60%,transparent);opacity:.55;transition:opacity 1s}
+.built .shadow{opacity:1}
+.wall{height:var(--h);top:calc(var(--h) / -2);transform-origin:50% 100%;transition:transform .75s var(--ease-io) var(--rd,0s);box-shadow:inset 0 0 0 1px rgba(60,38,14,.18)}
+.wall::after,.flap::after{content:"";position:absolute;left:0;right:0;bottom:-1px;border-bottom:1.5px dashed rgba(23,71,128,.55)}
+.w-fr,.w-bk{width:var(--w);left:calc(var(--w) / -2)}
+.w-rt,.w-lt{width:var(--dp);left:calc(var(--dp) / -2)}
+.w-fr{background:linear-gradient(180deg,#d4a874,#c79c69);transform:translateZ(calc(var(--dp) / 2)) rotateX(-90deg)}
+.w-bk{background:#b88b58;transform:rotateY(180deg) translateZ(calc(var(--dp) / 2)) rotateX(-90deg)}
+.w-rt{background:linear-gradient(180deg,#b5895a,#a77c4e);transform:rotateY(90deg) translateZ(calc(var(--w) / 2)) rotateX(-90deg)}
+.w-lt{background:#a77c4c;transform:rotateY(-90deg) translateZ(calc(var(--w) / 2)) rotateX(-90deg)}
+.built .w-fr{transform:translateZ(calc(var(--dp) / 2)) rotateX(0deg)}
+.built .w-bk{transform:rotateY(180deg) translateZ(calc(var(--dp) / 2)) rotateX(0deg)}
+.built .w-rt{transform:rotateY(90deg) translateZ(calc(var(--w) / 2)) rotateX(0deg)}
+.built .w-lt{transform:rotateY(-90deg) translateZ(calc(var(--w) / 2)) rotateX(0deg)}
+.w-fr{--rd:1.15s}.w-rt{--rd:1.25s}.w-bk{--rd:1.35s}.w-lt{--rd:1.45s}
+.built .w-fr{--rd:.35s}.built .w-rt{--rd:.47s}.built .w-bk{--rd:.59s}.built .w-lt{--rd:.71s}
+.flap{left:0;width:100%;height:var(--f);top:calc(var(--f) * -1);transform-origin:50% 100%;transform:rotateX(0deg);transition:transform .55s var(--ease-io) var(--fd,0s);box-shadow:inset 0 0 0 1px rgba(60,38,14,.16)}
+.flap.mj{top:calc(var(--f) * -1 - 2px)}
+.w-fr .flap{background:#d8b07e}.w-bk .flap{background:#d2a874}.w-rt .flap,.w-lt .flap{background:#c49a68}
+.flap.mn{--fd:.75s}.flap.mj{--fd:.4s}
+.built .flap.mn{transform:rotateX(90deg);--fd:1.45s}
+.built .w-lt .flap.mn{--fd:1.55s}
+.built .flap.mj{transform:rotateX(90deg);--fd:1.85s}
+.built .w-fr .flap.mj{--fd:2.02s}
+.print{position:absolute;inset:0;padding-bottom:calc(var(--h) * .12);backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(.6px);display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+.print .pm{font:900 calc(var(--w) * .215)/.9 var(--stencil);color:var(--blue-dk);letter-spacing:.02em}
+.print .ps{font:600 calc(var(--w) * .052)/1 var(--mono);letter-spacing:.2em;margin-top:5px;color:#2e2216}
+.print .up{position:absolute;left:7px;top:7px;width:calc(var(--w) * .13);height:auto;color:#2e2216}
+.print .fr-ico{position:absolute;right:7px;bottom:7px;width:calc(var(--w) * .12);color:#2e2216}
+.print .dims{position:absolute;left:8px;bottom:7px;font:600 calc(var(--w) * .045)/1 var(--mono);letter-spacing:.12em;color:#2e2216;opacity:.85}
+.side-stamp{width:calc(var(--dp) * .62);height:calc(var(--dp) * .62);color:#2e2216;opacity:.8}
+.tape-top{width:calc(var(--w) + 6px);height:calc(var(--w) * .16);left:calc((var(--w) + 6px) / -2);top:calc(var(--w) * -.08);transform:translateY(calc(var(--h) / -2 - 3.2px)) rotateX(90deg) scaleX(0);transition:transform .45s var(--ease) var(--td,0s);
+  background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 40%),var(--blue);display:flex;align-items:center;justify-content:space-around;overflow:hidden}
+.tape-top span,.tape-sd span{font:800 calc(var(--w) * .07)/1 var(--display);letter-spacing:.16em;color:rgba(255,255,255,.85);white-space:nowrap}
+.tape-sd{position:absolute;left:50%;top:-1px;width:calc(var(--w) * .16);margin-left:calc(var(--w) * -.08);height:38%;transform-origin:50% 0;transform:translateZ(.8px) scaleY(0);background:var(--blue);transition:transform .3s var(--ease) var(--td,0s);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.tape-top{--td:.15s}.tape-sd{--td:0s}
+.built .tape-top{transform:translateY(calc(var(--h) / -2 - 3.2px)) rotateX(90deg) scaleX(1);--td:2.55s}
+.built .tape-sd{transform:translateZ(.8px) scaleY(1);--td:2.95s}
+.stamp{position:absolute;right:5%;bottom:3%;width:calc(var(--w) * .3);height:calc(var(--w) * .3);transform:translateZ(1px) rotate(-12deg) scale(1.9);opacity:0;transition:transform .32s var(--pop) var(--sd,0s),opacity .14s linear var(--sd,0s);backface-visibility:hidden;-webkit-backface-visibility:hidden;color:#b8321f}
+.built .stamp{transform:translateZ(1px) rotate(-12deg) scale(1);opacity:.92;--sd:3.15s}
+.stage-ui{position:absolute;left:8px;right:8px;bottom:-2px;display:flex;justify-content:space-between;align-items:center;gap:10px;font:600 .66rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#3d2c1a}
+.replay{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:0 .8rem;border-radius:4px;background:rgba(21,18,14,.08);border:1.5px solid rgba(21,18,14,.4);cursor:pointer;font:600 .68rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);transition:background-color .2s,transform .18s var(--ease)}
+.replay:hover{background:rgba(21,18,14,.16)}
+.replay:active{transform:scale(.96)}
+.replay svg{width:15px;height:15px}
+.marks{display:flex;gap:10px;color:#3d2c1a}
+.marks svg{width:24px;height:24px}
+
+/* hero entrance */
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes lineUp{from{transform:translateY(108%)}to{transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hero .e1{animation:rise .8s var(--ease) .05s both}
+.h1 .ln>span{animation:lineUp .95s var(--ease) both}
+.h1 .ln:nth-child(1)>span{animation-delay:.12s}
+.h1 .ln:nth-child(2)>span{animation-delay:.22s}
+.h1 .ln:nth-child(3)>span{animation-delay:.32s}
+.hero .e2{animation:rise .8s var(--ease) .5s both}
+.hero .e3{animation:rise .8s var(--ease) .62s both}
+.hero .e4{animation:rise .8s var(--ease) .74s both}
+.stage{animation:fadeIn .6s ease .2s both}
+.dieline text{display:none}
+.dieline{animation:dieIn 1.4s ease .1s both}
+@keyframes dieIn{from{opacity:0}to{opacity:var(--dl-o,.13)}}
+
+/* corrugated edge */
+.flute{height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='18' viewBox='0 0 16 18'%3E%3Crect width='16' height='18' fill='%23b88d5b'/%3E%3Cpath d='M0 15.5C3 15.5 5 2.5 8 2.5S13 15.5 16 15.5' fill='none' stroke='%237d5a33' stroke-width='1.6'/%3E%3Crect width='16' height='2.4' fill='%23d4ab79'/%3E%3Crect y='15.6' width='16' height='2.4' fill='%23d4ab79'/%3E%3C/svg%3E") repeat-x;background-size:16px 18px}
+
+/* tape marquee */
+.tapewrap{position:relative;z-index:4;overflow:hidden;margin-top:-44px;padding:14px 0 16px}
+.tapebar{position:relative;margin:0 -4%;width:108%;transform:rotate(-1.8deg);background:var(--blue);color:#fff;overflow:hidden;box-shadow:0 14px 30px -18px rgba(0,0,0,.6)}
+.tapebar::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,0) 45%,rgba(0,0,0,.08));pointer-events:none}
+.tape-track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.tape-track span{font:800 1.15rem/1 var(--display);letter-spacing:.16em;text-transform:uppercase;padding:15px 0;white-space:nowrap;display:flex;align-items:center}
+.tape-track span::after{content:"";width:9px;height:9px;margin:0 22px;background:var(--kraft-lt);transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* sections */
+.sec{padding:84px 0}
+.sec-head{display:grid;gap:1.2rem;margin-bottom:2.6rem}
+.liner{background:var(--liner)}
+.liner2{background:var(--liner-2)}
+
+/* products */
+.feat{display:grid;gap:18px}
+.item{position:relative;background:var(--label);border-radius:6px;overflow:hidden;box-shadow:0 1px 0 rgba(21,18,14,.08),0 18px 36px -26px rgba(21,18,14,.5);transition:transform .25s var(--ease),box-shadow .25s}
+.item:hover{transform:translateY(-2px);box-shadow:0 1px 0 rgba(21,18,14,.08),0 24px 40px -24px rgba(21,18,14,.55)}
+.item-img{position:relative;aspect-ratio:3/2;overflow:hidden;background:#3a2f24}
+.item-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.item:hover .item-img img{transform:scale(1.03)}
+.item-img .cover{position:absolute;inset:0;background:var(--kraft);transform-origin:100% 50%;transform:scaleX(0);pointer-events:none}
+.js .item.rv .cover{transform:scaleX(1);transition:transform .9s var(--ease-io) .1s}
+.js .item.rv.is-in .cover{transform:scaleX(0)}
+.js .item.rv .item-img img{transform:scale(1.12);transition:transform 1.4s var(--ease) .15s}
+.js .item.rv.is-in .item-img img{transform:scale(1)}
+.js .item.rv.is-in:hover .item-img img{transform:scale(1.03);transition-duration:.7s;transition-delay:0s}
+.item-lbl{padding:18px 18px 22px;display:grid;gap:.55rem;border-top:3px solid var(--ink)}
+.item-top{display:flex;justify-content:space-between;align-items:center}
+.no{font:600 .7rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--blue-dk)}
+.bars{width:74px;height:20px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 12px,var(--ink) 12px 13px,transparent 13px 16px);opacity:.85}
+.item h3{font-size:1.85rem}
+.item p{color:#4b3d2e;font-size:.98rem}
+.item .tagline{font:600 .68rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#6a5640}
+.more{display:grid;gap:12px;margin-top:18px}
+.mini{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:start;align-content:start;background:var(--label);border-radius:6px;padding:10px;box-shadow:0 1px 0 rgba(21,18,14,.08)}
+.mini .th{aspect-ratio:4/3;border-radius:3px;overflow:hidden;background:#3a2f24}
+.mini .th img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.mini:hover .th img{transform:scale(1.03)}
+.mini h3{font-size:1.22rem;margin:.25rem 0 .3rem}
+.mini p{font-size:.9rem;line-height:1.45;color:#4b3d2e}
+.prod-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:26px;padding:18px;border:2px dashed rgba(23,71,128,.45);border-radius:6px}
+.prod-cta p{font:800 1.35rem/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.prod-cta .btn{width:100%}
+
+/* JIT scroll scene */
+.jit{position:relative;background:var(--ink);color:var(--on-ink);height:330vh}
+.jit-pin{position:sticky;top:calc(var(--ribbon) + var(--nav));height:calc(100vh - var(--ribbon) - var(--nav));height:calc(100svh - var(--ribbon) - var(--nav));overflow:hidden;display:flex;align-items:center;
+  background-color:var(--ink);background-image:linear-gradient(rgba(106,166,242,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(106,166,242,.07) 1px,transparent 1px);background-size:32px 32px;background-position:center}
+.jit-grid{display:grid;gap:14px;align-content:center}
+.jit h2{font-size:clamp(2.6rem,11vw,5.2rem)}
+.jit h2 em{font-style:normal;color:var(--kraft)}
+.jit .lead{font-size:.95rem;margin-top:.6rem;display:none}
+.jit-stage{position:relative;overflow:hidden;margin:0 calc(var(--gut) * -1)}
+.jit-stage svg#scene{width:150%;max-width:none;will-change:transform}
+.jit-stage svg{width:100%;height:auto;display:block;overflow:visible}
+.jit-stage .t-mono{font-family:var(--mono);font-weight:600;letter-spacing:.12em}
+.jit-stage .t-sten{font-family:var(--stencil);font-weight:900}
+.jit-stage .t-disp{font-family:var(--display);font-weight:800;letter-spacing:.1em}
+.mv{transform-box:fill-box;will-change:transform}
+.wheel{transform-box:fill-box;transform-origin:50% 50%}
+.rail{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:14px}
+.rail li{height:4px;background:rgba(244,237,225,.15);border-radius:2px;overflow:hidden}
+.rail i{display:block;height:100%;background:var(--kraft);transform-origin:0 50%;transform:scaleX(0)}
+.steps{position:relative;min-height:118px}
+.step{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(14px);transition:opacity .4s,transform .5s var(--ease)}
+.step.on{opacity:1;transform:none}
+.step b{display:flex;align-items:baseline;gap:.7rem;font:900 2.1rem/1 var(--stencil);text-transform:uppercase;color:var(--kraft)}
+.step b small{font:600 .72rem/1 var(--mono);letter-spacing:.16em;color:var(--blue-lt)}
+.step p{color:var(--on-ink-mute);margin-top:.45rem;font-size:1rem;max-width:30rem}
+
+/* promise */
+.promise{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;color:#fff;padding:90px 0;isolation:isolate;background:#1a1510}
+.promise-bg{position:absolute;inset:-6% 0;z-index:-2;width:100%;height:112%;object-fit:cover;object-position:30% 50%;transform:scale(1.08);will-change:transform}
+.promise::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(21,18,14,.75),rgba(21,18,14,.55) 40%,rgba(21,18,14,.88)),linear-gradient(90deg,rgba(21,18,14,.6),transparent 70%)}
+.big{font:900 clamp(3.6rem,15.5vw,10.5rem)/.84 var(--stencil);text-transform:uppercase;margin:0 0 1.6rem;letter-spacing:.005em}
+.big span{display:block;will-change:transform}
+.big .l1{color:var(--kraft-lt)}
+.big .l2{color:transparent;-webkit-text-stroke:2px #fff;margin-top:.06em}
+.promise .lead{color:#e6dccb;max-width:32rem}
+.promise .src{display:block;margin-top:1rem;font:600 .7rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-mute)}
+
+/* export */
+.exp-grid{display:grid;gap:34px}
+.exp-media{position:relative;padding-bottom:58px}
+.ph-main{border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:#3a2f24}
+.ph-main img{width:100%;height:100%;object-fit:cover;object-position:35% 50%;transition:transform .8s var(--ease)}
+.exp-media:hover .ph-main img{transform:scale(1.03)}
+.ph-inset{position:absolute;right:12px;bottom:0;width:46%;border-radius:6px;overflow:hidden;border:5px solid var(--liner-2);box-shadow:0 20px 40px -20px rgba(0,0,0,.6);aspect-ratio:4/3;background:#3a2f24}
+.ph-inset img{width:100%;height:100%;object-fit:cover}
+.ht{position:absolute;left:14px;top:14px;width:84px;height:84px;color:#fff;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.checks{display:grid;gap:0;margin:1.6rem 0 1.8rem;border-top:2px solid var(--ink)}
+.checks li{display:grid;grid-template-columns:32px 1fr;gap:12px;padding:14px 0;border-bottom:1.5px dashed rgba(21,18,14,.28)}
+.checks li svg{width:26px;height:26px;color:var(--blue);margin-top:2px}
+.checks b{display:block;font:800 1.25rem/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.checks span{color:#4b3d2e;font-size:.95rem}
+
+/* why */
+.why{position:relative;background:var(--kraft);overflow:hidden;isolation:isolate}
+.why::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.45;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.why .lead{color:#33261a}
+.why-grid{display:grid;gap:34px;align-items:center}
+.seal{position:relative;width:min(300px,78vw);aspect-ratio:1;margin:0 auto;color:var(--ink)}
+.seal svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
+.seal .core{position:absolute;inset:22%;border-radius:50%;background:var(--ink);color:var(--kraft-lt);display:grid;place-items:center;text-align:center;align-content:center;box-shadow:0 0 0 6px var(--kraft),0 0 0 8px var(--ink)}
+.seal .core b{font:900 clamp(4rem,20vw,6.2rem)/.8 var(--stencil);display:block}
+.seal .core span{font:600 .7rem/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;margin-top:.5rem;display:block;color:#e6dccb}
+@keyframes spin{to{transform:rotate(360deg)}}
+.facts{display:grid;gap:12px}
+.fact{background:rgba(252,249,243,.55);border:1.5px solid rgba(21,18,14,.75);border-radius:6px;padding:18px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start}
+.fact .k{font:900 2.4rem/.9 var(--stencil);text-transform:uppercase;color:var(--blue-dk);grid-row:span 2;min-width:4.4rem}
+.fact h3{font-size:1.2rem}
+.fact p{font-size:.94rem;line-height:1.5;color:#33261a}
+.why .src-note{margin-top:14px;font:500 .7rem/1.5 var(--mono);letter-spacing:.06em;color:#4d3a25}
+
+/* quote / RFQ */
+.dark{background:var(--ink);color:var(--on-ink)}
+.q-grid{display:grid;gap:36px}
+.howto{display:grid;gap:0;margin:1.6rem 0;counter-reset:s}
+.howto li{position:relative;padding:14px 0 14px 54px;border-top:1px solid #3a332b}
+.howto li:last-child{border-bottom:1px solid #3a332b}
+.howto li::before{counter-increment:s;content:"0" counter(s);position:absolute;left:0;top:13px;font:900 1.9rem/1 var(--stencil);color:var(--kraft)}
+.howto b{display:block;font:800 1.2rem/1.15 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.howto span{color:var(--on-ink-mute);font-size:.95rem}
+.direct{display:grid;gap:10px}
+.direct a{display:flex;align-items:center;gap:12px;min-height:54px;padding:0 16px;border-radius:6px;background:var(--ink-3);text-decoration:none;font-weight:600;transition:background-color .2s,transform .18s var(--ease)}
+.direct a:hover{background:#352e26;transform:translateY(-2px)}
+.direct a svg{width:20px;height:20px;color:var(--kraft);flex:none}
+.direct a small{display:block;font:600 .64rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-mute);margin-bottom:3px}
+.sheet{background:var(--label);color:var(--ink);border-radius:8px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.sheet-hd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;background:var(--kraft);border-bottom:3px solid var(--ink)}
+.sheet-hd b{font:900 1.6rem/1 var(--stencil);text-transform:uppercase}
+.sheet-hd span{font:600 .66rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;text-align:right}
+.form{padding:20px 18px 22px;display:grid;gap:16px}
+.row2{display:grid;gap:16px}
+.fld{display:grid;gap:6px}
+.fld>label,.fld>legend,.lbl{font:600 .7rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#4b3d2e}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+fieldset legend{padding:0;margin-bottom:8px}
+.in{width:100%;min-height:50px;padding:.7rem .85rem;border:1.5px solid #bfae95;border-radius:5px;background:#fff;font-size:16px;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.in:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(31,90,166,.2)}
+textarea.in{min-height:96px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 .85rem;border-radius:5px;border:1.5px solid #bfae95;background:#fff;font-weight:600;font-size:.9rem;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .15s}
+.chip span:active{transform:scale(.96)}
+.chip input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.dims3{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px}
+.dims3 i{font-style:normal;font-weight:700;color:#8a7860}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid #bfae95;border-radius:5px;overflow:hidden;background:#fff}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:48px;font:800 1.05rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background-color .2s,color .2s}
+.seg input:checked+span{background:var(--ink);color:var(--kraft-lt)}
+.seg input:focus-visible+span{outline:3px solid var(--blue);outline-offset:-3px}
+.fld>.file{font:500 .95rem/1.3 var(--body);letter-spacing:0;text-transform:none;color:#4b3d2e}
+.file{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 12px;border:1.5px dashed #a8987f;border-radius:5px;background:#fff;cursor:pointer;transition:border-color .2s}
+.file:hover{border-color:var(--blue)}
+.file svg{width:22px;height:22px;color:var(--blue);flex:none}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.file .fn{font-size:.92rem;color:#4b3d2e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.file:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.form .btn{width:100%}
+.sent{display:none;align-items:flex-start;gap:10px;padding:14px 16px;border-radius:6px;background:#e7f0fb;border:1.5px solid var(--blue);color:#0f2f57;font-weight:600}
+.sent.show{display:flex;animation:rise .45s var(--ease) both}
+.sent svg{width:22px;height:22px;flex:none;color:var(--blue)}
+.fine{font-size:.8rem;color:#6a5640}
+
+/* contact */
+.c-grid{display:grid;gap:22px}
+.label-card{background:#fff;border:3px solid var(--ink);border-radius:6px;overflow:hidden;box-shadow:10px 10px 0 rgba(21,18,14,.12)}
+.lc-row{padding:16px 18px;border-bottom:3px solid var(--ink)}
+.lc-row:last-child{border-bottom:0}
+.lc-k{font:600 .66rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#6a5640;margin-bottom:8px;display:block}
+.lc-logo{width:170px;margin-bottom:10px}
+.lc-addr{font:800 1.5rem/1.12 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.lc-split{display:grid;grid-template-columns:1fr 1fr}
+.lc-split>div{padding:16px 18px}
+.lc-split>div+div{border-left:3px solid var(--ink)}
+.lc-big{font:900 2.2rem/.9 var(--stencil);text-transform:uppercase}
+.lc-big.blue{color:var(--blue-dk)}
+.lc-row a{text-decoration:none}
+.lc-row a:hover{text-decoration:underline}
+.lc-contacts{display:grid;gap:4px;font-weight:600}
+.lc-contacts a,.lc-contacts span{display:flex;align-items:center;min-height:44px;gap:10px}
+.lc-contacts svg{width:18px;height:18px;color:var(--blue);flex:none}
+.barcode{height:56px;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 5px,var(--ink) 5px 6px,transparent 6px 9px,var(--ink) 9px 13px,transparent 13px 14px,var(--ink) 14px 15px,transparent 15px 19px,var(--ink) 19px 21px,transparent 21px 23px)}
+.bc-txt{display:flex;justify-content:space-between;font:600 .66rem/1 var(--mono);letter-spacing:.2em;margin-top:6px}
+.hours-card{background:var(--label);border-radius:6px;padding:20px 18px;box-shadow:0 1px 0 rgba(21,18,14,.08)}
+.status{display:inline-flex;align-items:center;gap:.55rem;font:600 .74rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:.6rem .8rem;border-radius:4px;background:var(--liner-2);margin-bottom:14px}
+.status i{width:9px;height:9px;border-radius:50%;background:#8a7860}
+.status.open i{background:#2f9e57;box-shadow:0 0 0 4px rgba(47,158,87,.2)}
+.hours{width:100%;border-collapse:collapse;font-size:1rem}
+.hours td{padding:12px 0;border-bottom:1.5px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--blue-dk);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:.6rem;font:600 .62rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;background:var(--blue);color:#fff;padding:.25rem .4rem;border-radius:3px;vertical-align:2px}
+.c-actions{display:grid;gap:10px;margin-top:18px}
+
+/* footer */
+.foot{background:var(--ink);color:var(--on-ink);padding:64px 0 calc(110px + env(safe-area-inset-bottom));overflow:hidden}
+.foot-wm{font:900 clamp(5rem,30vw,19rem)/.8 var(--stencil);color:var(--kraft);letter-spacing:.01em;margin:0 0 34px;white-space:nowrap}
+.foot-grid{display:grid;gap:28px}
+.foot h3{font:600 .7rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--on-ink-mute);margin-bottom:12px}
+.foot ul a,.foot ul span{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--on-ink);border-bottom:1px solid #2d271f}
+.foot ul a:hover{color:var(--kraft-lt)}
+.foot .fine{color:#968a77;font-size:.78rem;line-height:1.6;margin-top:30px;border-top:1px solid #2d271f;padding-top:20px}
+.foot .fine a{color:var(--kraft-lt)}
+
+/* mobile action bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:100;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(21,18,14,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid #3a332b;transform:translateY(110%);transition:transform .35s var(--ease)}
+.mbar.show{transform:none}
+.mbar .btn{--bh:50px;padding:0 .5rem;font-size:1.02rem;gap:.45rem}
+.mbar .btn svg{width:18px;height:18px}
+
+/* reveal */
+.js .rv:not(.item){opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .9s var(--ease)}
+.js .rv.is-in:not(.item){opacity:1;transform:none}
+.d1{transition-delay:.08s!important}.d2{transition-delay:.16s!important}.d3{transition-delay:.24s!important}
+
+/* ===== tablet / desktop ===== */
+@media (min-width:600px){
+  :root{--gut:28px}
+  .hero-actions{display:flex;flex-wrap:wrap}
+  .hero-actions .btn{padding:0 1.4rem}
+  .row2{grid-template-columns:1fr 1fr}
+  .more{grid-template-columns:1fr 1fr}
+  .prod-cta .btn{width:auto}
+  .c-actions{grid-template-columns:1fr 1fr 1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact{grid-template-columns:1fr;gap:10px}
+  .fact .k{grid-row:auto}
+}
+@media (min-width:980px){
+  :root{--gut:40px;--ribbon:34px;--nav:76px}
+  .ribbon{font-size:.8rem}
+  .wm b{font-size:2.2rem}
+  .nav-links{display:flex;gap:2px;margin-left:auto}
+  .nav-links a{display:flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font:800 1.05rem/1 var(--display);letter-spacing:.08em;text-transform:uppercase;background:linear-gradient(var(--blue),var(--blue)) 14px calc(100% - 8px)/0 2px no-repeat;transition:background-size .3s var(--ease),color .2s}
+  .nav-links a:hover{background-size:calc(100% - 28px) 2px;color:var(--blue-dk)}
+  .nav-call{display:inline-flex;--bh:48px;font-size:1.05rem}
+  .menu-btn,.nav-r .icon-btn{display:none}
+  .mmenu{display:none}
+  .hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:calc(var(--ribbon) + var(--nav) + 20px) 0 90px}
+  .hero-grid{grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);align-items:center;gap:20px}
+  .h1{font-size:clamp(5.5rem,9.2vw,9rem)}
+  .hero-lead{font-size:1.14rem;margin-top:1rem}
+  .hero-copy{order:0}
+  .stage{height:560px;margin:0}
+  .box{--w:196px;--dp:136px;--h:140px;--f:68px;--s0:.78;--s1:1.5;top:26px}
+  .dieline{left:70%;top:54%;width:1250px;--dl-o:.17}
+  .dieline text{display:inline}
+  .stage-ui{left:20px;right:20px;bottom:10px}
+  .tapewrap{margin-top:-52px;padding:18px 0 22px}
+  .tape-track span{font-size:1.4rem;padding:18px 0}
+  .sec{padding:120px 0}
+  .sec-head{grid-template-columns:1.15fr 1fr;align-items:end;gap:60px;margin-bottom:3.4rem}
+  h2{font-size:clamp(4rem,6.4vw,6rem)}
+  .feat{grid-template-columns:repeat(12,1fr);gap:22px}
+  .feat .item:nth-child(1),.feat .item:nth-child(4){grid-column:span 7}
+  .feat .item:nth-child(2),.feat .item:nth-child(3){grid-column:span 5}
+  .feat .item:nth-child(2) .item-img,.feat .item:nth-child(3) .item-img{aspect-ratio:4/3}
+  .feat .item:nth-child(1) .item-img,.feat .item:nth-child(4) .item-img{aspect-ratio:28/15}
+  .item-lbl{padding:22px 24px 26px;grid-template-columns:1fr 1fr;gap:.6rem 28px;align-items:start}
+  .item-top{grid-column:1/-1}
+  .item h3{font-size:2.1rem}
+  .more{grid-template-columns:repeat(5,1fr);gap:14px;margin-top:22px}
+  .mini{grid-template-columns:1fr;padding:10px 10px 16px}
+  .mini h3{font-size:1.25rem}
+  .prod-cta{padding:22px 26px}
+  .jit{height:360vh}
+  .jit-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-rows:auto 1fr;gap:20px 56px;align-items:center}
+  .jit-head{grid-column:1;grid-row:1;align-self:end}
+  .jit-steps{grid-column:1;grid-row:2;align-self:start}
+  .jit-stage{grid-column:2;grid-row:1/3;overflow:visible;margin:0}
+  .jit-stage svg#scene{width:100%}
+  .jit .lead{display:block}
+  .jit h2{font-size:clamp(4rem,6vw,6rem)}
+  .steps{min-height:130px}
+  .step b{font-size:2.6rem}
+  .exp-grid{grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+  .exp-media{padding-bottom:70px}
+  .ph-inset{right:-26px;width:44%}
+  .why-grid{grid-template-columns:.8fr 1.2fr;gap:70px}
+  .seal{width:380px}
+  .q-grid{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .q-side{position:sticky;top:calc(var(--ribbon) + var(--nav) + 30px)}
+  .form{padding:26px 28px 30px}
+  .sheet-hd{padding:18px 28px}
+  .c-grid{grid-template-columns:1.15fr 1fr;gap:34px;align-items:start}
+  .foot{padding-bottom:50px}
+  .foot-grid{grid-template-columns:1.3fr 1fr 1fr 1fr}
+  .mbar{display:none}
+}
+@media (min-width:1300px){
+  .box{--w:212px;--dp:146px;--h:152px;--f:73px}
+}
+
+/* reduced motion */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv:not(.item){opacity:1;transform:none}
+  .js .item.rv .cover{transform:scaleX(0)}
+  .js .item.rv .item-img img{transform:none}
+  .jit{height:auto}
+  .jit-pin{position:relative;top:0;height:auto;padding:90px 0}
+  .steps{min-height:0;display:grid;gap:18px}
+  .step{position:relative;opacity:1;transform:none}
+  .rail i{transform:scaleX(1)}
+}
+</style>
+</head>
+<body>
+<!--
+  Concept preview for Met-Pak Specialties Inc (Fort Wayne, IN) by Shubhsitedeveloper.
+  Facts used come from metpak.com (Home, About, Products, Contact), the YP listing, Buzzfile and FMCSA SAFER (USDOT 2824216).
+  Product and shop photographs are Met-Pak's own (from metpak.com). Warehouse background photo: Unsplash.
+-->
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" role="note"><p>Concept preview made for Met-Pak Specialties Inc by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</p></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="wm" href="#top" aria-label="Met-Pak Specialties, back to top"><b>MET-PAK</b><small>Specialties Inc.</small></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#jit">Just in time</a></li>
+        <li><a href="#export">Export</a></li>
+        <li><a href="#quote">Quote</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-r">
+      <a class="btn btn-ink nav-call" href="tel:+12604202217"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(260) 420-2217</a>
+      <a class="icon-btn" href="tel:+12604202217" aria-label="Call Met-Pak at (260) 420-2217"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="Open menu"><span class="bar"></span></button>
+    </div>
+  </div>
+</header>
+<div class="mmenu" id="mmenu" aria-label="Menu">
+  <a href="#products">Products <span>01</span></a>
+  <a href="#jit">Just in time <span>02</span></a>
+  <a href="#export">Export <span>03</span></a>
+  <a href="#quote">Quote <span>04</span></a>
+  <a href="#contact">Contact <span>05</span></a>
+  <a class="btn btn-ink" href="tel:+12604202217">Call (260) 420-2217</a>
+</div>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <svg class="dieline" viewBox="0 0 1000 560" fill="none" aria-hidden="true">
+      <path d="M80 170V80H337V170H343V80H517V170H523V80H777V170H783V80H960V480H783V390H777V480H523V390H517V480H343V390H337V480H80V390L40 375V185L80 170Z" stroke="currentColor" stroke-width="2.4"/>
+      <path d="M80 170H960M80 390H960M340 170V390M520 170V390M780 170V390M80 170V390" stroke="currentColor" stroke-width="2" stroke-dasharray="10 8"/>
+      <g font-family="IBM Plex Mono,monospace" font-size="13" fill="currentColor" letter-spacing="3">
+        <text x="190" y="286">PANEL A</text><text x="400" y="286">PANEL B</text><text x="620" y="286">PANEL A</text><text x="840" y="286">PANEL B</text>
+        <text x="560" y="548">RSC · SCORE - - - · CUT ——</text>
+      </g>
+      <path d="M80 520H960M80 512V528M960 512V528" stroke="currentColor" stroke-width="1.6"/>
+    </svg>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow e1"><span>Fort Wayne, Indiana</span><span class="dot"></span><span>Since 1996</span></p>
+        <h1 class="h1" id="hero-h"><span class="ln"><span>Packaging</span></span><span class="ln"><span>built to</span></span><span class="ln"><span class="blue">your spec.</span></span></h1>
+        <div class="stage-m"></div>
+        <p class="hero-lead e2">Corrugated and plastic packaging, set-up boxes, partitions, crates and pallets for export and domestic shipping. Run, warehoused and delivered just in time.</p>
+        <div class="hero-actions e3">
+          <a class="btn btn-ink" href="#quote">Get a quote</a>
+          <a class="btn btn-line" href="tel:+12604202217"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call us</a>
+        </div>
+        <ul class="hero-chips e4" aria-label="Quick facts">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Committed J.I.T. supplier</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Export + domestic</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Free estimates</li>
+        </ul>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="box" id="box" aria-hidden="true">
+          <div class="float"><div class="spin" id="spin"><div class="rig">
+            <div class="pn shadow"></div>
+            <div class="pn base"></div>
+            <div class="pn wall w-bk"><div class="pn flap mj"></div></div>
+            <div class="pn wall w-lt"><div class="pn flap mn"></div></div>
+            <div class="pn wall w-rt">
+              <div class="pn flap mn"></div>
+              <div class="print">
+                <svg class="side-stamp" viewBox="0 0 100 100" fill="none" stroke="currentColor"><circle cx="50" cy="50" r="46" stroke-width="3"/><circle cx="50" cy="50" r="38" stroke-width="1.5"/><text x="50" y="40" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="currentColor" stroke="none" letter-spacing="1">FORT WAYNE</text><text x="50" y="62" text-anchor="middle" font-family="Big Shoulders Stencil Display,Impact,sans-serif" font-size="22" font-weight="900" fill="currentColor" stroke="none">1996</text><text x="50" y="75" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600" fill="currentColor" stroke="none" letter-spacing="1">INDIANA</text></svg>
+              </div>
+              <div class="tape-sd"></div>
+            </div>
+            <div class="pn wall w-fr">
+              <div class="pn flap mj"></div>
+              <div class="print">
+                <svg class="up" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3 2 9h3v10h2V9h3zM18 3l-4 6h3v10h2V9h3z"/><rect x="1" y="21" width="22" height="2"/></svg>
+                <span class="pm">MET-PAK</span><span class="ps">SPECIALTIES INC.</span>
+                <span class="dims">FORT WAYNE · IN</span>
+              </div>
+              <svg class="stamp" viewBox="0 0 100 100" fill="none" stroke="currentColor"><rect x="5" y="22" width="90" height="56" rx="6" stroke-width="5"/><text x="50" y="47" text-anchor="middle" font-family="Big Shoulders Stencil Display,Impact,sans-serif" font-size="22" font-weight="900" fill="currentColor" stroke="none">ON TIME</text><text x="50" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="600" fill="currentColor" stroke="none" letter-spacing="2">J.I.T.</text></svg>
+            </div>
+            <div class="pn tape-top"><span>MET-PAK</span><span>MET-PAK</span></div>
+          </div></div></div>
+        </div>
+        <div class="stage-ui">
+          <div class="marks" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3 2 9h3v10h2V9h3zM18 3l-4 6h3v10h2V9h3z"/><rect x="1" y="21" width="22" height="2"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 2h10l-1 8a4 4 0 0 1-8 0z"/><path d="M12 14v6M8 21h8M10 5l2 2-1 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11a8 8 0 0 1 16 0z"/><path d="M12 11v8a2 2 0 0 1-4 0"/><path d="M5 3v2M9 2v2M15 2v2M19 3v2" stroke-linecap="round"/></svg>
+          </div>
+          <button class="replay" id="replay" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Fold it again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="flute" aria-hidden="true"></div>
+
+  <div class="tapewrap" aria-hidden="true"><div class="tapebar">
+    <div class="tape-track">
+      <span>Met-Pak Specialties</span><span>A committed J.I.T. supplier</span><span>Fort Wayne, Indiana</span><span>Since 1996</span><span>Export + domestic</span>
+      <span>Met-Pak Specialties</span><span>A committed J.I.T. supplier</span><span>Fort Wayne, Indiana</span><span>Since 1996</span><span>Export + domestic</span>
+    </div>
+  </div></div>
+
+  <!-- PRODUCTS -->
+  <section class="sec liner" id="products" aria-labelledby="prod-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rv"><p class="kicker">01 / What we make</p><h2 id="prod-h">In, around and under your product.</h2></div>
+        <p class="lead rv d1">Met-Pak designs corrugated and plastic packaging for export and domestic shipping, and meets or exceeds the specification you send. Nine specialties, one supplier.</p>
+      </div>
+
+      <div class="feat">
+        <article class="item rv">
+          <figure class="item-img"><img src="assets/setup-boxes.webp" alt="Large assembled corrugated set-up box on a wooden pallet in the Met-Pak plant" width="1400" height="1050" loading="lazy"><span class="cover"></span></figure>
+          <div class="item-lbl">
+            <div class="item-top"><span class="no">Item 01 / 09</span><i class="bars" aria-hidden="true"></i></div>
+            <h3>Set-up boxes</h3>
+            <p>Assembled corrugated boxes for quick and easy shipping. Specialized interior dunnage for safe, effective packing is also available.</p>
+          </div>
+        </article>
+        <article class="item rv d1">
+          <figure class="item-img"><img src="assets/partitions.webp" alt="Assembled corrugated partition grid with coated dividers" width="1400" height="1050" loading="lazy"><span class="cover"></span></figure>
+          <div class="item-lbl">
+            <div class="item-top"><span class="no">Item 02 / 09</span><i class="bars" aria-hidden="true"></i></div>
+            <h3>Partitions</h3>
+            <p>Assembled partitions built around each product. Die cut and coated corrugated, designed to best secure every piece.</p>
+          </div>
+        </article>
+        <article class="item rv">
+          <figure class="item-img"><img src="assets/crate-panels.webp" alt="Stacked crate panels and bundled lumber on a shop floor" width="1200" height="900" loading="lazy"><span class="cover"></span></figure>
+          <div class="item-lbl">
+            <div class="item-top"><span class="no">Item 03 / 09</span><i class="bars" aria-hidden="true"></i></div>
+            <h3>Crates + pallets</h3>
+            <p>Custom built crates and pallets for export shipping, made regularly. HT certified.</p>
+          </div>
+        </article>
+        <article class="item rv d1">
+          <figure class="item-img"><img src="assets/plastic-corrugated.webp" alt="White plastic corrugated pad die cut with rows of round pockets" width="1400" height="1050" loading="lazy"><span class="cover"></span></figure>
+          <div class="item-lbl">
+            <div class="item-top"><span class="no">Item 04 / 09</span><i class="bars" aria-hidden="true"></i></div>
+            <h3>Plastic corrugated</h3>
+            <p>Reusable plastic and foam packaging that holds parts in place, trip after trip.</p>
+          </div>
+        </article>
+      </div>
+
+      <ul class="more">
+        <li class="mini rv"><div class="th"><img src="assets/laminated.webp" alt="Laminated corrugated corner blocks" width="300" height="225" loading="lazy"></div><div><span class="no">05</span><h3>Laminated build-up blocks</h3><p>Laminated corrugated blocks that firmly secure and protect your product. Die cut blocks available.</p></div></li>
+        <li class="mini rv d1"><div class="th"><img src="assets/corrugated.webp" alt="Bundled flat corrugated boxes stacked on a pallet" width="300" height="225" loading="lazy"></div><div><span class="no">06</span><h3>Corrugated</h3><p>RSC, HSC, trays, layer pads and other corrugated needs, run, warehoused and delivered just in time.</p></div></li>
+        <li class="mini rv d2"><div class="th"><img src="assets/chipboard.webp" alt="Chipboard partition grid" width="300" height="225" loading="lazy"></div><div><span class="no">07</span><h3>Chipboard components</h3><p>Partitions, cartons and layer pads, all available in chipboard.</p></div></li>
+        <li class="mini rv d1"><div class="th"><img src="assets/supplies.webp" alt="Rolls of single face corrugated" width="300" height="225" loading="lazy"></div><div><span class="no">08</span><h3>Packaging supplies</h3><p>Banding, stretch film, single face corrugated, VCI bags and VCI paper.</p></div></li>
+        <li class="mini rv d2"><div class="th"><img src="assets/partition-grid.webp" alt="Custom assembled partitions on a pallet" width="400" height="301" loading="lazy"></div><div><span class="no">09</span><h3>Custom packaging</h3><p>Hand assembled custom packaging for returnable and set-up boxes, made to order.</p></div></li>
+      </ul>
+
+      <div class="prod-cta rv">
+        <p>Don't see your part? Send the spec.</p>
+        <a class="btn btn-blue" href="#quote">Start a quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JIT SIGNATURE -->
+  <section class="jit" id="jit" aria-labelledby="jit-h">
+    <div class="jit-pin">
+      <div class="wrap jit-grid">
+        <div class="jit-head">
+          <p class="kicker">02 / Just in time</p>
+          <h2 id="jit-h">Run. Warehouse. <em>Deliver.</em></h2>
+          <p class="lead">Met-Pak has the ability to run, warehouse and deliver your corrugated just in time, so the right pack reaches your dock when the line calls for it.</p>
+        </div>
+        <div class="jit-stage" aria-hidden="true">
+          <svg viewBox="0 0 800 420" id="scene">
+            <defs>
+              <pattern id="wrapP" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="14" height="14" fill="rgba(190,215,255,.16)"/><rect width="2" height="14" fill="rgba(255,255,255,.28)"/></pattern>
+              <linearGradient id="trl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f1ea"/><stop offset="1" stop-color="#d9d3c6"/></linearGradient>
+            </defs>
+            <!-- ground -->
+            <path d="M0 340H1400" stroke="#6aa6f2" stroke-opacity=".5" stroke-width="2"/>
+            <path d="M0 372H1400" stroke="#6aa6f2" stroke-opacity=".35" stroke-width="2" stroke-dasharray="26 18"/>
+            <!-- plant -->
+            <g>
+              <path d="M0 340V178L42 150V178L84 150V178L126 150V178L168 150V178L210 150V340Z" fill="#1d2632" stroke="#6aa6f2" stroke-opacity=".55" stroke-width="2"/>
+              <rect x="138" y="232" width="62" height="70" fill="#0d1218" stroke="#6aa6f2" stroke-opacity=".4"/>
+              <path d="M140 244H198M140 256H198M140 268H198" stroke="#6aa6f2" stroke-opacity=".18"/>
+              <text x="18" y="214" class="t-sten" font-size="30" fill="#c89f6c">MET-PAK</text>
+              <text x="18" y="234" class="t-mono" font-size="10" fill="#b6aa97">9910 AIRPORT DR</text>
+              <text x="18" y="250" class="t-mono" font-size="10" fill="#b6aa97">FORT WAYNE, IN</text>
+              <rect x="200" y="300" width="172" height="40" fill="#2b3442" stroke="#6aa6f2" stroke-opacity=".45"/>
+              <path d="M200 300H372" stroke="#c89f6c" stroke-width="3"/>
+            </g>
+            <!-- pallet + load -->
+            <g id="pal" class="mv">
+              <g>
+                <rect x="232" y="292" width="124" height="5" fill="#c9a06a"/>
+                <rect x="236" y="297" width="12" height="3" fill="#a47c4c"/><rect x="288" y="297" width="12" height="3" fill="#a47c4c"/><rect x="340" y="297" width="12" height="3" fill="#a47c4c"/>
+                <rect x="232" y="286" width="124" height="6" fill="#d8b07a"/>
+              </g>
+              <g id="bx">
+                <g class="mv"><rect x="236" y="246" width="56" height="40" fill="#c99f6e" stroke="#7d5a33" stroke-width="1.5"/><path d="M236 252H292" stroke="#1f5aa6" stroke-width="4"/></g>
+                <g class="mv"><rect x="296" y="246" width="56" height="40" fill="#bf9463" stroke="#7d5a33" stroke-width="1.5"/><path d="M296 252H352" stroke="#1f5aa6" stroke-width="4"/></g>
+                <g class="mv"><rect x="236" y="206" width="56" height="40" fill="#c49a68" stroke="#7d5a33" stroke-width="1.5"/><path d="M236 212H292" stroke="#1f5aa6" stroke-width="4"/></g>
+                <g class="mv"><rect x="296" y="206" width="56" height="40" fill="#cba272" stroke="#7d5a33" stroke-width="1.5"/><path d="M296 212H352" stroke="#1f5aa6" stroke-width="4"/></g>
+                <g class="mv"><rect x="236" y="166" width="56" height="40" fill="#c99f6e" stroke="#7d5a33" stroke-width="1.5"/><path d="M236 172H292" stroke="#1f5aa6" stroke-width="4"/></g>
+                <g class="mv"><rect x="296" y="166" width="56" height="40" fill="#c29765" stroke="#7d5a33" stroke-width="1.5"/><path d="M296 172H352" stroke="#1f5aa6" stroke-width="4"/></g>
+              </g>
+              <rect id="wrapf" class="mv" x="231" y="162" width="126" height="126" fill="url(#wrapP)" stroke="rgba(255,255,255,.45)" stroke-width="1.5" style="transform-origin:50% 100%"/>
+              <g id="straps" class="mv" style="transform-origin:50% 0%">
+                <rect x="262" y="160" width="4" height="128" fill="#15120e"/><rect x="322" y="160" width="4" height="128" fill="#15120e"/>
+              </g>
+            </g>
+            <!-- truck -->
+            <g id="truck" class="mv">
+              <rect x="372" y="198" width="276" height="116" rx="3" fill="url(#trl)" stroke="#9aa3ad" stroke-width="1.5"/>
+              <rect x="372" y="282" width="276" height="10" fill="#1f5aa6"/>
+              <text x="398" y="262" class="t-sten" font-size="56" fill="#174780">MET-PAK</text>
+              <text x="400" y="278" class="t-mono" font-size="10" fill="#174780">SPECIALTIES INC. · FORT WAYNE</text>
+              <rect x="372" y="314" width="276" height="8" fill="#2a2f36"/>
+              <path d="M656 322V240C656 232 660 226 668 224L716 222C726 222 732 226 736 234L752 268C754 272 756 276 756 282V322Z" fill="#1f5aa6" stroke="#174780" stroke-width="1.5"/>
+              <path d="M700 232H724C728 232 731 234 733 238L744 262H700Z" fill="#9fc3ef" opacity=".85"/>
+              <rect x="664" y="236" width="28" height="44" rx="2" fill="none" stroke="#174780" stroke-width="2"/>
+              <rect x="648" y="300" width="10" height="20" fill="#2a2f36"/>
+              <rect x="750" y="292" width="10" height="16" rx="2" fill="#e9c46a"/>
+              <g class="wheel"><circle cx="414" cy="326" r="16" fill="#1a1d22" stroke="#4a515b" stroke-width="3"/><path d="M414 314V338M402 326H426" stroke="#8b939e" stroke-width="3"/></g>
+              <g class="wheel"><circle cx="452" cy="326" r="16" fill="#1a1d22" stroke="#4a515b" stroke-width="3"/><path d="M452 314V338M440 326H464" stroke="#8b939e" stroke-width="3"/></g>
+              <g class="wheel"><circle cx="682" cy="326" r="16" fill="#1a1d22" stroke="#4a515b" stroke-width="3"/><path d="M682 314V338M670 326H694" stroke="#8b939e" stroke-width="3"/></g>
+              <g class="wheel"><circle cx="734" cy="326" r="16" fill="#1a1d22" stroke="#4a515b" stroke-width="3"/><path d="M734 314V338M722 326H746" stroke="#8b939e" stroke-width="3"/></g>
+            </g>
+            <!-- destination -->
+            <g id="dock">
+              <path d="M788 340V88" stroke="#8b939e" stroke-width="4"/>
+              <rect x="640" y="44" width="156" height="46" rx="4" fill="#c89f6c" stroke="#15120e" stroke-width="2"/>
+              <text x="718" y="75" text-anchor="middle" class="t-disp" font-size="21" fill="#15120e">YOUR DOCK →</text>
+            </g>
+            <g id="ontime" class="mv" style="transform-origin:50% 50%">
+              <rect x="470" y="130" width="170" height="62" rx="8" fill="none" stroke="#e0553f" stroke-width="5"/>
+              <text x="555" y="172" text-anchor="middle" class="t-sten" font-size="36" fill="#e0553f">ON TIME</text>
+            </g>
+          </svg>
+        </div>
+        <div class="jit-steps">
+          <ol class="rail" aria-hidden="true"><li><i></i></li><li><i></i></li><li><i></i></li></ol>
+          <div class="steps">
+            <div class="step on"><b>Run <small>01</small></b><p>RSC, HSC, trays, layer pads and other corrugated, run to your specification.</p></div>
+            <div class="step"><b>Warehouse <small>02</small></b><p>Finished stock is warehoused at the Fort Wayne plant until your schedule calls for it.</p></div>
+            <div class="step"><b>Deliver <small>03</small></b><p>Loaded onto Met-Pak's own trucks and brought to your dock, just in time.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMISE -->
+  <section class="promise" id="promise" aria-labelledby="pr-h">
+    <img class="promise-bg" id="prBg" src="assets/warehouse.webp" alt="" width="1600" height="1065" loading="lazy">
+    <div class="wrap">
+      <p class="kicker rv">What every order rides on</p>
+      <h2 class="big" id="pr-h"><span class="l1" id="prL1">On time delivery.</span><span class="l2" id="prL2">Product quality.</span></h2>
+      <p class="lead rv">Met-Pak Specialties concentrates on customer satisfaction through two things: on time delivery and product quality. It's committed to products and services that meet or exceed your specifications.</p>
+      <span class="src rv">In Met-Pak's own words</span>
+    </div>
+  </section>
+
+  <!-- EXPORT -->
+  <section class="sec liner2" id="export" aria-labelledby="exp-h">
+    <div class="wrap exp-grid">
+      <div class="exp-copy">
+        <p class="kicker rv">03 / Export + domestic</p>
+        <h2 id="exp-h" class="rv">Crated for the long way round.</h2>
+        <p class="lead rv d1" style="margin-top:1.1rem">Custom built crates and pallets for export shipping are made regularly, and they're HT certified. Pack-out, blocking and protection come from the same supplier.</p>
+        <ul class="checks">
+          <li class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 8h18v12H3zM3 8l3-4h12l3 4M9 8v12M15 8v12"/></svg><div><b>HT certified crates + pallets</b><span>Custom built for export shipping.</span></div></li>
+          <li class="rv d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 4h7v7H4zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><div><b>Laminated build-up blocks</b><span>Lock the product in place. Die cut blocks available.</span></div></li>
+          <li class="rv d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><div><b>VCI bags + VCI paper</b><span>Corrosion protection for metal parts in transit.</span></div></li>
+          <li class="rv d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 6h16v12H4zM9 6v12M15 6v12"/></svg><div><b>Banding + stretch film</b><span>Hold the load together from dock to dock.</span></div></li>
+        </ul>
+        <a class="btn btn-ink rv" href="#quote">Quote an export pack</a>
+      </div>
+      <div class="exp-media rv">
+        <figure class="ph-main"><img src="assets/crate-shop.webp" alt="Crew building wooden crates on a shop floor stacked with lumber" width="1400" height="933" loading="lazy"></figure>
+        <figure class="ph-inset"><img src="assets/pallets.webp" alt="Tall stacks of wooden pallets" width="400" height="300" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <div class="flute" aria-hidden="true" style="transform:scaleY(-1)"></div>
+  <section class="sec why" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rv"><p class="kicker" style="color:var(--blue-dk)">Why Met-Pak</p><h2 id="why-h">Thirty years of packaging in Fort Wayne.</h2></div>
+        <p class="lead rv d1">A locally owned Fort Wayne supplier, packing product for export and domestic shipping since 1996.</p>
+      </div>
+      <div class="why-grid">
+        <div class="seal rv" aria-hidden="true">
+          <svg class="ring" viewBox="0 0 300 300">
+            <defs><path id="circ" d="M150 150m-122 0a122 122 0 1 1 244 0a122 122 0 1 1-244 0"/></defs>
+            <circle cx="150" cy="150" r="146" fill="none" stroke="#15120e" stroke-width="3"/>
+            <circle cx="150" cy="150" r="98" fill="none" stroke="#15120e" stroke-width="2" stroke-dasharray="4 6"/>
+            <text font-family="Big Shoulders Display,Impact,sans-serif" font-weight="800" font-size="23" fill="#15120e"><textPath href="#circ" textLength="758" lengthAdjust="spacing">MET-PAK SPECIALTIES ★ FORT WAYNE, INDIANA ★ EST. 1996 ★</textPath></text>
+          </svg>
+          <div class="core"><div><b id="yrs">30</b><span>Years</span></div></div>
+        </div>
+        <div class="facts">
+          <div class="fact rv"><span class="k">1996</span><h3>Fort Wayne since 1996</h3><p>Designing corrugated and plastic packaging for export and domestic shipping.</p></div>
+          <div class="fact rv d1"><span class="k">J.I.T.</span><h3>A committed J.I.T. supplier</h3><p>Run, warehoused and delivered on your schedule, not ours.</p></div>
+          <div class="fact rv d2"><span class="k">Fleet</span><h3>Our own trucks</h3><p>Deliveries go out on Met-Pak's own trucks, driven by Met-Pak's own drivers.</p></div>
+          <div class="fact rv d3"><span class="k">Local</span><h3>Locally owned</h3><p>Owned and run in Fort Wayne, with free estimates on new work.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="sec dark" id="quote" aria-labelledby="q-h">
+    <div class="wrap q-grid">
+      <div class="q-side">
+        <p class="kicker rv">04 / Request a quote</p>
+        <h2 id="q-h" class="rv">Send the part. Get the pack.</h2>
+        <p class="lead rv d1" style="margin-top:1.1rem">Estimates are free. Tell us what you ship, how many and where it's going. A drawing or spec sheet helps, but a photo of your current pack works too.</p>
+        <ol class="howto">
+          <li class="rv"><b>Send your spec</b><span>Part size, weight, quantities and how it ships.</span></li>
+          <li class="rv d1"><b>Get a design + quote</b><span>Corrugated, plastic, wood or a mix, built to protect the part.</span></li>
+          <li class="rv d2"><b>We run, hold and deliver</b><span>Made in Fort Wayne and brought to your dock just in time.</span></li>
+        </ol>
+        <div class="direct rv">
+          <a href="tel:+12604202217"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Office</small>(260) 420-2217</span></a>
+          <a href="mailto:doug@metpak.com?subject=Packaging%20quote%20request"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Email</small>doug@metpak.com</span></a>
+        </div>
+      </div>
+
+      <div class="sheet rv">
+        <div class="sheet-hd"><b>Spec sheet</b><span>Request for quote<br>Met-Pak Specialties</span></div>
+        <form class="form" id="rfq" novalidate>
+          <div class="row2">
+            <div class="fld"><label for="f-co">Company</label><input class="in" id="f-co" name="company" autocomplete="organization" required></div>
+            <div class="fld"><label for="f-nm">Your name</label><input class="in" id="f-nm" name="name" autocomplete="name" required></div>
+          </div>
+          <div class="row2">
+            <div class="fld"><label for="f-em">Email</label><input class="in" id="f-em" name="email" type="email" autocomplete="email" required></div>
+            <div class="fld"><label for="f-ph">Phone</label><input class="in" id="f-ph" name="phone" type="tel" autocomplete="tel"></div>
+          </div>
+          <fieldset class="fld">
+            <legend>What do you need?</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="p" value="Set-up boxes"><span>Set-up boxes</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Partitions"><span>Partitions</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Corrugated"><span>Corrugated</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Plastic corrugated"><span>Plastic corrugated</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Crates + pallets"><span>Crates + pallets</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Laminated blocks"><span>Laminated blocks</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Chipboard"><span>Chipboard</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Supplies"><span>Supplies</span></label>
+              <label class="chip"><input type="checkbox" name="p" value="Custom"><span>Custom</span></label>
+            </div>
+          </fieldset>
+          <div class="fld">
+            <span class="lbl" id="dims-l">Part or inside size (L × W × H, inches)</span>
+            <div class="dims3" role="group" aria-labelledby="dims-l">
+              <input class="in" name="l" inputmode="decimal" aria-label="Length in inches" placeholder="L"><i>×</i>
+              <input class="in" name="w" inputmode="decimal" aria-label="Width in inches" placeholder="W"><i>×</i>
+              <input class="in" name="h" inputmode="decimal" aria-label="Height in inches" placeholder="H">
+            </div>
+          </div>
+          <div class="row2">
+            <div class="fld"><label for="f-qty">Quantity or usage</label><input class="in" id="f-qty" name="qty" placeholder="e.g. 500 a month"></div>
+            <fieldset class="fld">
+              <legend>Shipping</legend>
+              <div class="seg">
+                <label><input type="radio" name="ship" value="Domestic" checked><span>Domestic</span></label>
+                <label><input type="radio" name="ship" value="Export"><span>Export</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="fld">
+            <span class="lbl">Drawing or spec sheet</span>
+            <label class="file"><input type="file" id="f-file" name="file" accept=".pdf,.dwg,.dxf,.step,.stp,image/*"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.5l-8.5 8.5a5 5 0 0 1-7-7L14 5.5a3.4 3.4 0 0 1 4.8 4.8L10.3 18.8a1.7 1.7 0 0 1-2.4-2.4L15.5 8.8"/></svg><span class="fn" id="fn">Attach a PDF, DWG or photo</span></label>
+          </div>
+          <div class="fld"><label for="f-nt">Notes</label><textarea class="in" id="f-nt" name="notes" placeholder="Part weight, how it ships today, target dates"></textarea></div>
+          <button class="btn btn-blue" type="submit">Send quote request</button>
+          <p class="sent" id="sent" role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg><span>This is a preview. On the live site this goes straight to your inbox.</span></p>
+          <p class="fine">Preview form: nothing is sent or stored.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec liner" id="contact" aria-labelledby="c-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rv"><p class="kicker">05 / Contact</p><h2 id="c-h">Ship from Airport Drive.</h2></div>
+        <p class="lead rv d1">Met-Pak's plant is at 9910 Airport Drive in Fort Wayne. Call the office, send an email, or stop by during plant hours.</p>
+      </div>
+      <div class="c-grid">
+        <div class="label-card rv">
+          <div class="lc-row">
+            <span class="lc-k">Ship from</span>
+            <img class="lc-logo" src="assets/metpak-logo.webp" alt="Met-Pak Specialties, Inc. logo" width="360" height="136" loading="lazy">
+            <p class="lc-addr">9910 Airport Dr<br>Fort Wayne, IN 46809</p>
+          </div>
+          <div class="lc-split">
+            <div><span class="lc-k">Since</span><span class="lc-big">1996</span></div>
+            <div><span class="lc-k">Service</span><span class="lc-big blue">J.I.T.</span></div>
+          </div>
+          <div class="lc-row">
+            <span class="lc-k">Reach us</span>
+            <div class="lc-contacts">
+              <a href="tel:+12604202217"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Office (260) 420-2217</a>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>Fax (260) 739-6636</span>
+              <a href="mailto:doug@metpak.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>doug@metpak.com</a>
+            </div>
+          </div>
+          <div class="lc-row">
+            <div class="barcode" aria-hidden="true"></div>
+            <div class="bc-txt" aria-hidden="true"><span>MET-PAK</span><span>FORT WAYNE IN</span></div>
+          </div>
+        </div>
+
+        <div class="hours-card rv d1">
+          <span class="status" id="status"><i></i><span>Plant hours</span></span>
+          <h3 style="margin-bottom:.4rem">Plant hours</h3>
+          <table class="hours" id="hours">
+            <tbody>
+              <tr data-d="1"><td>Monday</td><td>6:30 am – 4:00 pm</td></tr>
+              <tr data-d="2"><td>Tuesday</td><td>6:30 am – 4:00 pm</td></tr>
+              <tr data-d="3"><td>Wednesday</td><td>6:30 am – 4:00 pm</td></tr>
+              <tr data-d="4"><td>Thursday</td><td>6:30 am – 4:00 pm</td></tr>
+              <tr data-d="5"><td>Friday</td><td>6:30 am – 12:00 pm</td></tr>
+              <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+              <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <div class="c-actions">
+            <a class="btn btn-ink" href="tel:+12604202217">Call the office</a>
+            <a class="btn btn-line" href="mailto:doug@metpak.com?subject=Packaging%20quote%20request">Email us</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Met-Pak+Specialties+9910+Airport+Dr+Fort+Wayne+IN+46809" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-wm" aria-hidden="true">MET-PAK</p>
+    <div class="foot-grid">
+      <div>
+        <h3>Met-Pak Specialties Inc.</h3>
+        <p style="color:var(--on-ink-mute);max-width:24rem">Corrugated and plastic packaging designs for export and domestic shipping. A committed J.I.T. supplier in Fort Wayne, Indiana since 1996.</p>
+      </div>
+      <div>
+        <h3>Products</h3>
+        <ul><li><a href="#products">Set-up boxes</a></li><li><a href="#products">Partitions</a></li><li><a href="#products">Crates + pallets</a></li><li><a href="#products">Plastic corrugated</a></li></ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul><li><a href="#jit">Just in time</a></li><li><a href="#export">Export</a></li><li><a href="#quote">Request a quote</a></li><li><a href="#contact">Hours + directions</a></li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li><a href="tel:+12604202217">(260) 420-2217</a></li><li><a href="mailto:doug@metpak.com">doug@metpak.com</a></li><li><span>9910 Airport Dr, Fort Wayne, IN 46809</span></li></ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 Met-Pak Specialties Inc. · Concept preview made for Met-Pak Specialties Inc by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website. Product and shop photos: Met-Pak Specialties. Warehouse background photo: Unsplash.</p>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn-ghost" href="tel:+12604202217" aria-label="Call Met-Pak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="btn btn-ghost" href="mailto:doug@metpak.com?subject=Packaging%20quote%20request" aria-label="Email Met-Pak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+  <a class="btn btn-kraft" href="#quote">Get a quote</a>
+</div>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add('js');
+  function clamp(v,a,b){return v<a?a:v>b?b:v}
+  function seg(p,a,b){return clamp((p-a)/(b-a),0,1)}
+  function eio(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+  function eout(t){return 1-Math.pow(1-t,3)}
+  function ein(t){return t*t*t}
+
+  /* mobile: move the box stage between the headline and the lead */
+  var stage=d.getElementById('stage'), slot=d.querySelector('.stage-m'), grid=d.querySelector('.hero-grid');
+  var mq=matchMedia('(min-width:980px)');
+  function place(){ if(mq.matches){ if(stage.parentNode!==grid) grid.appendChild(stage);} else { if(stage.parentNode!==slot.parentNode) slot.parentNode.insertBefore(stage,slot);} }
+  place(); if(mq.addEventListener) mq.addEventListener('change',place); else if(mq.addListener) mq.addListener(place);
+
+  /* box build */
+  var box=d.getElementById('box'), replay=d.getElementById('replay'), busy=false;
+  if(reduce){ box.classList.add('built'); }
+  else { setTimeout(function(){ requestAnimationFrame(function(){ box.classList.add('built'); }); }, 380); }
+  replay.addEventListener('click',function(){
+    if(busy) return; busy=true;
+    if(reduce){ busy=false; return; }
+    box.classList.remove('built');
+    setTimeout(function(){ box.classList.add('built'); busy=false; }, 2300);
+  });
+
+  /* menu */
+  var menuBtn=d.getElementById('menuBtn'), mmenu=d.getElementById('mmenu');
+  function setMenu(open){ root.classList.toggle('menu-open',open); menuBtn.setAttribute('aria-expanded',open?'true':'false'); menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu'); }
+  menuBtn.addEventListener('click',function(){ setMenu(!root.classList.contains('menu-open')); });
+  mmenu.addEventListener('click',function(e){ if(e.target.closest('a')) setMenu(false); });
+  d.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  /* reveals */
+  var rvs=[].slice.call(d.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -8% 0px',threshold:.12});
+    rvs.forEach(function(el){ io.observe(el); });
+  } else { rvs.forEach(function(el){ el.classList.add('is-in'); }); }
+
+  /* count up */
+  var yrs=d.getElementById('yrs');
+  if('IntersectionObserver' in window && !reduce){
+    var cio=new IntersectionObserver(function(es){ if(es[0].isIntersecting){ cio.disconnect(); var t0=performance.now(); (function tick(t){ var k=clamp((t-t0)/1300,0,1); yrs.textContent=Math.round(30*eout(k)); if(k<1) requestAnimationFrame(tick); })(t0); } },{threshold:.5});
+    yrs.textContent='0'; cio.observe(yrs);
+  }
+
+  /* scroll-driven bits */
+  var nav=d.getElementById('nav'), mbar=d.getElementById('mbar'), hero=d.getElementById('top'), spin=d.getElementById('spin');
+  var jit=d.getElementById('jit'), pin=jit.querySelector('.jit-pin');
+  var boxes=[].slice.call(d.querySelectorAll('#bx > g')), wrapf=d.getElementById('wrapf'), straps=d.getElementById('straps');
+  var pal=d.getElementById('pal'), truck=d.getElementById('truck'), wheels=[].slice.call(truck.querySelectorAll('.wheel')), ontime=d.getElementById('ontime');
+  var steps=[].slice.call(d.querySelectorAll('.step')), fills=[].slice.call(d.querySelectorAll('.rail i'));
+  var promise=d.getElementById('promise'), prBg=d.getElementById('prBg'), l1=d.getElementById('prL1'), l2=d.getElementById('prL2');
+  var lastStep=-1;
+
+  var stageEl=d.querySelector('.jit-stage'), svgEl=d.getElementById('scene');
+  function camera(p){
+    if(mq.matches){ svgEl.style.transform=''; return; }
+    var cw=stageEl.clientWidth, sw=svgEl.getBoundingClientRect().width;
+    var focus=266+268*eio(seg(p,.45,.62));
+    var x=clamp(-(focus/800*sw-cw/2),cw-sw,0);
+    svgEl.style.transform='translateX('+x.toFixed(1)+'px)';
+  }
+  function scene(p){
+    camera(p);
+    boxes.forEach(function(b,i){
+      var s=.03+i*.036, t=eout(seg(p,s,s+.08));
+      b.style.transform='translateY('+(-240*(1-t)).toFixed(1)+'px)';
+      b.style.opacity=t>0?1:0;
+    });
+    var w=eio(seg(p,.29,.41));
+    wrapf.style.transform='scaleY('+w.toFixed(3)+')'; wrapf.style.opacity=w>0?1:0;
+    var st=eout(seg(p,.39,.46));
+    straps.style.transform='scaleY('+st.toFixed(3)+')'; straps.style.opacity=st>0?1:0;
+    var tin=eout(seg(p,.47,.62)), tout=ein(seg(p,.76,.92));
+    var tx=560*(1-tin)+760*tout;
+    truck.style.transform='translateX('+tx.toFixed(1)+'px)';
+    var rot=(tx/16)*57.3;
+    wheels.forEach(function(wh){ wh.style.transform='rotate('+rot.toFixed(1)+'deg)'; });
+    var sl=eio(seg(p,.63,.74));
+    pal.style.transform='translateX('+(200*sl+760*tout).toFixed(1)+'px)';
+    pal.style.opacity=p>.755?0:1;
+    var ot=seg(p,.87,.94);
+    ontime.style.opacity=ot>0?1:0;
+    ontime.style.transform='rotate(-6deg) scale('+(1.6-.6*eout(ot)).toFixed(3)+')';
+    var si=p<.29?0:p<.47?1:2;
+    if(si!==lastStep){ steps.forEach(function(s,i){ s.classList.toggle('on',i===si); }); lastStep=si; }
+    fills[0].style.transform='scaleX('+seg(p,0,.29).toFixed(3)+')';
+    fills[1].style.transform='scaleX('+seg(p,.29,.47).toFixed(3)+')';
+    fills[2].style.transform='scaleX('+seg(p,.47,.95).toFixed(3)+')';
+  }
+
+  var ticking=false;
+  function frame(){
+    ticking=false;
+    var y=window.scrollY||window.pageYOffset, vh=window.innerHeight, hh=hero.offsetHeight;
+    nav.classList.toggle('solid',y>10);
+    mbar.classList.toggle('show',y>hh*.55);
+    if(reduce) return;
+    if(y<hh*1.2) spin.style.setProperty('--spin',(clamp(y/hh,0,1)*-70).toFixed(2)+'deg');
+    var r=jit.getBoundingClientRect();
+    if(r.top<vh && r.bottom>0){
+      var total=jit.offsetHeight-pin.offsetHeight;
+      scene(clamp(-r.top/total,0,1));
+    }
+    var pr=promise.getBoundingClientRect();
+    if(pr.top<vh && pr.bottom>0){
+      var q=clamp((vh-pr.top)/(vh+pr.height),0,1);
+      var x=(.5-q)*22;
+      l1.style.transform='translateX('+(-x).toFixed(2)+'vw)';
+      l2.style.transform='translateX('+x.toFixed(2)+'vw)';
+      prBg.style.transform='translateY('+((q-.5)*-7).toFixed(2)+'%) scale(1.08)';
+    }
+  }
+  function onScroll(){ if(!ticking){ ticking=true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  if(reduce){ scene(.62); fills.forEach(function(f){ f.style.transform='scaleX(1)'; }); }
+  frame();
+
+  /* hours + open status (Fort Wayne time) */
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+    var o={}; parts.forEach(function(x){ o[x.type]=x.value; });
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}, day=map[o.weekday], mins=(+o.hour%24)*60+(+o.minute);
+    var sched={1:[390,960],2:[390,960],3:[390,960],4:[390,960],5:[390,720]};
+    var row=d.querySelector('#hours tr[data-d="'+day+'"]'); if(row) row.classList.add('today');
+    var st=d.getElementById('status'), txt=st.querySelector('span'), h=sched[day];
+    if(h && mins>=h[0] && mins<h[1]){ st.classList.add('open'); txt.textContent='Open now · until '+(day===5?'12:00 pm':'4:00 pm'); }
+    else {
+      var nd=day, n=0; if(!(h && mins<h[0])){ do{ nd=(nd+1)%7; n++; }while(!sched[nd] && n<8); }
+      var names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+      txt.textContent='Closed now · opens '+(nd===day?'today':names[nd])+' 6:30 am';
+    }
+  }catch(e){}
+
+  /* preview form */
+  var form=d.getElementById('rfq'), sent=d.getElementById('sent'), file=d.getElementById('f-file'), fn=d.getElementById('fn');
+  file.addEventListener('change',function(){ fn.textContent=file.files&&file.files[0]?file.files[0].name:'Attach a PDF, DWG or photo'; });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    sent.classList.remove('show'); void sent.offsetWidth; sent.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
