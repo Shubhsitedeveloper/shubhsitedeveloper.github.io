@@ -143,13 +143,13 @@ p{margin:0}
 .steps li.done{opacity:.6}
 .rig-art{position:relative;align-self:stretch;min-height:0}
 .rig-art svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;overflow:visible}
-.hud{position:absolute;right:var(--gut);top:calc(var(--ribbon) + var(--nav) + 22px);z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font:600 .68rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#e8dcc8}
+.hud{position:absolute;right:var(--gut);top:calc(var(--ribbon) + var(--nav) + 22px);z-index:3;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 .68rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#e8dcc8}
 .hud b{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem .8rem;border-radius:999px;background:rgba(16,13,11,.62);border:1px solid rgba(243,234,217,.2);font-size:.78rem;letter-spacing:.1em;transition:color .3s,border-color .3s}
 .hud b i{width:9px;height:9px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
 .hud b.risk{color:#ff6b7d;border-color:rgba(255,107,125,.5)}
 .hud b.work{color:#ffc46b;border-color:rgba(255,196,107,.5)}
 .hud b.clear{color:var(--ok);border-color:rgba(95,207,134,.55)}
-.stamp{position:absolute;left:56%;top:26%;z-index:3;transform:translate(-50%,-50%) rotate(-8deg) scale(1.6);opacity:0;font:800 clamp(1.6rem,4.6vw,3rem)/1 var(--sans);font-stretch:75%;text-transform:uppercase;color:var(--ok);border:4px solid var(--ok);padding:.35em .55em;border-radius:12px;background:rgba(16,13,11,.5);transition:opacity .35s,transform .5s var(--swing);white-space:nowrap;pointer-events:none}
+.stamp{position:absolute;left:70%;top:72%;z-index:4;transform:translate(-50%,-50%) rotate(-8deg) scale(1.6);opacity:0;font:800 clamp(1.6rem,4.6vw,3rem)/1 var(--sans);font-stretch:75%;text-transform:uppercase;color:var(--ok);border:4px solid var(--ok);padding:.35em .55em;border-radius:12px;background:rgba(16,13,11,.5);transition:opacity .35s,transform .5s var(--swing);white-space:nowrap;pointer-events:none}
 .stamp.on{opacity:1;transform:translate(-50%,-50%) rotate(-8deg) scale(1)}
 .rig-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(0,0,0,.35);z-index:3}
 .rig-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--crimson),#ffb36b);transform-origin:left;transform:scaleX(0)}
@@ -207,7 +207,11 @@ p{margin:0}
 .disc-wrap .ring.on{transform:none;opacity:1}
 .disc-year{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;text-align:center}
 .disc-year b{display:block;font:800 clamp(3.2rem,10vw,6.4rem)/.85 var(--sans);font-stretch:75%;color:#3a2412;letter-spacing:-.03em;font-variant-numeric:tabular-nums;text-shadow:0 1px 0 rgba(255,235,200,.45)}
-.disc-year small{display:block;margin-top:.5rem;font:600 .72rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#5b3a1f}
+.disc-year small{display:block;margin-top:.5rem;font:600 .72rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#5b3a1f;transition:color .3s}
+.disc-year b{transition:color .3s,text-shadow .3s}
+.disc-year.lit b{color:var(--cream);text-shadow:0 2px 18px rgba(0,0,0,.8)}
+.disc-year.lit small{color:var(--wood);background:rgba(16,13,11,.78);padding:.4em .7em;border-radius:99px;display:inline-block}
+#puff circle{fill:#d9c39a}
 .mile{list-style:none;margin:2.2rem 0 0;padding:0;display:grid;gap:2px}
 .mile li{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line2);opacity:.3;transition:opacity .5s,transform .6s var(--ease);transform:translateX(-8px)}
 .mile li.on{opacity:1;transform:none}
@@ -343,7 +347,6 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
   .steps li.done{opacity:0}
   .steps li.on{opacity:1;transform:none}
   .rig-art{margin:0 -8px 84px}
-  .hud{top:auto;bottom:96px;right:14px}
   .gal-pin{position:relative;height:auto;padding:100px 0}
   .gal-track{overflow-x:auto;width:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:6px}
   .gal-track::-webkit-scrollbar{display:none}
@@ -549,6 +552,7 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
             </g>
             <!-- cut flash + dust -->
             <g id="dust" fill="#f3d9a8"></g>
+            <g id="puff"></g>
             <!-- climber -->
             <g id="climber" transform="translate(212 590) scale(1.6)">
               <circle cx="0" cy="-17" r="5.2" fill="#c92a40"/>
@@ -556,9 +560,9 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
               <rect x="-17" y="-5" width="9" height="5" rx="1.5" fill="#f08a24"/>
             </g>
           </svg>
-          <div class="stamp" id="stamp" aria-hidden="true">Roof: untouched</div>
         </div>
       </div>
+      <div class="stamp" id="stamp" aria-hidden="true">Roof: untouched</div>
       <div class="rig-bar" aria-hidden="true"><i id="rig-bar"></i></div>
     </div>
   </section>
@@ -567,7 +571,7 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
   <section class="sec cream" id="services" aria-labelledby="svc-h">
     <div class="wrap">
       <div class="head">
-        <div class="rv"><span class="kicker">What we take on</span><h2 id="svc-h">The trees other crews walk away from</h2></div>
+        <div class="rv"><span class="kicker">What we take on</span><h2 id="svc-h">Big, dead, leaning, over the roof</h2></div>
         <p class="lead rv d1">Sheltons provides quality tree work at a reasonable price, with a specialty in hazardous and dangerous removals. Here is what the crew handles across Fort Wayne and Northeast Indiana.</p>
       </div>
       <div class="svc-stack" id="stack">
@@ -638,7 +642,7 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
         </div>
         <div class="disc-wrap">
           <svg viewBox="0 0 400 400" id="disc" aria-hidden="true"></svg>
-          <div class="disc-year" aria-hidden="true"><div><b id="yr">1983</b><small id="yr-s">Ring 1 of 43</small></div></div>
+          <div class="disc-year" id="disc-year" aria-hidden="true"><div><b id="yr">1983</b><small id="yr-s">Ring 1 of 43</small></div></div>
         </div>
       </div>
     </div>
@@ -682,11 +686,11 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
           <div class="rv-meta"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span><span class="who">Michael W.</span><span class="src">Yelp · Aug 2026</span></div>
         </blockquote>
         <blockquote class="rv-card rv d1">
-          <q>Shelton's Tree Service did an excellent job taking down a very tall, old, thorny olive tree in a tight space. They left our yard looking great and I highly recommend them!</q>
+          <q>Shelton's Tree Service did an excellent job taking down a very tall, old, thorny olive tree in a tight space. They left our yard looking great and I highly recommend them! Their communication was…</q>
           <div class="rv-meta"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span><span class="who">Julie R.</span><span class="src">Customer review · Yelp · Jun 2026</span></div>
         </blockquote>
         <blockquote class="rv-card rv d2">
-          <q>Excellent job - responsive during the quote process, arrived on schedule, and the team did a terrific job removing a downed tree and grinding out the stump.</q>
+          <q>Excellent job - responsive during the quote process, arrived on schedule, and the team did a terrific job removing a downed tree and grinding out the stump.  Very happy with the entire experience,…</q>
           <div class="rv-meta"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span><span class="who">Greg D.</span><span class="src">Customer review · Yelp · Sep 2020</span></div>
         </blockquote>
       </div>
@@ -703,7 +707,7 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
       </figure>
       <div class="fam-copy">
         <span class="kicker rv">Family owned &amp; operated</span>
-        <h2 id="fam-h" class="rv d1">Same name on the truck <span>since 1983.</span></h2>
+        <h2 id="fam-h" class="rv d1">Family owned. <span>Since 1983.</span></h2>
         <p class="lead rv d2">Sheltons Tree Service is family owned and operated, today led by owner Tyler Shelton. Over 40 years of experience, expert climbers and an experienced arborist on staff.</p>
         <p class="lead rv d2">The goal on every job is simple: that you are completely satisfied with the end result, and that the work makes your home and the whole neighborhood look better.</p>
         <div class="facts rv d3">
@@ -755,7 +759,7 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
     <div class="wrap">
       <div class="head">
         <div class="rv"><span class="kicker">Get in touch</span><h2 id="vis-h">Fort Wayne's tree crew</h2></div>
-        <p class="lead rv d1">Based on W Wallen Road on the north side of Fort Wayne, serving the city and outlying areas.</p>
+        <p class="lead rv d1">Based on W Wallen Road in Fort Wayne, serving the city and the outlying areas.</p>
       </div>
       <div class="visit-grid">
         <div class="vcard rv">
@@ -878,12 +882,13 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
     ck.setAttribute('stroke','#7a5130'); ck.setAttribute('stroke-width','1.6'); ck.setAttribute('fill','none'); ck.setAttribute('opacity','.55'); ck.setAttribute('class','ring'); ck.id='checks';
     disc.appendChild(ck);
   })();
-  var ringsSec=d.getElementById('since'), yr=d.getElementById('yr'), yrs=d.getElementById('yr-s'), miles=d.querySelectorAll('#mile li'), lastRing=-1;
+  var dy=d.getElementById('disc-year'), ringsSec=d.getElementById('since'), yr=d.getElementById('yr'), yrs=d.getElementById('yr-s'), miles=d.querySelectorAll('#mile li'), lastRing=-1;
   function setRings(n){
     if(n===lastRing) return; lastRing=n;
     for(var i=0;i<=N;i++) rings[i].classList.toggle('on',i<=n);
     rings.bark.forEach(function(b){b.classList.toggle('on',n>=N)});
     d.getElementById('checks').classList.toggle('on',n>=N);
+    dy.classList.toggle('lit',n<20);
     yr.textContent=1983+n; yrs.textContent=n>=N?'43 years in business':'Ring '+(n+1)+' of 43';
     miles.forEach(function(li){li.classList.toggle('on',n>=+li.dataset.y)});
   }
@@ -898,6 +903,25 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
   for(var i=0;i<28;i++){
     var c=d.createElementNS(NS,'circle'); c.setAttribute('r',(1+Math.random()*1.6).toFixed(1)); c.setAttribute('opacity','0'); dust.appendChild(c);
     dots.push({el:c,b:i/28*.75,vx:6+Math.random()*34,vy:-10-Math.random()*18,g:70+Math.random()*60});
+  }
+  var puffs=[], puffG=d.getElementById('puff');
+  for(var i=0;i<16;i++){
+    var c=d.createElementNS(NS,'circle'); c.setAttribute('r',(3+Math.random()*4).toFixed(1)); c.setAttribute('opacity','0'); puffG.appendChild(c);
+    puffs.push({el:c,dx:(i/15-.5)*260*(.6+Math.random()*.5),up:8+Math.random()*26});
+  }
+  /* keep the HUD over the roof and land the stamp on the house */
+  var stage=d.getElementById('rig-stage'), house=d.getElementById('house'), hudBox=hud.parentNode;
+  function placeMarks(){
+    var st=stage.getBoundingClientRect(), h=house.getBoundingClientRect();
+    if(!h.width) return;
+    var cx=h.left+h.width/2-st.left, top=h.top-st.top;
+    var hw=hudBox.offsetWidth, hh=hudBox.offsetHeight;
+    hudBox.style.right='auto'; hudBox.style.bottom='auto';
+    hudBox.style.left=clamp(cx-hw/2,10,st.width-hw-10).toFixed(0)+'px';
+    hudBox.style.top=Math.max(10,top-hh-14).toFixed(0)+'px';
+    var sw=stamp.offsetWidth;
+    stamp.style.left=clamp(cx,sw/2+14,st.width-sw/2-14).toFixed(0)+'px';
+    stamp.style.top=(top+h.height*.6).toFixed(0)+'px';
   }
   function line(el,ax,ay,bx,by,k){
     var dx=bx-ax, dy=by-ay, len=Math.sqrt(dx*dx+dy*dy)*k, ang=Math.atan2(-dx,dy)*180/Math.PI;
@@ -945,6 +969,11 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
     var h=p<.32?'risk':p<.86?'work':'clear';
     if(h!==lastHud){hud.className=h;hudT.textContent=h==='risk'?'At risk':h==='work'?(p<.52?'Rigged':'Lowering'):'Clear';lastHud=h;}
     if(h==='work') hudT.textContent=p<.52?'Rigged':'Lowering';
+    var pk=seg(p,.885,.95);
+    for(var j=0;j<puffs.length;j++){var q=puffs[j];
+      if(pk<=0||pk>=1){q.el.setAttribute('opacity','0');continue;}
+      q.el.setAttribute('transform','translate('+(318+q.dx*pk).toFixed(1)+' '+(652-q.up*Math.sin(pk*Math.PI)).toFixed(1)+') scale('+(1+pk*1.3).toFixed(2)+')');
+      q.el.setAttribute('opacity',(.5*(1-pk)).toFixed(2));}
     stamp.classList.toggle('on',p>.9);
     rigBar.style.transform='scaleX('+p.toFixed(3)+')';
   }
@@ -985,8 +1014,10 @@ footer{background:#000;color:#a3968a;padding:80px 0 40px;font-size:.95rem;overfl
     if(sr.bottom>0&&sr.top<vh) stormBg.style.transform='translate3d(0,'+((sr.top+sr.height/2-vh/2)*-.12).toFixed(1)+'px,0)';
   }
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
-  window.addEventListener('resize',function(){sizeGal();onScroll();});
-  window.addEventListener('load',function(){sizeGal();onScroll();});
+  window.addEventListener('resize',function(){sizeGal();placeMarks();onScroll();});
+  window.addEventListener('load',function(){sizeGal();placeMarks();onScroll();});
+  if(d.fonts&&d.fonts.ready) d.fonts.ready.then(placeMarks);
+  placeMarks();
   sizeGal(); setScene(0); setRings(0); onScroll();
   if(reduce){setScene(1);setRings(N);}
 

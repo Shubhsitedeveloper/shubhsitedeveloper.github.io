@@ -369,7 +369,7 @@ footer{background:#000;color:#9a978f;padding:80px 0 40px;font-size:.95rem;overfl
   .checks{grid-template-columns:1fr}
   .why{grid-template-columns:1fr;gap:1.2rem;margin-top:2.6rem}
   .shops{height:260vh}
-  .shops-stage{align-items:flex-start;padding:calc(var(--ribbon) + var(--nav) + 10px) 0 88px}
+  .shops-stage{align-items:flex-start;padding:calc(var(--ribbon) + var(--nav) + 10px) 0 16px}
   .h2-more{display:none}
   .shop-card .hrs{grid-template-columns:auto 1fr auto 1fr;gap:.1rem .5rem}
   .shop-card .row{flex-wrap:nowrap}
@@ -402,8 +402,18 @@ footer{background:#000;color:#9a978f;padding:80px 0 40px;font-size:.95rem;overfl
 }
 .swipe-hint{display:none;font:600 .58rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted);margin-top:1rem;text-align:center}
 @media (max-height:700px) and (max-width:720px){
-  .map-box svg{max-height:28svh}
+  .map-box svg{max-height:25svh}
   .shops-head h2{font-size:1.7rem}
+  .shops-head .tag{display:none}
+  .shop-card .hrs{font-size:.8rem}
+}
+@media (min-width:721px) and (max-height:860px){
+  .shops-head .h2-more{display:none}
+  .shops-head h2{font-size:clamp(2rem,3.2vw,2.8rem)}
+  .shops-head .lead{margin-top:.6rem!important}
+  .shop-switch{margin:1rem 0 .9rem}
+  .shop-card{padding:1.1rem 1.3rem 1.2rem}
+  .shop-card .hrs{margin:.6rem 0 .8rem}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
@@ -586,7 +596,7 @@ footer{background:#000;color:#9a978f;padding:80px 0 40px;font-size:.95rem;overfl
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Precision wheel torque</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Alignment check</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Rotations and rebalancing</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Flat and puncture repair</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Tire repairs</li>
             </ul>
           </div>
         </div>
@@ -690,7 +700,7 @@ footer{background:#000;color:#9a978f;padding:80px 0 40px;font-size:.95rem;overfl
             <text class="rlabel" x="328" y="268" transform="rotate(14 328 268)">Maumee River</text>
             <g class="pin on" id="pin-0" transform="translate(240 92)"><circle class="ring" r="14"/><circle class="dot" r="8"/><text x="-16" y="4" text-anchor="end">NORTH</text></g>
             <g class="pin" id="pin-1" transform="translate(62 330)"><circle class="ring" r="14"/><circle class="dot" r="8"/><text x="0" y="-18" text-anchor="middle">WEST</text></g>
-            <g id="mtire" class="mtire"><use href="#i-tire" x="-15" y="-15" width="30" height="30"/></g>
+            <g id="mtire" class="mtire"><use href="#i-tire" x="-21" y="-21" width="42" height="42"/></g>
           </svg>
           <span class="map-note">Schematic, not to scale</span>
         </div>
@@ -812,18 +822,19 @@ footer{background:#000;color:#9a978f;padding:80px 0 40px;font-size:.95rem;overfl
     var mins=(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10), day=o.weekday;
     var open=false, txt='';
     if(['Mon','Tue','Wed','Thu','Fri'].indexOf(day)>-1){open=mins>=480&&mins<1050;txt=open?'Open now · until 5:30 pm':'Closed now · opens 8 am';}
-    else if(day==='Sat'){open=mins>=480&&mins<720;txt=open?'Open now · until noon':'Closed now · Mon 8 am';}
+    else if(day==='Sat'){open=mins>=480&&mins<720;txt=open?'West shop open · until noon':'Closed now · Mon 8 am';}
     else {txt='Closed Sunday · Mon 8 am';}
-    if(mins<480&&day!=='Sun') txt='Opens today at 8 am';
+    if(mins<480&&day!=='Sun') txt=day==='Sat'?'West shop opens at 8 am':'Opens today at 8 am';
     var st=d.getElementById('status'); st.classList.toggle('open',open); st.querySelector('span').textContent=txt;
   }catch(e){}
 
   /* nav + mobile bar */
-  var nav=d.getElementById('nav'), mbar=d.getElementById('mbar');
+  var nav=d.getElementById('nav'), mbar=d.getElementById('mbar'), shopsEl=d.getElementById('shops');
   function onScrollUI(){
     var y=w.scrollY||w.pageYOffset;
     nav.classList.toggle('solid',y>20);
-    mbar.classList.toggle('show',y>w.innerHeight*.6);
+    var sr=shopsEl.getBoundingClientRect(); var pinned=sr.top<=1&&sr.bottom>=w.innerHeight-1;
+    mbar.classList.toggle('show',y>w.innerHeight*.6&&!pinned);
   }
 
   /* reveals */
@@ -901,9 +912,9 @@ footer{background:#000;color:#9a978f;padding:80px 0 40px;font-size:.95rem;overfl
     var q=Math.max(0,Math.min(1,(p-.12)/.7));
     q=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2;
     var len=q*L, pt=route.getPointAtLength(len);
-    mtire.style.transform='translate('+pt.x+'px,'+pt.y+'px) rotate('+(-len/15*57.2958)+'deg)';
+    mtire.style.transform='translate('+pt.x+'px,'+pt.y+'px) rotate('+(-len/21*57.2958)+'deg)';
     reveal.style.strokeDashoffset=L-len;
-    setShop(q>.6?1:0);
+    setShop(q>.74?1:0);
   }
   sw.forEach(function(b,i){b.addEventListener('click',function(){
     var top=shops.offsetTop, span=shops.offsetHeight-w.innerHeight;

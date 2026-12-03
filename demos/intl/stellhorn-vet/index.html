@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stellhorn Veterinary Hospital | Family vet in Fort Wayne, IN since 1977</title>
+<meta name="description" content="Stellhorn Veterinary Hospital on Stellhorn Rd, Fort Wayne: wellness exams, vaccinations, dental care, surgery, diagnostics and boarding for dogs and cats. Call (260) 485-2888.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f6efe3">
+<meta property="og:title" content="Stellhorn Veterinary Hospital | Fort Wayne family vet since 1977">
+<meta property="og:description" content="Wellness, vaccines, dental, surgery, diagnostics and boarding on Stellhorn Rd, Fort Wayne.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2324493a'/%3E%3Cg fill='%23ff6b3d'%3E%3Cellipse cx='32' cy='40' rx='11' ry='9'/%3E%3Cellipse cx='18' cy='27' rx='5' ry='6.5'/%3E%3Cellipse cx='27' cy='18' rx='5' ry='6.5'/%3E%3Cellipse cx='37' cy='18' rx='5' ry='6.5'/%3E%3Cellipse cx='46' cy='27' rx='5' ry='6.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Figtree:wght@400..800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 861px)">
+<style>
+:root{
+  --cream:#f6efe3; --cream2:#efe4d1; --paper:#fffaf2; --ink:#1b2a21; --muted:#5a685e; --line:#e2d6c1;
+  --green:#24493a; --green2:#1a382c; --green-ink:#eef3ea; --sage:#a9c8b0;
+  --tang:#ff6b3d; --tang-hot:#ff835a; --tang-ink:#2b0e03; --tang-soft:#ffe1d3;
+  --ribbon:34px; --nav:68px; --gut:20px; --wrap:1240px;
+  --ease:cubic-bezier(.2,.75,.15,1); --spring:cubic-bezier(.34,1.45,.5,1);
+  --serif:"Fraunces",Georgia,serif; --sans:"Figtree",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+@supports (overflow:clip){body{overflow-x:clip}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:600;letter-spacing:-.025em;line-height:1}
+h2{font-size:clamp(2.4rem,6.4vw,5rem)}
+h3{font-size:1.3rem;font-weight:650;letter-spacing:-.01em;line-height:1.15;font-variation-settings:"SOFT" 100,"opsz" 36}
+p{margin:0}
+em{font-style:italic}
+h2 em{color:var(--tang);font-weight:inherit}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.kick{display:inline-flex;align-items:center;gap:.55rem;font:700 .78rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin-bottom:1.1rem}
+.kick svg{width:16px;height:16px;fill:var(--tang)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:34rem}
+.ph{background:#fff1a8;color:#4d3d00;border-radius:5px;padding:.08em .42em;font:700 .66rem/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;vertical-align:middle;white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--tang);color:var(--tang-ink);padding:.7rem 1rem;border-radius:10px;font-weight:700}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--tang);outline-offset:3px;border-radius:8px}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:95;background:var(--green2);color:#d9e4dc;font-size:.76rem;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 14px}
+.ribbon a{color:#ffb08f;font-weight:700;text-decoration:none}
+.ribbon a:hover{text-decoration:underline}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:0 1.5rem;border-radius:999px;border:0;font-weight:750;font-size:1.02rem;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .25s var(--ease),background-color .2s,box-shadow .3s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn-tang{background:var(--tang);color:var(--tang-ink);box-shadow:0 12px 28px -12px rgba(255,107,61,.9)}
+.btn-tang:hover{background:var(--tang-hot);box-shadow:0 16px 36px -12px rgba(255,107,61,.95)}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+.btn-cream{background:var(--cream);color:var(--green2)}
+.btn-cream:hover{background:#fff}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:90;height:var(--nav);transition:background-color .3s,box-shadow .3s}
+.nav.solid{background:rgba(246,239,227,.86);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;min-height:44px}
+.logo-mark{width:42px;height:42px;flex:none}
+.logo-text{font:600 1.36rem/.9 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 72;letter-spacing:-.02em;color:var(--green2)}
+.logo-text small{display:block;font:700 .56rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.nav-links{display:flex;gap:1.9rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-weight:650;color:var(--muted);padding:.5rem 0;background:linear-gradient(var(--tang),var(--tang)) 0 100%/0 2px no-repeat;transition:background-size .3s var(--ease),color .2s}
+.nav-links a:hover{color:var(--ink);background-size:100% 2px}
+.nav .btn{min-height:46px;padding:0 1.15rem;font-size:.96rem}
+
+/* hero */
+.hero{position:relative;min-height:100svh;padding:calc(var(--ribbon) + var(--nav) + 28px) 0 56px;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;right:-12vw;top:8%;width:62vw;height:62vw;max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(circle,#f8d9c4 0%,rgba(248,217,196,0) 68%);opacity:.9}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:3.5rem;align-items:center}
+.status{display:inline-flex;align-items:center;gap:.55rem;font:700 .8rem/1 var(--sans);letter-spacing:.04em;padding:.6rem .9rem;border-radius:999px;background:var(--paper);border:1px solid var(--line);margin-bottom:1.5rem;color:var(--ink)}
+.status i{width:9px;height:9px;border-radius:50%;background:#9aa39c}
+.status.open i{background:#2fae62;box-shadow:0 0 0 4px rgba(47,174,98,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(47,174,98,0)}}
+.hero h1{font-size:clamp(3.3rem,8.2vw,7.6rem);line-height:.92;letter-spacing:-.04em;font-weight:560;margin-bottom:1.5rem;color:var(--green2)}
+.hero h1 .ln{display:block;overflow:hidden;padding:0 .04em .06em 0;margin-bottom:-.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:up 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.1s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.2s}
+.hero h1 em{color:var(--tang);font-weight:480;font-variation-settings:"SOFT" 100,"opsz" 144}
+@keyframes up{to{transform:none}}
+.fade{opacity:0;transform:translateY(18px);animation:fadeUp .9s var(--ease) both}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+.hero .lead{margin-bottom:2rem;animation-delay:.45s}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;animation-delay:.6s}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:2rem;font-weight:650;font-size:.95rem;color:var(--muted);animation-delay:.75s}
+.facts span{display:inline-flex;align-items:center;gap:.45rem}
+.facts b{color:var(--ink)}
+.facts .star{color:var(--tang)}
+
+.arch-wrap{position:relative;justify-self:end;width:100%;max-width:520px}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 34px 34px;overflow:hidden;background:var(--cream2);transform-origin:50% 100%;animation:archIn 1.3s .15s var(--ease) both;box-shadow:0 40px 80px -40px rgba(27,42,33,.45)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;animation:imgIn 1.6s .15s var(--ease) both}
+@keyframes archIn{from{transform:translateY(60px) scale(.82);opacity:0}to{transform:none;opacity:1}}
+@keyframes imgIn{from{transform:scale(1.28)}to{transform:scale(1)}}
+.arch-ring{position:absolute;inset:-14px -14px auto -14px;aspect-ratio:4/5;border-radius:999px 999px 44px 44px;border:2px dashed rgba(36,73,58,.28);pointer-events:none;animation:fadeIn 1s 1s both}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.badge{position:absolute;left:-28px;bottom:42px;width:128px;height:128px;border-radius:50%;background:var(--green);color:var(--green-ink);display:grid;place-items:center;text-align:center;box-shadow:0 20px 40px -18px rgba(0,0,0,.5);animation:pop .9s 1.1s var(--spring) both}
+.badge b{display:block;font:600 2.4rem/1 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.03em}
+.badge small{display:block;font:700 .62rem/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-top:4px}
+.badge svg.spin{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+@keyframes pop{from{transform:scale(0) rotate(-30deg)}to{transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* hero paw walk */
+.rate-chip{display:none}
+.walk{position:absolute;left:0;right:0;bottom:-6px;height:70px;pointer-events:none}
+.walk svg{position:absolute;width:26px;height:26px;fill:var(--tang);opacity:0;transform:rotate(var(--r,80deg)) scale(1.7);animation:stamp 4.4s calc(1.3s + var(--i)*.22s) both}
+@keyframes stamp{0%{opacity:0;transform:rotate(var(--r)) scale(1.7)}6%{opacity:.95;transform:rotate(var(--r)) scale(1)}55%{opacity:.85}100%{opacity:.16;transform:rotate(var(--r)) scale(1)}}
+
+/* marquee */
+.marq{background:var(--green);color:var(--green-ink);overflow:hidden;padding:1.05rem 0;border-block:1px solid var(--green2)}
+.marq-track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marq-track span{display:inline-flex;align-items:center;gap:1.4rem;padding-right:1.4rem;font:500 1.55rem/1 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 72;font-style:italic;white-space:nowrap}
+.marq-track svg{width:20px;height:20px;fill:var(--tang);flex:none}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* generations (signature) */
+.gen{position:relative;height:330svh;background:var(--paper)}
+.gen-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;padding:calc(var(--ribbon) + var(--nav) + 18px) 0 26px}
+.gen-grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.gt-box{position:relative;height:calc(2.05em + 1.9rem);font:500 clamp(3.2rem,5.6vw,6.2rem)/1 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.045em;color:var(--green2)}
+.gt{position:absolute;left:0;right:0;top:0;opacity:0;transform:translateY(.5em);transition:opacity .55s var(--ease),transform .75s var(--ease)}
+.gt em{color:var(--tang);font-weight:420}
+.gt small{display:block;font:700 .9rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
+.gen [data-ch].on{opacity:1;transform:none}
+.gq-box{position:relative;min-height:6.2em;margin-top:1.2rem;max-width:30rem}
+.gq{position:absolute;left:0;top:0;font:italic 400 1.35rem/1.4 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 36;color:var(--ink);opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .7s var(--ease)}
+.gq p::before{content:"\201C";color:var(--tang);margin-right:.05em}
+.gq p::after{content:"\201D";color:var(--tang)}
+.gq-src{font:600 .86rem/1.4 var(--sans);color:var(--muted);margin-top:.2rem}
+.gen-pics{position:relative;height:100%;max-height:600px;width:100%;max-width:480px;justify-self:end}
+.gp{position:absolute;inset:0;border-radius:999px 999px 30px 30px;overflow:hidden;opacity:0;transform:scale(1.06) translateY(20px);transition:opacity .7s var(--ease),transform 1s var(--ease);box-shadow:0 30px 70px -40px rgba(27,42,33,.5)}
+.gp img{width:100%;height:100%;object-fit:cover}
+.track{position:relative;margin-top:22px}
+.paws{position:relative;height:46px}
+.paws svg{position:absolute;top:0;width:22px;height:22px;fill:var(--tang);opacity:0;transform:translate(-50%,0) rotate(90deg) scale(1.8);transition:opacity .3s,transform .45s var(--spring)}
+.paws svg.dn{top:20px}
+.paws svg.on{opacity:.9;transform:translate(-50%,0) rotate(90deg) scale(1)}
+.stops{position:relative;display:flex;justify-content:space-between;border-top:2px dashed var(--line);padding-top:12px;margin-top:6px}
+.stops .fill{display:block;position:absolute;left:0;right:0;top:-2px;height:3px;border-radius:3px;background:var(--tang);transform-origin:0 50%;transform:scaleX(0)}
+.stops .walker{position:absolute;left:0;top:-15px;width:28px;height:28px;margin-left:-14px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 0 0 5px rgba(255,107,61,.22),0 8px 16px -6px rgba(27,42,33,.5);will-change:transform}
+.stops .walker svg{width:16px;height:16px;fill:var(--tang);transform:rotate(90deg)}
+.stops span{font:700 .78rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#a59c8c;transition:color .3s;display:inline-flex;align-items:center;gap:.45rem}
+.stops span i{width:10px;height:10px;border-radius:50%;background:var(--line);transition:background-color .3s,transform .4s var(--spring)}
+.stops span.on{color:var(--green)}
+.stops span.on i{background:var(--tang);transform:scale(1.3)}
+
+.story-q{background:var(--paper);padding:30px 0 110px}
+.story-q+.care{padding-top:110px}
+.bigq{max-width:62rem}
+.bigq blockquote{margin:0;font:400 clamp(1.7rem,3.6vw,3rem)/1.18 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 96;letter-spacing:-.02em;color:var(--green2)}
+.bigq blockquote em{color:var(--tang)}
+.who{display:flex;align-items:center;gap:.8rem;margin-top:1.6rem;font-weight:650;color:var(--muted);font-size:.95rem}
+.who .av{width:44px;height:44px;border-radius:50%;background:var(--tang-soft);color:var(--tang-ink);display:grid;place-items:center;font:700 1rem/1 var(--sans);flex:none}
+.who b{color:var(--ink);display:block}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}.rv.d5{transition-delay:.4s}
+
+/* care */
+.care{padding:130px 0}
+.care-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3.2rem}
+.care-head h2{max-width:13ch;color:var(--green2)}
+.care-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(220px,auto);gap:16px}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:1.7rem 1.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.4rem;transition:transform .35s var(--ease),box-shadow .35s,border-color .3s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 24px 40px -28px rgba(27,42,33,.4);border-color:#d3c5ab}
+.svc .ic{width:58px;height:58px;border-radius:18px;background:var(--tang-soft);display:grid;place-items:center;transition:transform .5s var(--spring)}
+.svc:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.svc .ic svg{width:30px;height:30px;stroke:var(--tang-ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc p{color:var(--muted);font-size:.98rem;margin-top:.45rem}
+.svc .n{font:600 .8rem/1 var(--sans);letter-spacing:.1em;color:#b0a591}
+.svc-photo{grid-column:span 2;grid-row:span 2;border-radius:26px;overflow:hidden;position:relative;background:#3a7bd5}
+.svc-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.svc-photo:hover img{transform:scale(1.03)}
+.svc-photo .over{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(255,250,242,.94);border-radius:18px;padding:1.1rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.svc-photo .over p{font:500 1.2rem/1.25 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 36;color:var(--green2)}
+.svc-photo .over .btn{min-height:48px;padding:0 1.1rem;font-size:.95rem}
+
+/* values: swinging pet tags */
+.values{background:var(--cream2);padding:120px 0 140px;overflow:hidden}
+.values .src{font-weight:650;color:var(--muted);font-size:.92rem;margin-top:1rem}
+.values blockquote{margin:0;max-width:48rem;font:400 clamp(1.5rem,3vw,2.4rem)/1.25 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 72;letter-spacing:-.015em;color:var(--green2)}
+.collar{position:relative;margin-top:3.6rem}
+.collar::before{content:"";position:absolute;left:-40px;right:-40px;top:8px;height:14px;border-radius:8px;background:var(--green);box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.tags{position:relative;display:flex;justify-content:space-between;gap:10px;list-style:none;margin:0;padding:0}
+.tags li{flex:1;display:flex;flex-direction:column;align-items:center;transform-origin:50% 14px;transform:rotate(-70deg);opacity:0}
+.values.in .tags li{animation:swing 2.2s calc(var(--i)*.13s) both}
+@keyframes swing{0%{transform:rotate(-70deg);opacity:0}12%{opacity:1}30%{transform:rotate(26deg)}48%{transform:rotate(-14deg)}64%{transform:rotate(7deg)}80%{transform:rotate(-3deg)}100%{transform:rotate(0);opacity:1}}
+.tags .ring{width:26px;height:26px;border-radius:50%;border:4px solid #c8b27a;background:transparent;margin-bottom:-6px;position:relative;z-index:1}
+.tags .tag.long{font-size:clamp(.7rem,1.25vw,1rem)}
+.tags .tag{width:min(150px,100%);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;padding:.6rem;font:600 clamp(.8rem,1.5vw,1.15rem)/1.05 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 36;color:var(--tang-ink);background:radial-gradient(circle at 32% 28%,#ffd0b8,var(--tang) 70%);box-shadow:inset 0 0 0 5px rgba(255,255,255,.35),0 14px 24px -14px rgba(43,14,3,.6)}
+.tags li:nth-child(even) .tag{background:radial-gradient(circle at 32% 28%,#cfe3d3,#7fae8c 72%);color:#0f2a1d}
+.tags li:nth-child(3n) .tag{background:radial-gradient(circle at 32% 28%,#fff6df,#e6c46e 72%);color:#3a2a00}
+
+/* doctor */
+.doc{background:var(--green);color:var(--green-ink);padding:130px 0;position:relative;overflow:hidden}
+.doc-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:center}
+.seal{position:relative;width:min(440px,100%);aspect-ratio:1;justify-self:center}
+.seal svg.txt{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
+.seal svg.txt text{font:700 13.4px var(--sans);letter-spacing:4.1px;fill:var(--sage);text-transform:uppercase}
+.seal .core{position:absolute;inset:17%;border-radius:50%;background:var(--green2);display:grid;place-items:center;text-align:center;box-shadow:inset 0 0 0 2px rgba(169,200,176,.25)}
+.seal .core b{display:block;font:500 clamp(2.5rem,5.4vw,4.2rem)/.95 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.05em;color:var(--cream)}
+.seal .core b em{color:var(--tang)}
+.seal .core small{display:block;font:700 .7rem/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-top:.6rem}
+.doc .kick{color:var(--sage)}
+.doc h2{color:var(--cream)}
+.doc h2 em{color:var(--tang);font-weight:420}
+.doc .lead{color:#c9d7cc;margin-top:1.3rem}
+.dq{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.2rem}
+.dq figure{margin:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:1.4rem}
+.dq blockquote{margin:0;font:italic 400 1.12rem/1.45 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 24;color:var(--cream)}
+.dq figcaption{margin-top:.9rem;font-size:.86rem;font-weight:650;color:var(--sage)}
+
+/* reviews */
+.revs{padding:130px 0}
+.rev-top{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.score b{display:block;font:500 clamp(5.5rem,13vw,10rem)/.82 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.06em;color:var(--green2)}
+.stars{position:relative;display:inline-block;font-size:1.5rem;letter-spacing:.12em;color:#ddd0b9;margin-top:.6rem}
+.stars i{position:absolute;inset:0 auto 0 0;width:94%;overflow:hidden;color:var(--tang);font-style:normal;white-space:nowrap}
+.score small{display:block;font-weight:650;color:var(--muted);font-size:.92rem;margin-top:.3rem}
+.rev-top h2{color:var(--green2);max-width:14ch}
+.rev-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.rev{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:2rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.6rem}
+.rev blockquote{margin:0;font:400 1.3rem/1.42 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 36;color:var(--ink)}
+.rev.big blockquote{font-size:1.55rem}
+.rev .who{margin-top:0}
+.rev-note{font-size:.86rem;color:var(--muted);margin-top:1.4rem}
+
+/* visit */
+.visit{background:var(--paper);padding:130px 0;border-top:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.visit h2{color:var(--green2)}
+.addr{font:500 1.6rem/1.2 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 48;margin:1.4rem 0 1.6rem;color:var(--ink)}
+.vbtns{display:flex;flex-wrap:wrap;gap:.7rem}
+.hours{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.hours li{display:flex;justify-content:space-between;padding:.95rem .2rem;border-bottom:1px solid var(--line);font-weight:600}
+.hours li span:last-child{color:var(--muted);font-variant-numeric:tabular-nums}
+.hours li.today{background:var(--tang-soft);border-radius:12px;padding:.95rem .9rem;border-bottom-color:transparent}
+.hours li.today span:first-child::after{content:"Today";margin-left:.6rem;font:800 .62rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--tang);color:var(--tang-ink);padding:.3rem .45rem;border-radius:6px;vertical-align:2px}
+.hours li.today span:last-child{color:var(--tang-ink)}
+.pay{margin-top:1.6rem;font-size:.95rem;color:var(--muted)}
+.pay b{color:var(--ink)}
+.mapcard{margin-top:2rem;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:#e9e0cd;position:relative;aspect-ratio:16/9}
+.mapcard svg{width:100%;height:100%;display:block}
+.pin{transform-origin:50% 100%;transform-box:fill-box;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+
+/* booking */
+.book{padding:130px 0}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start}
+.book h2{color:var(--green2)}
+.book-photo{margin-top:2rem;border-radius:999px 999px 26px 26px;overflow:hidden;aspect-ratio:4/4.4;max-width:420px}
+.book-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.book-photo:hover img{transform:scale(1.03)}
+.steps{list-style:none;margin:1.8rem 0 0;padding:0;display:grid;gap:.7rem}
+.steps li{display:flex;gap:.9rem;align-items:flex-start;font-weight:600}
+.steps li b{width:30px;height:30px;border-radius:50%;background:var(--green);color:var(--cream);display:grid;place-items:center;font-size:.85rem;flex:none}
+form.card{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:2rem;box-shadow:0 30px 60px -45px rgba(27,42,33,.5)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:.4rem;margin-bottom:14px}
+.f label,.f legend{font-weight:700;font-size:.9rem}
+.f input,.f select,.f textarea{min-height:52px;border:1.5px solid var(--line);border-radius:14px;background:#fff;padding:.7rem .95rem;font-size:16px;transition:border-color .2s,box-shadow .2s;width:100%}
+.f textarea{min-height:96px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px rgba(36,73,58,.14)}
+fieldset.f{border:0;padding:0;margin:0 0 14px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:inline-flex;align-items:center;gap:.4rem;min-height:48px;padding:0 1.1rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:650;transition:background-color .2s,border-color .2s,transform .2s var(--ease)}
+.seg span svg{width:18px;height:18px;fill:currentColor}
+.seg input:checked+span{background:var(--green);border-color:var(--green);color:var(--cream)}
+.seg input:focus-visible+span{outline:3px solid var(--tang);outline-offset:2px}
+.seg label:active span{transform:scale(.96)}
+.form-note{display:none;margin-top:1rem;align-items:flex-start;gap:.7rem;padding:1rem 1.1rem;border-radius:16px;background:#e3f1e6;color:#173a26;font-weight:650}
+.form-note.show{display:flex;animation:fadeUp .5s var(--ease) both}
+.form-note svg{width:22px;height:22px;flex:none}
+form .btn{width:100%;margin-top:.4rem}
+
+/* close */
+.close{position:relative;min-height:78svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;color:#fff;padding:120px 0 90px}
+.close img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.06);transition:transform 1.6s var(--ease)}
+.close.in img{transform:scale(1)}
+.close::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,30,23,0) 25%,rgba(18,30,23,.82) 100%)}
+.close h2{font-size:clamp(2.8rem,8vw,7rem);max-width:12ch;color:#fff;font-weight:520}
+.close h2 em{color:#ffb08f;font-weight:420}
+.close .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+
+/* footer */
+footer{background:var(--green2);color:#c9d7cc;padding:80px 0 40px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+.f-name{font:500 2.2rem/1 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 96;letter-spacing:-.02em;color:var(--cream)}
+footer h3{font:700 .74rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem}
+footer a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+footer a:hover{color:#ffb08f}
+footer p{margin-bottom:.2rem}
+.fine{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;padding-top:1.6rem;font-size:.85rem;color:#9fb3a5}
+.fine a{color:#ffb08f;display:inline;min-height:0}
+
+.mbar{display:none}
+
+@media (max-width:1100px){
+  .care-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-photo{grid-column:span 2;grid-row:span 1;min-height:340px}
+}
+@media (max-width:860px){
+  :root{--ribbon:42px;--nav:60px;--gut:18px}
+  body{font-size:16.5px}
+  .ribbon{font-size:.7rem}
+  .nav-links{display:none}
+  .nav .btn span{display:none}
+  .nav .btn{width:48px;height:48px;padding:0;min-height:48px}
+  .logo-text{font-size:1.2rem}
+  .logo-mark{width:38px;height:38px}
+  .hero{padding:calc(var(--ribbon) + var(--nav) + 14px) 0 34px;align-items:flex-start;min-height:auto}
+  .hero::before{width:120vw;height:120vw;right:-50vw;top:30%}
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem}
+  .status{margin-bottom:1rem}
+  .hero h1{font-size:clamp(2.9rem,13.4vw,4.4rem);margin-bottom:1rem}
+  .hero .lead{font-size:1.02rem;margin-bottom:1.3rem}
+  .hero .cta{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+  .hero .cta .btn{padding:0 .8rem;font-size:.98rem}
+  .facts{display:none}
+  .arch-wrap{justify-self:center;max-width:none;order:2}
+  .arch{aspect-ratio:5/4.1;border-radius:200px 200px 26px 26px}
+  .arch-ring{display:none}
+  .badge{width:96px;height:96px;left:auto;right:10px;bottom:auto;top:-22px}
+  .badge b{font-size:1.75rem}
+  .badge small{font-size:.52rem}
+  .walk{bottom:-14px}
+  .rate-chip{display:inline-flex;align-items:center;gap:.4rem;position:absolute;left:12px;bottom:58px;margin:0;padding:.5rem .8rem;border-radius:999px;background:rgba(255,250,242,.94);font:650 .8rem/1 var(--sans);color:var(--ink);box-shadow:0 10px 24px -12px rgba(27,42,33,.6);animation:fadeUp .8s 1.2s var(--ease) both}
+  .rate-chip b{color:#c2410c;font-weight:800}
+  .walk svg{width:20px;height:20px}
+  .marq-track span{font-size:1.25rem}
+  .gen{height:300svh}
+  .gen-stage{padding:calc(var(--ribbon) + var(--nav) + 10px) 0 calc(88px + env(safe-area-inset-bottom))}
+  .gen-grid{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:.6rem;align-items:start}
+  .gt-box{font-size:clamp(2.8rem,14vw,4.2rem);height:calc(1.1em + 1.4rem)}
+  .gt{white-space:nowrap;right:auto}
+  .gt small{font-size:.72rem;margin-bottom:.55rem}
+  .gq-box{min-height:4.6em;margin-top:.4rem}
+  .gq{font-size:1.08rem}
+  .gq-src{font-size:.78rem}
+  .gen-pics{justify-self:stretch;max-width:none;max-height:none;min-height:180px}
+  .gp{border-radius:160px 160px 22px 22px}
+  .track{margin-top:10px}
+  .paws{height:38px}
+  .paws svg{width:17px;height:17px}
+  .paws svg.dn{top:16px}
+  .stops span{font-size:.66rem;letter-spacing:.08em}
+  .story-q{padding:10px 0 90px}
+  .care,.revs,.visit,.book,.doc{padding:90px 0}
+  .values{padding:90px 0 100px}
+  .care-head{flex-direction:column;align-items:flex-start;margin-bottom:2rem}
+  .care-grid{grid-template-columns:1fr 1fr;gap:10px;grid-auto-rows:auto}
+  .svc{padding:1.2rem 1rem;border-radius:20px;gap:1rem}
+  .svc .ic{width:48px;height:48px;border-radius:14px}
+  .svc .ic svg{width:25px;height:25px}
+  .svc h3{font-size:1.12rem}
+  .svc p{font-size:.9rem;line-height:1.45}
+  .svc-photo{grid-column:span 2;min-height:300px;border-radius:20px}
+  .svc-photo .over{flex-direction:column;align-items:stretch;left:12px;right:12px;bottom:12px}
+  .svc-photo .over .btn{width:100%}
+  .collar::before{left:-18px;right:-18px}
+  .tags{display:grid;grid-template-columns:repeat(3,1fr);row-gap:22px}
+  .tags li:nth-child(n+4){margin-top:0}
+  .tags .tag{width:100%;max-width:108px;font-size:.84rem}
+  .tags .tag.long{font-size:.66rem;padding:.2rem;letter-spacing:-.01em}
+  .collar{margin-top:2.6rem}
+  .collar.two::after{content:"";position:absolute;left:-18px;right:-18px;top:calc(50% + 4px);height:14px;border-radius:8px;background:var(--green);box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+  .doc-grid{grid-template-columns:1fr;gap:2.2rem}
+  .seal{width:min(300px,80vw)}
+  .dq{grid-template-columns:1fr}
+  .rev-top{grid-template-columns:1fr;gap:1.4rem}
+  .rev-grid{grid-template-columns:1fr}
+  .rev{padding:1.5rem;border-radius:22px}
+  .rev blockquote,.rev.big blockquote{font-size:1.16rem}
+  .visit-grid,.book-grid{grid-template-columns:1fr;gap:2.4rem}
+  .addr{font-size:1.35rem}
+  .vbtns .btn{flex:1 1 100%}
+  .book-photo{display:none}
+  form.card{padding:1.3rem;border-radius:24px}
+  .row{grid-template-columns:1fr;gap:0}
+  .close{min-height:72svh;padding:90px 0 120px}
+  .close .cta{display:grid;grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr;gap:2rem}
+  footer{padding:64px 0 calc(110px + env(safe-area-inset-bottom))}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:85;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(246,239,227,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .45s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:52px;border-radius:999px;text-decoration:none;font-weight:750;font-size:.95rem;background:var(--paper);border:1.5px solid var(--line);color:var(--ink)}
+  .mbar a svg{width:18px;height:18px;color:var(--green)}
+  .mbar a.go{background:var(--tang);color:var(--tang-ink);border-color:var(--tang)}
+  .mbar a.go svg{color:var(--tang-ink)}
+}
+@media (max-width:860px) and (max-height:700px){
+  .gq-box{display:none}
+}
+
+/* reduced motion: no pinning, everything visible */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .hero h1 .ln>span,.fade,.arch,.arch img,.badge,.rate-chip{transform:none!important;opacity:1!important}
+  .walk svg{opacity:.5;transform:rotate(var(--r))}
+  .rv{opacity:1;transform:none}
+  .tags li{opacity:1;transform:none}
+  .gen{height:auto}
+  .gen-stage{position:relative;height:auto;padding-bottom:40px}
+  .gen-grid{display:block}
+  .gt-box,.gq-box{height:auto;min-height:0}
+  .gt,.gq{position:relative;opacity:1;transform:none;margin-bottom:.6rem;white-space:normal}
+  .gen-pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;height:auto;max-width:none;margin-top:1.4rem}
+  .gp{position:relative;opacity:1;transform:none;aspect-ratio:3/4}
+  .paws svg{opacity:.9;transform:translate(-50%,0) rotate(90deg)}
+}
+</style>
+</head>
+<body>
+<!-- Stellhorn Veterinary Hospital concept. Facts: YP, Yobi, MapQuest, PetInsuranceReview listings (fetched 2026-12-03). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 32 32"><ellipse cx="16" cy="21.5" rx="7.2" ry="6.2"/><ellipse cx="6.8" cy="13" rx="3.1" ry="3.9" transform="rotate(-24 6.8 13)"/><ellipse cx="12.6" cy="7.4" rx="3.1" ry="4.1" transform="rotate(-8 12.6 7.4)"/><ellipse cx="19.4" cy="7.4" rx="3.1" ry="4.1" transform="rotate(8 19.4 7.4)"/><ellipse cx="25.2" cy="13" rx="3.1" ry="3.9" transform="rotate(24 25.2 13)"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" role="note"><p>Concept preview made for Stellhorn Veterinary Hospital by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</p></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Stellhorn Veterinary Hospital, back to top">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#24493a"/><use href="#paw" x="13" y="12" width="38" height="38" fill="#ff6b3d"/></svg>
+      <span class="logo-text">Stellhorn<small>Veterinary Hospital</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#story">Our story</a></li>
+      <li><a href="#care">Care</a></li>
+      <li><a href="#doctor">Dr. Couch</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-tang" href="tel:+12604852888" aria-label="Call (260) 485-2888"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>(260) 485-2888</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="status fade" id="status"><i></i><span id="status-t">Mon&ndash;Fri 8&ndash;6 &middot; Sat 8&ndash;12</span></p>
+      <h1><span class="ln"><span>Fort Wayne&rsquo;s</span></span><span class="ln"><span><em>family</em> vet</span></span><span class="ln"><span>since 1977.</span></span></h1>
+      <p class="lead fade">Wellness visits, vaccines, dental care, surgery and boarding for dogs and cats, right on Stellhorn Road.</p>
+      <div class="cta fade">
+        <a class="btn btn-tang" href="tel:+12604852888"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call us</a>
+        <a class="btn btn-line" href="#book"><svg aria-hidden="true"><use href="#i-cal"/></svg>Request a visit</a>
+      </div>
+      <p class="facts fade"><span><b class="star">&#9733; 4.7</b>&nbsp;on Google, 189 reviews</span><span><b>Dr. Staci D. Couch, DVM</b></span></p>
+    </div>
+    <div class="arch-wrap">
+      <div class="arch-ring" aria-hidden="true"></div>
+      <div class="arch">
+        <picture>
+          <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
+          <img src="assets/hero.webp" width="1500" height="1125" alt="A happy beagle looking up at the camera" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="badge" aria-label="Established 1977">
+        <svg class="spin" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="bc" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text style="font:700 8.6px Figtree,sans-serif;letter-spacing:3.3px;fill:#a9c8b0"><textPath href="#bc">STELLHORN &#8226; FORT WAYNE &#8226; STELLHORN &#8226; FORT WAYNE &#8226;</textPath></text></svg>
+        <span><small>Est.</small><b>1977</b></span>
+      </div>
+      <p class="rate-chip"><b>&#9733; 4.7</b> 189 Google reviews</p>
+      <div class="walk" id="walk" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true">
+  <div class="marq-track">
+    <span>Wellness exams<svg><use href="#paw"/></svg>Vaccinations<svg><use href="#paw"/></svg>Dental care<svg><use href="#paw"/></svg>Surgery<svg><use href="#paw"/></svg>Diagnostics<svg><use href="#paw"/></svg>Boarding<svg><use href="#paw"/></svg></span>
+    <span>Wellness exams<svg><use href="#paw"/></svg>Vaccinations<svg><use href="#paw"/></svg>Dental care<svg><use href="#paw"/></svg>Surgery<svg><use href="#paw"/></svg>Diagnostics<svg><use href="#paw"/></svg>Boarding<svg><use href="#paw"/></svg></span>
+  </div>
+</div>
+
+<!-- Signature moment: one family's three generations, a paw trail walks with the scroll -->
+<section class="gen" id="story" aria-labelledby="gen-h">
+  <div class="gen-stage">
+    <div class="wrap gen-grid">
+      <div class="gen-copy">
+        <p class="kick"><svg aria-hidden="true"><use href="#paw"/></svg>One family, three generations</p>
+        <h2 id="gen-h" class="sr-only">Three generations of one family, one vet hospital</h2>
+        <div class="gt-box" aria-hidden="true">
+          <p class="gt on" data-ch="0"><small>First</small>The <em>grand</em>parents.</p>
+          <p class="gt" data-ch="1"><small>Then</small>Mom&rsquo;s <em>pets.</em></p>
+          <p class="gt" data-ch="2"><small>Now</small>20+ <em>years.</em></p>
+        </div>
+        <div class="gq-box">
+          <div class="gq on" data-ch="0"><p>&hellip;as well as my grandparents.</p></div>
+          <div class="gq" data-ch="1"><p>Mom went here w our pets&hellip;</p></div>
+          <div class="gq" data-ch="2"><p>I&rsquo;ve gone to her for over 20 years.</p></div>
+        </div>
+        <p class="gq-src">Kris K., customer review on Yelp</p>
+      </div>
+      <div class="gen-pics">
+        <div class="gp on" data-ch="0"><img src="assets/pair.webp" width="1200" height="706" alt="A dog and a cat curled up together in the grass" loading="lazy"></div>
+        <div class="gp" data-ch="1"><img src="assets/lap.webp" width="1100" height="733" alt="A tabby kitten resting in someone's lap" loading="lazy"></div>
+        <div class="gp" data-ch="2"><img src="assets/puppy.webp" width="1400" height="933" alt="A golden puppy trotting across a lawn at sunset" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="wrap track" aria-hidden="true">
+      <div class="paws" id="paws"></div>
+      <div class="stops" id="stops"><span class="fill" id="fill"></span><span class="walker" id="walker"><svg viewBox="0 0 32 32"><use href="#paw"/></svg></span><span class="on" data-stop="0"><i></i>Grandparents</span><span data-stop="1"><i></i>Mom</span><span data-stop="2"><i></i>Me</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="story-q" aria-label="Customer review">
+  <div class="wrap">
+    <figure class="bigq rv" style="margin:0">
+      <blockquote><p>&ldquo;Stacy is fantastic!! I&rsquo;ve gone to her for <em>over 20 years.</em> Love this place. Mom went here w our pets, as well as my grandparents. Highly recommend her!!!&rdquo;</p></blockquote>
+      <figcaption class="who"><span class="av" aria-hidden="true">K</span><span><b>Kris K.</b>Customer review on Yelp, September 2026</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="care" id="care" aria-labelledby="care-h">
+  <div class="wrap">
+    <div class="care-head">
+      <div>
+        <p class="kick rv"><svg aria-hidden="true"><use href="#paw"/></svg>Care for dogs and cats</p>
+        <h2 id="care-h" class="rv d1">Everyday care, under <em>one roof.</em></h2>
+      </div>
+      <p class="lead rv d2">From the first puppy or kitten visit to the senior years, the same small team on Stellhorn Road looks after it.</p>
+    </div>
+    <div class="care-grid">
+      <article class="svc rv">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v6a5 5 0 0 0 10 0V3"/><path d="M10 14v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/><path d="M4 3h2M14 3h2"/></svg></div>
+        <div><span class="n">01</span><h3>Wellness exams</h3><p>Nose-to-tail checkups that catch small things early.</p></div>
+      </article>
+      <article class="svc rv d1">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a1 1 0 0 1-1.4 0l-2.6-2.6a1 1 0 0 1 0-1.4L15 5"/><path d="m9 11 4 4M5 19l-3 3M14 4l6 6"/></svg></div>
+        <div><span class="n">02</span><h3>Vaccinations</h3><p>Core and lifestyle vaccines on a schedule that fits your pet.</p></div>
+      </article>
+      <div class="svc-photo rv d2"><img src="assets/cat.webp" width="1100" height="1100" alt="A tabby cat with green eyes against a blue sky" loading="lazy"><div class="over"><p>Not sure what your pet needs this year? Ask us.</p><a class="btn btn-tang" href="tel:+12604852888"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (260) 485-2888</a></div></div>
+      <article class="svc rv">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7.5.4 2.5 1 6 2.5 6s1.5-4 2.5-6c.5-1 1.5-1 2 0 1 2 1 6 2.5 6s2.1-3.5 2.5-6c.5-3 2-4.5 2-7.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></div>
+        <div><span class="n">03</span><h3>Dental care</h3><p>Cleanings and checks for healthier teeth, gums and breath.</p></div>
+      </article>
+      <article class="svc rv d1">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.6C1.5 8 3.6 4.5 7 4.5c2 0 3.5 1.2 5 3 1.5-1.8 3-3 5-3 3.4 0 5.5 3.5 4.3 6.9C19.5 16.4 12 21 12 21z"/><path d="M3.5 12h4l2-3 3 6 2-3h6"/></svg></div>
+        <div><span class="n">04</span><h3>Surgery</h3><p>Planned procedures with close monitoring from prep to pickup.</p></div>
+      </article>
+      <article class="svc rv d2">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18h8M3 22h18M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2zM12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg></div>
+        <div><span class="n">05</span><h3>Diagnostics</h3><p>Tests that give clear answers when something seems off.</p></div>
+      </article>
+      <article class="svc rv d3">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M8 21v-4a4 4 0 0 1 8 0v4"/></svg></div>
+        <div><span class="n">06</span><h3>Boarding</h3><p>A familiar place, and familiar faces, while you&rsquo;re away.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="values" id="values" aria-labelledby="val-h">
+  <div class="wrap">
+    <p class="kick"><svg aria-hidden="true"><use href="#paw"/></svg>Who we hire</p>
+    <h2 id="val-h" class="sr-only">The qualities the team is chosen for</h2>
+    <blockquote class="rv"><p>&ldquo;In addition to mandatory veterinary knowledge and training, our team is selected for&hellip;&rdquo;</p></blockquote>
+    <p class="src rv d1">From the hospital&rsquo;s own listing description</p>
+    <div class="collar two">
+      <ul class="tags">
+        <li style="--i:0"><span class="ring"></span><span class="tag">Kindness</span></li>
+        <li style="--i:1"><span class="ring"></span><span class="tag">Compassion</span></li>
+        <li style="--i:2"><span class="ring"></span><span class="tag">Patience</span></li>
+        <li style="--i:3"><span class="ring"></span><span class="tag long">Professionalism</span></li>
+        <li style="--i:4"><span class="ring"></span><span class="tag">Integrity</span></li>
+        <li style="--i:5"><span class="ring"></span><span class="tag">Agility</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="doc" id="doctor" aria-labelledby="doc-h">
+  <div class="wrap doc-grid">
+    <div class="seal rv" aria-hidden="true">
+      <svg class="txt" viewBox="0 0 300 300"><defs><path id="sc" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs><text><textPath href="#sc">Stellhorn Veterinary Hospital &#8226; Fort Wayne, Indiana &#8226; Est. 1977 &#8226;</textPath></text></svg>
+      <div class="core"><span><b>Dr. <em>Couch</em></b><small>Staci D. Couch, DVM</small></span></div>
+    </div>
+    <div>
+      <p class="kick rv"><svg aria-hidden="true"><use href="#paw"/></svg>Meet your vet</p>
+      <h2 id="doc-h" class="rv d1">Dr. Couch, or just <em>&ldquo;Stacy.&rdquo;</em></h2>
+      <p class="lead rv d2">Stellhorn is a solo practice led by Dr. Staci D. Couch, DVM. In their reviews, longtime clients simply call her &ldquo;Stacy.&rdquo;</p>
+      <div class="dq">
+        <figure class="rv d2"><blockquote><p>&ldquo;Dr Couch and her staff do an amazing job with our fur babies! They spoiled them!&rdquo;</p></blockquote><figcaption>Dawn G. &middot; Google review</figcaption></figure>
+        <figure class="rv d3"><blockquote><p>&ldquo;Dr. Couch is friendly, knowledgeable, and always has our animals best interest in mind. The visit was thorough, but didn&rsquo;t take all morning&hellip;&rdquo;</p></blockquote><figcaption>Emily A. &middot; Yelp review</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="revs" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="rev-top">
+      <div class="score rv"><b>4.7</b><span class="stars" aria-label="4.7 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;<i aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</i></span><small>189 Google reviews</small></div>
+      <div><p class="kick rv d1"><svg aria-hidden="true"><use href="#paw"/></svg>In their words</p><h2 id="rev-h" class="rv d2">Pet owners who <em>stay.</em></h2></div>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev big rv">
+        <blockquote><p>&ldquo;I love this office. They are so friendly, knowledge, and helpful. They were excellent with end of life care for our first dog. Unfortunately our second dog had heartworm and they did an excellent job with treatment. The vet called us at 8:00pm and talked to us for 45 minutes and answered all our questions about the treatment plan. I will always take my fur babies there and highly recommend.&rdquo;</p></blockquote>
+        <figcaption class="who"><span class="av" aria-hidden="true">K</span><span><b>Kimberly Y.</b>Google review, February 2023</span></figcaption>
+      </figure>
+      <figure class="rev rv d1">
+        <blockquote><p>&ldquo;We love Stacy and the group she has there. We will not go anywhere else as long as we&rsquo;re pet owners!!!&rdquo;</p></blockquote>
+        <figcaption class="who"><span class="av" aria-hidden="true">C</span><span><b>Chad C.</b>Google review, February 2023</span></figcaption>
+      </figure>
+    </div>
+    <p class="rev-note">Reviews quoted word for word from public listings. Rating as shown on PetInsuranceReview.com from Google reviews.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="kick rv"><svg aria-hidden="true"><use href="#paw"/></svg>Hours &amp; directions</p>
+      <h2 id="visit-h" class="rv d1">Find us on <em>Stellhorn.</em></h2>
+      <p class="addr rv d2">7913 Stellhorn Rd<br>Fort Wayne, IN 46815</p>
+      <div class="vbtns rv d3">
+        <a class="btn btn-tang" href="https://www.google.com/maps/search/?api=1&amp;query=Stellhorn+Veterinary+Hospital+7913+Stellhorn+Rd+Fort+Wayne+IN+46815" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+        <a class="btn btn-line" href="tel:+12604852888"><svg aria-hidden="true"><use href="#i-phone"/></svg>(260) 485-2888</a>
+      </div>
+      <div class="mapcard rv d3" aria-hidden="true">
+        <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+          <rect width="640" height="360" fill="#e9e0cd"/>
+          <g fill="#dcd0b6"><rect x="30" y="30" width="150" height="110" rx="10"/><rect x="210" y="30" width="170" height="110" rx="10"/><rect x="410" y="30" width="200" height="110" rx="10"/><rect x="30" y="220" width="200" height="110" rx="10"/><rect x="260" y="220" width="130" height="110" rx="10"/><rect x="420" y="220" width="190" height="110" rx="10"/></g>
+          <g fill="#c9dcc3"><circle cx="110" cy="85" r="26"/><circle cx="520" cy="275" r="34"/><circle cx="300" cy="80" r="18"/></g>
+          <path d="M-20 180 C 160 160, 300 200, 660 172" stroke="#fffaf2" stroke-width="34" fill="none" stroke-linecap="round"/>
+          <path d="M-20 180 C 160 160, 300 200, 660 172" stroke="#e4d6bb" stroke-width="2" stroke-dasharray="14 12" fill="none"/>
+          <text x="40" y="160" style="font:700 13px Figtree,sans-serif;letter-spacing:2px;fill:#8b7f68">STELLHORN RD</text>
+          <g class="pin"><path d="M344 172c0-26 20-44 40-44s40 18 40 44c0 30-40 62-40 62s-40-32-40-62z" fill="#ff6b3d"/><circle cx="384" cy="170" r="20" fill="#fffaf2"/><use href="#paw" x="372" y="158" width="24" height="24" fill="#24493a"/></g>
+        </svg>
+      </div>
+    </div>
+    <div>
+      <ul class="hours rv d1" id="hours">
+        <li data-d="1"><span>Monday</span><span>8:00 am &ndash; 6:00 pm</span></li>
+        <li data-d="2"><span>Tuesday</span><span>8:00 am &ndash; 6:00 pm</span></li>
+        <li data-d="3"><span>Wednesday</span><span>8:00 am &ndash; 6:00 pm</span></li>
+        <li data-d="4"><span>Thursday</span><span>8:00 am &ndash; 6:00 pm</span></li>
+        <li data-d="5"><span>Friday</span><span>8:00 am &ndash; 6:00 pm</span></li>
+        <li data-d="6"><span>Saturday</span><span>8:00 am &ndash; 12:00 pm</span></li>
+        <li data-d="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="pay rv d2"><b>Payment:</b> cash, check, Visa, Mastercard, American Express and Discover.</p>
+      <p class="pay rv d2"><b>Email:</b> <a href="mailto:sdncouch@yahoo.com">sdncouch@yahoo.com</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book" aria-labelledby="book-h">
+  <div class="wrap book-grid">
+    <div>
+      <p class="kick rv"><svg aria-hidden="true"><use href="#paw"/></svg>New &amp; returning clients</p>
+      <h2 id="book-h" class="rv d1">Request a <em>visit.</em></h2>
+      <p class="lead rv d2" style="margin-top:1.2rem">Tell us who&rsquo;s coming in and when suits you. We&rsquo;ll call back to confirm a time.</p>
+      <ol class="steps rv d3">
+        <li><b>1</b><span>Send the request or call the front desk. <span class="ph">sample</span></span></li>
+        <li><b>2</b><span>Bring past vaccine and medical records if you have them. <span class="ph">sample</span></span></li>
+        <li><b>3</b><span>Meet Dr. Couch and the team. <span class="ph">sample</span></span></li>
+      </ol>
+      <div class="book-photo rv d3"><img src="assets/exam.webp" width="1100" height="733" alt="A woman gently petting a tabby cat by a window" loading="lazy"></div>
+    </div>
+    <form class="card rv d1" id="form" novalidate>
+      <fieldset class="f">
+        <legend>Your pet is a&hellip;</legend>
+        <div class="seg">
+          <label><input type="radio" name="species" value="dog" checked><span><svg aria-hidden="true" viewBox="0 0 32 32"><use href="#paw"/></svg>Dog</span></label>
+          <label><input type="radio" name="species" value="cat"><span><svg aria-hidden="true" viewBox="0 0 32 32"><use href="#paw"/></svg>Cat</span></label>
+          <label><input type="radio" name="species" value="other"><span>Other</span></label>
+        </div>
+      </fieldset>
+      <div class="row">
+        <div class="f"><label for="pet">Pet&rsquo;s name</label><input id="pet" name="pet" autocomplete="off" required></div>
+        <div class="f"><label for="reason">Reason for visit</label>
+          <select id="reason" name="reason">
+            <option>Wellness exam</option><option>Vaccinations</option><option>Dental care</option><option>Surgery consult</option><option>Diagnostics / not feeling well</option><option>Boarding</option><option>Something else</option>
+          </select></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="day">Preferred day</label><input id="day" name="day" type="date"></div>
+        <div class="f"><label for="client">Are you a client?</label><select id="client" name="client"><option>Yes, returning</option><option>No, first visit</option></select></div>
+      </div>
+      <div class="f"><label for="msg">Anything we should know?</label><textarea id="msg" name="msg"></textarea></div>
+      <button class="btn btn-tang" type="submit"><svg aria-hidden="true"><use href="#i-cal"/></svg>Send visit request</button>
+      <div class="form-note" id="form-note" role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>This is a preview. On the live site this goes straight to your inbox.</span></div>
+    </form>
+  </div>
+</section>
+
+<section class="close" id="close" aria-labelledby="close-h">
+  <img src="assets/path.webp" width="1600" height="1068" alt="A corgi and a small terrier running down a sunny dirt path" loading="lazy">
+  <div class="wrap">
+    <h2 id="close-h" class="rv">The next generation is <em>welcome too.</em></h2>
+    <div class="cta rv d1">
+      <a class="btn btn-tang" href="tel:+12604852888"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (260) 485-2888</a>
+      <a class="btn btn-cream" href="#book"><svg aria-hidden="true"><use href="#i-cal"/></svg>Request a visit</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <p class="f-name">Stellhorn Veterinary Hospital</p>
+        <p style="margin-top:1rem">Caring for Fort Wayne&rsquo;s dogs and cats since 1977.</p>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>7913 Stellhorn Rd<br>Fort Wayne, IN 46815</p>
+        <p>Mon&ndash;Fri 8am&ndash;6pm &middot; Sat 8am&ndash;12pm</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="tel:+12604852888">(260) 485-2888</a></p>
+        <p><a href="mailto:sdncouch@yahoo.com">sdncouch@yahoo.com</a></p>
+      </div>
+    </div>
+    <p class="fine">Concept preview made for Stellhorn Veterinary Hospital by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website. Photos: Unsplash (illustrative, not the hospital&rsquo;s own patients or staff). Items tagged <span class="ph">sample</span> are placeholders for the hospital to confirm.</p>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="tel:+12604852888"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a href="mailto:sdncouch@yahoo.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+  <a class="go" href="#book"><svg aria-hidden="true"><use href="#i-cal"/></svg>Book a visit</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, w=window;
+  var reduce=w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav=d.getElementById('nav'), mbar=d.getElementById('mbar');
+
+  /* live open / closed status, Fort Wayne time */
+  var HRS={1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,12],0:null};
+  var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function fmt(h){return (h>12?h-12:h)+(h>=12?' pm':' am')}
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+    var o={};parts.forEach(function(p){o[p.type]=p.value});
+    var day=DN.indexOf(o.weekday), t=(+o.hour)+(+o.minute)/60;
+    var st=d.getElementById('status'), sx=d.getElementById('status-t'), today=HRS[day];
+    if(today&&t>=today[0]&&t<today[1]){st.classList.add('open');sx.textContent='Open now · until '+fmt(today[1]);}
+    else{
+      var nd=day,nt=null;
+      if(today&&t<today[0]){nt=today;}else{for(var k=1;k<8;k++){nd=(day+k)%7;if(HRS[nd]){nt=HRS[nd];break;}}}
+      sx.textContent='Closed now · opens '+(nd===day?'today':DN[nd])+' '+fmt(nt[0]);
+    }
+    var li=d.querySelector('#hours li[data-d="'+day+'"]'); if(li) li.classList.add('today');
+  }catch(e){}
+
+  /* hero paw walk */
+  var walk=d.getElementById('walk');
+  if(walk){
+    var n=w.innerWidth<861?7:8, html='';
+    for(var i=0;i<n;i++){
+      var x=4+i*(88/(n-1)), y=(i%2?6:30);
+      html+='<svg style="left:'+x+'%;top:'+y+'px;--i:'+i+';--r:'+(78+(i%2?8:-4))+'deg"><use href="#paw"/></svg>';
+    }
+    walk.innerHTML=html;
+  }
+
+  /* generations: paw trail + chapters follow scroll */
+  var gen=d.getElementById('story'), pawBox=d.getElementById('paws');
+  var N=w.innerWidth<861?13:23, pawEls=[];
+  for(var j=0;j<N;j++){
+    var s=d.createElementNS('http://www.w3.org/2000/svg','svg');
+    s.setAttribute('viewBox','0 0 32 32');
+    if(j%2) s.setAttribute('class','dn');
+    s.style.left=(1.5+j*(97/(N-1)))+'%';
+    s.innerHTML='<use href="#paw"/>';
+    pawBox.appendChild(s);pawEls.push(s);
+  }
+  var fill=d.getElementById('fill'), walker=d.getElementById('walker'), stopsEl=d.getElementById('stops');
+  var chEls=gen.querySelectorAll('[data-ch]'), stops=gen.querySelectorAll('[data-stop]');
+  var lastCh=-1,lastP=-1;
+  function genUpdate(){
+    var r=gen.getBoundingClientRect(), vh=w.innerHeight;
+    var p=Math.min(1,Math.max(0,-r.top/Math.max(1,r.height-vh)));
+    var shown=Math.round(p*1.06*N);
+    if(shown!==lastP){for(var i=0;i<N;i++) pawEls[i].classList.toggle('on',i<shown);lastP=shown;}
+    fill.style.transform='scaleX('+p.toFixed(4)+')';
+    walker.style.transform='translateX('+(p*stopsEl.clientWidth).toFixed(1)+'px)';
+    var ch=p<.34?0:p<.67?1:2;
+    if(ch!==lastCh){
+      chEls.forEach(function(el){el.classList.toggle('on',+el.getAttribute('data-ch')===ch)});
+      stops.forEach(function(el){el.classList.toggle('on',+el.getAttribute('data-stop')<=ch)});
+      lastCh=ch;
+    }
+  }
+  if(reduce){fill.style.transform='none';walker.style.display='none';pawEls.forEach(function(e){e.classList.add('on')});stops.forEach(function(e){e.classList.add('on')});}
+
+  /* scroll loop */
+  var ticking=false;
+  function onScroll(){
+    if(ticking) return; ticking=true;
+    requestAnimationFrame(function(){
+      ticking=false;
+      var y=w.scrollY||w.pageYOffset, vh=w.innerHeight;
+      nav.classList.toggle('solid',y>20);
+      var nearEnd=(d.documentElement.scrollHeight-y-vh)<140;
+      mbar.classList.toggle('show',y>vh*.5&&!nearEnd);
+      if(!reduce) genUpdate();
+    });
+  }
+  w.addEventListener('scroll',onScroll,{passive:true});
+  w.addEventListener('resize',onScroll);
+  onScroll();
+
+  /* reveals */
+  var els=d.querySelectorAll('.rv,.values,.close');
+  if(reduce||!('IntersectionObserver' in w)){els.forEach(function(el){el.classList.add('in')});}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }
+
+  /* form: preview only, sends nothing */
+  var form=d.getElementById('form'), note=d.getElementById('form-note');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return;}
+    note.classList.remove('show');void note.offsetWidth;note.classList.add('show');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>

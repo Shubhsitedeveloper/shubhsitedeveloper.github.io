@@ -98,10 +98,15 @@ p{margin:0}
 .chips li{display:flex;align-items:center;gap:.5rem}
 .chips svg{width:18px;height:18px;color:var(--copper-hot);flex:none}
 /* starter course across the bottom of the hero */
-.course{position:absolute;left:0;right:0;bottom:-2px;height:46px;display:flex;gap:3px;z-index:2;padding-left:3px;overflow:hidden}
-.course i{flex:0 0 64px;height:46px;border-radius:0 0 2px 2px;background:linear-gradient(180deg,#2b3239,#1b2126);box-shadow:inset 0 -3px 0 rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.05)}
-.course i:nth-child(3n){background:linear-gradient(180deg,#31383f,#1f252a)}
-.course i:nth-child(5n+2){background:linear-gradient(180deg,#262c32,#181d21)}
+.course{position:absolute;left:0;right:0;bottom:0;height:80px;z-index:2;overflow:hidden;pointer-events:none}
+.course::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#9c4f1f,#f3a466 30%,#c46a2e 60%,#f3a466 85%,#9c4f1f);box-shadow:0 -2px 14px rgba(240,154,90,.45);transform-origin:0 50%;transform:scaleX(0)}
+.go .course::after{transition:transform 1s var(--ease) .55s;transform:none}
+.crow{position:absolute;left:0;display:flex;gap:3px;width:max-content}
+.crow.r1{bottom:5px;left:3px;z-index:2}
+.crow.r2{bottom:33px;left:-30px;z-index:1}
+.course i{flex:0 0 64px;height:46px;border-radius:0 0 2px 2px;background:linear-gradient(180deg,#3d464e,#252b31 75%,#1a1f23);box-shadow:inset 0 -3px 0 rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.12),0 3px 6px rgba(0,0,0,.45)}
+.course i:nth-child(3n){background:linear-gradient(180deg,#454e57,#2a3137 75%,#1d2226)}
+.course i:nth-child(5n+2){background:linear-gradient(180deg,#353d44,#20262b 75%,#171b1f)}
 .course i.cp{background:linear-gradient(180deg,#e08a4c,#b5612a)}
 
 /* intro animation states */
@@ -114,7 +119,8 @@ p{margin:0}
 @keyframes shingle{0%{transform:translateY(-118%) rotate(-3deg)}70%{transform:translateY(3%) rotate(0)}85%{transform:translateY(-1%)}100%{transform:none}}
 .go .hero .fade{transition:opacity .8s var(--ease),transform .8s var(--ease);opacity:1;transform:none}
 .go .hero .fade.d1{transition-delay:.55s}.go .hero .fade.d2{transition-delay:.7s}.go .hero .fade.d3{transition-delay:.85s}.go .hero .fade.d4{transition-delay:1s}
-.go .course i{transition:transform .5s var(--drop),opacity .3s;transition-delay:calc(.9s + var(--i)*28ms);opacity:1;transform:none}
+.go .course i{transition:transform .5s var(--drop),opacity .3s;transition-delay:calc(var(--b,.9s) + var(--i)*28ms);opacity:1;transform:none}
+.go .crow.r2 i{--b:1.35s}
 
 /* facts band */
 .facts{background:var(--paper);color:var(--paper-ink);padding:120px 0 110px;position:relative}
@@ -323,13 +329,15 @@ footer a{color:#d7dbdf}
   .nav .btn span{display:none}
   .nav .btn{width:46px;padding:0}
   .logo b{font-size:1.35rem}
-  .hero{padding-bottom:96px}
+  .hero{padding:calc(var(--ribbon) + var(--nav) + 22px) 0 84px}
+  .hero .dsk{display:none}
   .hero-bg img{object-position:50% 30%}
   .hero h1{font-size:calc((100vw - 2*var(--gut))/4.9)}
   .hero .lead{font-size:1.02rem;margin-bottom:1.5rem}
   .cta .btn{flex:1 1 100%}
   .chips{gap:8px 16px;font-size:.86rem;margin-top:1.4rem}
-  .course{height:34px}
+  .course{height:62px}
+  .crow.r2{bottom:27px;left:-22px}
   .course i{flex-basis:46px;height:34px}
   .facts,.roofs,.services,.owners,.est{padding:84px 0}
   .facts-top{margin-bottom:40px}
@@ -361,7 +369,7 @@ footer a{color:#d7dbdf}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .rv,.js .hero .fade,.js .course i{opacity:1!important;transform:none!important}
+  .js .rv,.js .hero .fade,.js .course i,.course::after{opacity:1!important;transform:none!important}
   .js .hero h1 .ln>span{transform:none!important}
   .build{height:auto}
   .stage{position:relative;height:auto;min-height:100svh}
@@ -414,7 +422,7 @@ footer a{color:#d7dbdf}
       <span class="ln" aria-hidden="true"><span class="cu">on site.</span></span>
     </h1>
     <p class="hero-sub fade d1">Thirty years on Northeast Indiana roofs.</p>
-    <p class="lead fade d2">E &amp; M Roofing tears off, re-roofs and builds new roofs in shingle, standing seam, metal and slate, working out of Grabill, just northeast of Fort Wayne. Estimates are free.</p>
+    <p class="lead fade d2">E &amp; M Roofing tears off, re-roofs and builds new roofs<span class="dsk"> in shingle, standing seam, metal and slate</span>, working out of Grabill, just northeast of Fort Wayne. Estimates are free.</p>
     <div class="cta fade d3">
       <a class="btn btn-copper" href="tel:+12603411091"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (260) 341-1091</a>
       <a class="btn btn-line" href="#estimate">Get a free estimate</a>
@@ -595,20 +603,20 @@ footer a{color:#d7dbdf}
   <div class="wrap own">
     <div>
       <p class="kicker rv">Who you deal with</p>
-      <h2 class="rv">Owner on the job site<span class="serif">Not a call center. Not a sales rep.</span></h2>
+      <h2 class="rv">Owner on the job site<span class="serif">Locally owned, since 1996.</span></h2>
       <p class="lead rv d1">E &amp; M Roofing LLC is locally owned and run by two partners. When your roof goes on, an owner is on the job site.</p>
       <div class="plates">
         <div class="plate rv" id="p1"><small>Partner</small><b>Mervin Graber</b></div>
         <div class="plate rv d1" id="p2"><small>Partner</small><b>John Graber</b></div>
       </div>
-      <a class="btn btn-ink rv" href="tel:+12603411091">Talk to an owner: (260) 341-1091</a>
+      <a class="btn btn-ink rv" href="tel:+12603411091">Call (260) 341-1091</a>
     </div>
     <div class="timeline rv" id="tl">
       <span class="fill" id="tl-fill" aria-hidden="true"></span>
       <ol>
       <li><b>1996</b><span>E &amp; M Roofing starts</span><small>May 1, 1996</small></li>
       <li><b>2005</b><span>Organized as E &amp; M Roofing, LLC</span><small>February 2005</small></li>
-      <li><b>2006</b><span>BBB Accredited Business</span><small>April 13, 2006, rated A+</small></li>
+      <li><b>2006</b><span>BBB Accredited Business</span><small>April 13, 2006</small></li>
       <li><b>2026</b><span>Thirty years on Indiana roofs</span><small>Grabill and New Haven</small></li>
       </ol>
     </div>
@@ -718,15 +726,17 @@ footer a{color:#d7dbdf}
     var st=d.getElementById('status'), txt=st.querySelector('span');
     if(day>=1&&day<=5&&hr>=5&&hr<19){st.classList.add('open');txt.textContent='Open now · until 7pm';}
     else if(day===6&&hr>=5&&hr<12){st.classList.add('open');txt.textContent='Open now · until noon';}
-    else if(day===6||day===0){txt.textContent='Closed now · opens Monday 5am';}
-    else{txt.textContent='Closed now · opens 5am';}
+    else if(day===6||day===0){txt.textContent='Opens Monday 5am · free estimates';}
+    else{txt.textContent='Opens 5am · free estimates';}
     var key=day>=1&&day<=5?'1':String(day);
     var row=d.querySelector('#hours tr[data-d="'+key+'"]'); if(row) row.classList.add('today');
   }catch(e){}
 
   /* hero starter course */
   var course=d.getElementById('course'), n=Math.ceil(window.innerWidth/40)+2, h='';
-  for(var i=0;i<n;i++) h+='<i style="--i:'+i+'"'+(i%9===4?' class="cp"':'')+'></i>';
+  for(var rw=1;rw<=2;rw++){ h+='<div class="crow r'+rw+'">';
+    for(var i=0;i<n;i++) h+='<i style="--i:'+i+'"'+((i+rw*5)%9===4?' class="cp"':'')+'></i>';
+    h+='</div>'; }
   course.innerHTML=h;
   requestAnimationFrame(function(){requestAnimationFrame(function(){html.classList.add('go')})});
 
