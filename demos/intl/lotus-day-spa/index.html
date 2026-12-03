@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lotus Day Spa | Massage, Facials &amp; Pedicures in Fort Wayne, IN</title>
+<meta name="description" content="Lotus Day Spa on Speedway Drive in Fort Wayne, Indiana: massage, facials and pedicures since 1997. Call (260) 471-6090.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d0b10">
+<meta property="og:title" content="Lotus Day Spa | Fort Wayne">
+<meta property="og:description" content="Massage, facials and pedicures on Speedway Drive since 1997.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0b10'/%3E%3Cg fill='%23f0b9c6'%3E%3Cpath d='M32 50C24 40 24 24 32 12c8 12 8 28 0 38z'/%3E%3Cpath d='M32 50C20 46 12 36 11 24c12 3 19 13 21 26z' opacity='.8'/%3E%3Cpath d='M32 50c12-4 20-14 21-26-12 3-19 13-21 26z' opacity='.8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@300..600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 799px)">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 800px)">
+<style>
+:root{
+  --night:#0d0b10; --plum:#1a1219; --plum2:#271a26; --line:rgba(249,237,240,.14);
+  --petal:#f9edf0; --blush:#f0b9c6; --rose:#de86a2; --rose-d:#b95a7a; --gold:#f2b84f; --sage:#a3b893;
+  --cream:#f6efe9; --cream2:#ede2da; --ink:#21161f; --ink-m:#6e5b67; --mute:#bcaab5;
+  --ribbon:40px; --nav:62px; --gut:16px; --wrap:1200px;
+  --ease:cubic-bezier(.22,.8,.2,1); --ease-io:cubic-bezier(.65,0,.35,1);
+  --serif:"Bodoni Moda",Georgia,"Times New Roman",serif; --sans:"Jost",system-ui,-apple-system,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 8px);-webkit-text-size-adjust:100%;background:var(--night)}
+body{margin:0;background:var(--night);color:var(--petal);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:500;line-height:1}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.ph{display:inline-block;background:#fff1a8;color:#4d3d00;border-radius:5px;padding:.05em .42em;font:600 .62rem/1.45 var(--sans);letter-spacing:.08em;text-transform:uppercase;vertical-align:middle;white-space:nowrap;margin-left:.35em}
+.kicker{font:500 .74rem/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--blush);display:inline-flex;align-items:center;gap:.8rem}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--blush);color:var(--ink);padding:.7rem 1rem;border-radius:8px;font-weight:600}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:90;background:#f9edf0;color:#2a1d27;font-size:.7rem;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 12px}
+.ribbon a{color:#a2385f;font-weight:600;text-underline-offset:2px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:0 1.6rem;border-radius:999px;border:0;font:500 1rem/1 var(--sans);letter-spacing:.04em;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .35s var(--ease),background-color .3s,box-shadow .35s,color .3s}
+.btn svg{width:19px;height:19px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn-bloom{background:var(--blush);color:#2a1323;box-shadow:0 12px 36px -14px rgba(240,185,198,.9)}
+.btn-bloom:hover{background:#f7cdd7}
+.btn-glass{background:rgba(255,255,255,.07);color:var(--petal);box-shadow:inset 0 0 0 1px rgba(249,237,240,.32);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-glass:hover{box-shadow:inset 0 0 0 1px var(--blush)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-ink:hover{background:#000}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:80;height:var(--nav);transition:background-color .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(13,11,16,.78);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border-bottom-color:var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;min-height:44px}
+.logo svg{width:34px;height:34px;flex:none}
+.logo b{font:italic 500 1.32rem/1 var(--serif);letter-spacing:-.01em}
+.logo b small{display:block;font:500 .56rem/1 var(--sans);font-style:normal;letter-spacing:.38em;text-transform:uppercase;color:var(--blush);margin-top:5px}
+.nav-links{display:none;gap:2.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-size:.92rem;letter-spacing:.08em;color:var(--mute);padding:.5rem 0;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--blush);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav-links a:hover{color:var(--petal)}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-call{min-height:44px;padding:0 1.05rem;font-size:.88rem}
+.nav-call .full{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:#0b0a0d}
+.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-media img,.hero-media picture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-media img{transform-origin:48% 60%;animation:heroIn 2.6s var(--ease) both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.18)}to{opacity:1;transform:scale(1.04)}}
+.hero-drift{position:absolute;inset:0;will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  linear-gradient(180deg,rgba(13,11,16,.62) 0%,rgba(13,11,16,0) 22%,rgba(13,11,16,0) 46%,rgba(13,11,16,.78) 70%,#0d0b10 100%)}
+.ripples{position:absolute;left:0;top:0;width:0;height:0;z-index:-1;pointer-events:none}
+.ripples i{position:absolute;left:-150px;top:-40px;width:300px;height:80px;border-radius:50%;border:1px solid rgba(249,237,240,.55);opacity:0;transform:scale(.2);animation:ripple 6s cubic-bezier(.2,.6,.3,1) infinite}
+.ripples i:nth-child(2){animation-delay:2s}.ripples i:nth-child(3){animation-delay:4s}
+@keyframes ripple{0%{opacity:0;transform:scale(.25)}12%{opacity:.7}100%{opacity:0;transform:scale(2.3)}}
+.motes{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.motes span{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#ffe9b8;box-shadow:0 0 10px 2px rgba(242,184,79,.55);opacity:0;animation:mote 11s linear infinite}
+@keyframes mote{0%{opacity:0;transform:translate3d(0,0,0)}15%{opacity:.85}85%{opacity:.5}100%{opacity:0;transform:translate3d(var(--dx,20px),-78vh,0)}}
+.hero-in{width:100%;padding:calc(var(--ribbon) + var(--nav) + 30px) 0 calc(42px + env(safe-area-inset-bottom))}
+.status{display:inline-flex;align-items:center;gap:.6rem;font:500 .74rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:.6rem .9rem;border-radius:999px;background:rgba(13,11,16,.5);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);margin-bottom:1.2rem;opacity:0;animation:fadeUp .9s 1.2s var(--ease) both}
+.status i{width:8px;height:8px;border-radius:50%;background:#8a7c86}
+.status.open i{background:#9fe0a8;box-shadow:0 0 10px #9fe0a8;animation:pulse 2.2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero h1{display:block;margin-bottom:1.2rem}
+.h1-lotus{display:block;font-style:italic;font-weight:400;font-size:min(9.5rem,30vw);line-height:.86;letter-spacing:-.045em;font-variation-settings:"opsz" 96;padding-bottom:.06em}
+.h1-lotus .ch{display:inline-block;opacity:0;transform:translate3d(0,.5em,0) rotate(6deg);animation:chIn 1.4s var(--ease) both;animation-delay:calc(.35s + var(--i)*.09s)}
+@keyframes chIn{to{opacity:1;transform:none}}
+.h1-sub{display:flex;align-items:center;gap:.9rem;font:400 clamp(.86rem,3.6vw,1.15rem)/1 var(--sans);letter-spacing:.55em;text-transform:uppercase;color:var(--blush);margin-top:.5rem;opacity:0;animation:fadeUp 1s .95s var(--ease) both}
+.h1-sub::after{content:"";flex:1;max-width:110px;height:1px;background:linear-gradient(90deg,var(--blush),transparent);transform-origin:left;animation:lineGrow 1.4s 1.2s var(--ease) both}
+@keyframes lineGrow{from{transform:scaleX(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translate3d(0,18px,0)}to{opacity:1;transform:none}}
+.hero-lead{font-size:1.08rem;line-height:1.55;color:#e8dbe1;max-width:30rem;margin-bottom:1.6rem;opacity:0;animation:fadeUp 1s 1.1s var(--ease) both}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;opacity:0;animation:fadeUp 1s 1.25s var(--ease) both}
+.hero-cta .btn{flex:1 1 0;padding:0 .9rem}
+.hero-cta .num-d{display:none}
+.hero-media{bottom:auto;height:78%}
+.hero-media::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:38%;background:linear-gradient(180deg,rgba(13,11,16,0),#0d0b10)}
+.scroll-cue{display:none}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;background:var(--night);padding:1.05rem 0}
+.marquee-track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marquee span{font:italic 400 1.35rem/1 var(--serif);white-space:nowrap;padding-right:2.2rem;color:var(--petal);display:inline-flex;align-items:center;gap:2.2rem}
+.marquee span::after{content:"";width:9px;height:9px;transform:rotate(45deg);background:var(--rose);opacity:.8}
+@keyframes marq{to{transform:translate3d(-50%,0,0)}}
+
+/* bloom (signature) */
+.bloom{position:relative;height:420vh;background:var(--night)}
+.bloom-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:calc(var(--ribbon) + var(--nav) + 14px) var(--gut) calc(96px + env(safe-area-inset-bottom))}
+.bloom-wash{position:absolute;inset:0;z-index:0;background:radial-gradient(120% 80% at 50% 58%,#3a2034 0%,#1b111a 48%,var(--night) 80%);opacity:0;pointer-events:none}
+.bloom-glow{position:absolute;left:50%;top:50%;width:150vmin;height:150vmin;margin:-75vmin 0 0 -75vmin;z-index:0;background:radial-gradient(closest-side,rgba(242,184,79,.32),rgba(222,134,162,.16) 45%,transparent 72%);opacity:0;transform:scale(.4);pointer-events:none}
+.bloom-head,.bloom-stage,.bloom-copy{position:relative;z-index:1}
+.bloom-head{display:flex;flex-direction:column;gap:.9rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;list-style:none;margin:0;padding:0}
+.steps li{font:500 .68rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);transition:color .4s}
+.steps li.on{color:var(--petal)}
+.steps li b{display:block;height:2px;background:rgba(249,237,240,.16);margin-top:.55rem;overflow:hidden;border-radius:2px}
+.steps li b i{display:block;height:100%;background:linear-gradient(90deg,var(--rose),var(--gold));transform:scaleX(0);transform-origin:left}
+.bloom-stage{display:grid;place-items:center;min-height:0}
+.lotus{width:100%;height:100%;max-width:640px;overflow:visible}
+.lotus .ring path{stroke:rgba(255,255,255,.38);stroke-width:.7}
+.lotus .vein{stroke:rgba(185,90,122,.28);stroke-width:.7;fill:none}
+.lotus .rip{fill:none;stroke:rgba(249,237,240,.45);stroke-width:.8;opacity:0;transform-box:fill-box;transform-origin:center}
+.bloom.done .lotus .rip{animation:svgRip 4.5s cubic-bezier(.2,.6,.3,1) infinite}
+.bloom.done .lotus .rip:nth-of-type(2){animation-delay:1.5s}
+.bloom.done .lotus .rip:nth-of-type(3){animation-delay:3s}
+@keyframes svgRip{0%{opacity:0;transform:scale(.4)}15%{opacity:.8}100%{opacity:0;transform:scale(1.9)}}
+.bloom-copy{display:grid;min-height:11.5rem}
+.bc{grid-area:1/1;opacity:0;transform:translate3d(0,26px,0);transition:opacity .7s var(--ease),transform .9s var(--ease);pointer-events:none}
+.bc.on{opacity:1;transform:none;pointer-events:auto}
+.bc .num{font:italic 400 .95rem/1 var(--serif);color:var(--gold);letter-spacing:.06em}
+.bc h2{font-size:clamp(2.7rem,12vw,5.4rem);font-style:italic;font-weight:400;letter-spacing:-.035em;margin:.35rem 0 .55rem}
+.bc p{color:#d9c9d1;max-width:28rem;font-size:1rem;line-height:1.55}
+.bc a{display:inline-flex;align-items:center;gap:.5rem;margin-top:.75rem;min-height:44px;color:var(--blush);text-decoration:none;font-weight:500;letter-spacing:.06em}
+.bc a svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.bc a:hover svg{transform:translateX(5px)}
+
+/* light sections */
+.light{background:var(--cream);color:var(--ink)}
+.light .kicker{color:var(--rose-d)}
+.sec{padding:96px 0}
+.sec-head{display:grid;gap:1.1rem;margin-bottom:2.8rem}
+.sec-head h2{font-size:clamp(2.6rem,11vw,5.6rem);letter-spacing:-.04em;font-weight:400}
+.sec-head h2 em{font-style:italic;color:var(--rose-d)}
+.sec-head p{color:var(--ink-m);max-width:34rem;font-size:1.05rem}
+
+/* reveal */
+.rv{opacity:0;transform:translate3d(0,34px,0);transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.split .w>span{display:inline-block;transform:translate3d(0,108%,0);transition:transform 1.1s var(--ease);transition-delay:calc(var(--i)*.06s)}
+.split.in .w>span{transform:none}
+
+/* menu */
+.menu{display:grid;gap:22px}
+.tc{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(60,20,45,.45)}
+.tc-media{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--cream2)}
+.tc-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.22);transition:transform 1.8s var(--ease)}
+.tc-media::after{content:"";position:absolute;inset:0;background:var(--blush);transform-origin:top;transition:transform 1.1s var(--ease-io)}
+.tc.in .tc-media img{transform:scale(1)}
+.tc.in .tc-media::after{transform:scaleY(0)}
+.tc-media figcaption{position:absolute;left:16px;bottom:14px;z-index:1;font:italic 400 2.3rem/1 var(--serif);color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.45);letter-spacing:-.02em}
+.tc-body{padding:20px 22px 24px}
+.tc-body>p{color:var(--ink-m);font-size:.98rem;margin-bottom:.9rem}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:flex;align-items:baseline;gap:.6rem;padding:.75rem 0;border-top:1px solid #efe4dd}
+.items li span:first-child{font-weight:500}
+.items li small{color:var(--ink-m);font-size:.82rem;margin-left:.3rem}
+.items li .dots{flex:1;border-bottom:1px dotted #cdbcb3;transform:translateY(-4px)}
+.items li .pr{font:italic 500 1.12rem/1 var(--serif);white-space:nowrap}
+.menu-note{margin-top:1.6rem;color:var(--ink-m);font-size:.9rem}
+
+/* words */
+.words{background:var(--plum);position:relative;overflow:hidden}
+.words::before{content:"\201C";position:absolute;right:.02em;top:-.02em;font:italic 400 clamp(14rem,40vw,28rem)/1 var(--serif);color:rgba(222,134,162,.09);pointer-events:none}
+.words .sec-head h2{color:var(--petal)}
+.words .sec-head h2 em{color:var(--blush)}
+.quotes{display:grid;gap:56px}
+.q blockquote{margin:0;font:italic 400 clamp(1.45rem,5.6vw,2.35rem)/1.3 var(--serif);letter-spacing:-.015em;color:var(--petal)}
+.q .split .w>span{transition-delay:calc(var(--i)*.022s);transition-duration:.9s}
+.q footer{display:flex;align-items:center;gap:.9rem;margin-top:1.3rem;color:var(--mute);font-size:.9rem;flex-wrap:wrap}
+.q footer b{color:var(--petal);font-weight:500;letter-spacing:.04em}
+.stars{display:inline-flex;gap:3px;color:var(--gold)}
+.stars svg{width:15px;height:15px}
+.q .src{display:block;width:100%;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#9b8894}
+
+/* since */
+.since{position:relative;overflow:hidden}
+.since .kicker{margin-bottom:1.4rem}
+.since-big{font:italic 400 clamp(6.5rem,34vw,20rem)/.8 var(--serif);position:relative;letter-spacing:-.06em;color:var(--ink);display:flex;align-items:baseline;gap:.08em}
+.since-big small{font:500 .9rem/1.3 var(--sans);font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-d);max-width:9rem}
+.since-copy{margin-top:1.6rem;max-width:36rem;font-size:1.08rem;color:var(--ink-m)}
+.since-copy strong{color:var(--ink);font-weight:500}
+.amen{display:grid;grid-template-columns:1fr;gap:12px;margin-top:2.4rem;list-style:none;padding:0}
+.amen li{display:flex;align-items:center;gap:.9rem;padding:1rem 1.1rem;border-radius:18px;background:#fff;box-shadow:0 20px 40px -34px rgba(60,20,45,.5)}
+.amen svg{width:24px;height:24px;color:var(--rose-d);flex:none}
+.amen span{font-weight:500}
+.amen small{display:block;color:var(--ink-m);font-weight:400;font-size:.85rem}
+.since-petals{position:absolute;right:-90px;top:10px;width:260px;opacity:.28;pointer-events:none}
+
+/* gift */
+.gift{background:var(--cream2);overflow:hidden}
+.gift .wrap{display:grid;gap:44px;align-items:center}
+.gcard-wrap{perspective:1200px;display:grid;place-items:center}
+.gcard{position:relative;width:min(100%,420px);aspect-ratio:1.6;border-radius:22px;padding:22px;color:var(--petal);background:linear-gradient(135deg,#2c1a2a,#140d14 60%,#3a2133);box-shadow:0 50px 80px -40px rgba(40,10,30,.75),inset 0 0 0 1px rgba(249,237,240,.14);transform:rotateX(18deg) rotateY(-24deg) rotateZ(4deg);transform-style:preserve-3d;overflow:hidden;will-change:transform}
+.gcard::before{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 40%,rgba(255,240,220,.22) 50%,transparent 60%);transform:translate3d(var(--sh,-30%),0,0);pointer-events:none}
+.gcard svg{position:absolute;right:-30px;bottom:-40px;width:230px;opacity:.9}
+.gcard .gt{font:italic 400 2rem/1 var(--serif)}
+.gcard .gs{font:500 .62rem/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--blush);margin-top:.45rem}
+.gcard .gv{position:absolute;left:22px;bottom:20px;font:500 .72rem/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.gift h2{font-size:clamp(2.4rem,10vw,4.4rem);letter-spacing:-.04em;font-weight:400}
+.gift h2 em{font-style:italic;color:var(--rose-d)}
+.gift p{color:var(--ink-m);margin:1rem 0 1.6rem;max-width:30rem}
+
+/* visit */
+.visit{background:var(--night)}
+.visit .sec-head h2{color:var(--petal)}
+.visit .sec-head h2 em{color:var(--blush);font-style:italic}
+.visit-grid{display:grid;gap:22px}
+.panel{border:1px solid var(--line);border-radius:26px;padding:24px;background:linear-gradient(180deg,rgba(249,237,240,.04),rgba(249,237,240,.01))}
+.panel h3{font:italic 400 1.7rem/1.1 var(--serif);margin-bottom:1rem}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem .2rem;border-bottom:1px solid var(--line);color:var(--mute)}
+.hours li:last-child{border-bottom:0}
+.hours li.today{color:var(--petal);font-weight:500}
+.hours li.today span:first-child::after{content:"Today";margin-left:.6rem;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;background:var(--blush);color:var(--ink);padding:.2em .5em;border-radius:99px;vertical-align:middle}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.contact-list a,.contact-list div{display:flex;align-items:center;gap:.9rem;min-height:56px;text-decoration:none;border-radius:14px;padding:.4rem .2rem;word-break:break-word}
+.contact-list a:hover{color:var(--blush)}
+.contact-list svg{width:22px;height:22px;color:var(--blush);flex:none}
+.contact-list small{display:block;color:var(--mute);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:1rem}
+.perks span{font-size:.8rem;padding:.45rem .8rem;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{width:100%;min-height:52px;padding:.8rem 1rem;border-radius:14px;border:1px solid rgba(249,237,240,.2);background:rgba(13,11,16,.6);font-size:16px;letter-spacing:0;text-transform:none;color:var(--petal);transition:border-color .3s}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blush)}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23f0b9c6' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+select option{color:#111}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sent{display:none;padding:1rem 1.1rem;border-radius:14px;background:rgba(159,224,168,.12);border:1px solid rgba(159,224,168,.4);color:#d8f3dc}
+.sent.show{display:block;animation:fadeUp .6s var(--ease) both}
+
+/* footer */
+footer.site{background:#09080b;padding:56px 0 calc(110px + env(safe-area-inset-bottom));color:var(--mute);font-size:.9rem;border-top:1px solid var(--line)}
+footer.site .wrap{display:grid;gap:1.6rem}
+footer.site .logo b{color:var(--petal)}
+footer.site a{text-decoration-color:rgba(240,185,198,.5);text-underline-offset:3px}
+.fine{font-size:.8rem;color:#8d7d88;max-width:52rem}
+.fine a{color:var(--blush)}
+
+/* mobile bar */
+.mbar{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:85;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,11,16,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);transform:translate3d(0,110%,0);transition:transform .5s var(--ease)}
+.mbar.show{transform:none}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:50px;border-radius:999px;text-decoration:none;font-weight:500;font-size:.95rem;letter-spacing:.03em;border:1px solid rgba(249,237,240,.22)}
+.mbar a svg{width:18px;height:18px;color:var(--blush)}
+.mbar a.go{background:var(--blush);color:#2a1323;border-color:var(--blush)}
+.mbar a.go svg{color:#2a1323}
+
+@media (min-width:800px){
+  :root{--gut:40px;--nav:78px;--ribbon:34px}
+  .ribbon{font-size:.8rem}
+  .nav-links{display:flex}
+  .nav-call .full{display:inline}
+  .nav-call{padding:0 1.3rem}
+  .hero{align-items:center}
+  .hero-media img{object-position:50% 50%}
+  .hero::after{background:linear-gradient(90deg,rgba(13,11,16,0) 30%,rgba(13,11,16,.55) 58%,rgba(13,11,16,.9) 100%),linear-gradient(180deg,rgba(13,11,16,.5) 0%,rgba(13,11,16,0) 25%,rgba(13,11,16,0) 75%,#0d0b10 100%)}
+  .hero-in .wrap{display:flex;justify-content:flex-end}
+  .hero-text{width:min(560px,46%)}
+  .h1-lotus{font-size:min(10.5rem,13vw)}
+  .hero-cta .btn{flex:0 0 auto;padding:0 1.6rem}
+  .hero-cta .num-d{display:inline}.hero-cta .num-m{display:none}
+  .hero-media{bottom:0;height:auto}
+  .hero-media::after{display:none}
+  .scroll-cue{display:flex;position:absolute;left:50%;bottom:26px;transform:translateX(-50%);flex-direction:column;align-items:center;gap:.6rem;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);opacity:0;animation:fadeUp 1s 1.8s var(--ease) both}
+  .scroll-cue i{width:1px;height:44px;background:linear-gradient(var(--blush),transparent);transform-origin:top;animation:cue 2.2s var(--ease-io) infinite}
+  @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+  .marquee span{font-size:1.9rem}
+  .bloom-pin{grid-template-columns:1.15fr .85fr;grid-template-rows:auto 1fr;column-gap:40px;padding:calc(var(--ribbon) + var(--nav) + 30px) max(var(--gut),calc((100vw - var(--wrap))/2 + var(--gut))) 40px}
+  .bloom-head{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}
+  .steps{width:min(520px,50%)}
+  .bloom-stage{grid-row:2}
+  .bloom-copy{grid-row:2;align-self:center;min-height:auto}
+  .bc h2{font-size:clamp(4rem,7vw,6.4rem)}
+  .bc p{font-size:1.1rem}
+  .sec{padding:140px 0}
+  .sec-head{grid-template-columns:1fr 1fr;align-items:end;gap:3rem}
+  .menu{grid-template-columns:repeat(3,1fr);gap:26px}
+  .tc:nth-child(2){transform:translateY(48px)}
+  .tc.rv:nth-child(2){transform:translate3d(0,82px,0)}
+  .tc.rv.in:nth-child(2){transform:translateY(48px)}
+  .menu-note{margin-top:4.2rem}
+  .quotes{grid-template-columns:1fr 1fr;gap:70px}
+  .q:nth-child(2){margin-top:110px}
+  .amen{grid-template-columns:repeat(3,1fr)}
+  .since-petals{width:520px;right:-80px;top:60px;opacity:.5}
+  .gift .wrap{grid-template-columns:1fr 1fr;gap:70px}
+  .visit-grid{grid-template-columns:1fr 1fr 1.15fr}
+  footer.site{padding-bottom:56px}
+  footer.site .wrap{grid-template-columns:1fr 2fr;align-items:start}
+  .mbar{display:none}
+}
+@media (min-width:1200px){.hero-text{width:540px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;animation-delay:0s!important;transition-delay:0s!important}
+  html{scroll-behavior:auto}
+  .rv,.split .w>span,.h1-lotus .ch{opacity:1!important;transform:none!important}
+  .ripples,.motes{display:none}
+  .marquee-track{animation:none}
+  .bloom{height:auto}
+  .bloom-pin{position:relative;height:auto;min-height:100svh}
+  .bloom-copy{gap:2rem}
+  .bc{grid-area:auto;opacity:1!important;transform:none!important;pointer-events:auto}
+  .steps li{color:var(--petal)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" role="note"><span>Concept preview made for Lotus Day Spa by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Lotus Day Spa, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#f0b9c6" stroke-width="1.6" stroke-linejoin="round"><path d="M32 50C24 40 24 24 32 11c8 13 8 29 0 39z"/><path d="M32 50C21 46 13 36 11 23c12 3 19 13 21 27z"/><path d="M32 50c11-4 19-14 21-27-12 3-19 13-21 27z"/><path d="M14 51c10 3 26 3 36 0" stroke="#f2b84f"/></g></svg>
+      <b>Lotus<small>Day Spa</small></b>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#bloom">Treatments</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#words">Kind words</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-bloom nav-call" href="tel:+12604716090"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Call<span class="full"> (260) 471-6090</span></span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <div class="hero-drift" id="heroDrift">
+      <picture>
+        <source media="(max-width: 799px)" srcset="assets/hero-m.webp">
+        <img id="heroImg" src="assets/hero.webp" alt="" width="1600" height="1067" fetchpriority="high">
+      </picture>
+    </div>
+  </div>
+  <div class="ripples" id="ripples" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="motes" id="motes" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="status" id="status"><i></i><span>Tue&ndash;Sat on Speedway Dr</span></p>
+        <h1><span class="h1-lotus" aria-label="Lotus"><span class="ch" style="--i:0">L</span><span class="ch" style="--i:1">o</span><span class="ch" style="--i:2">t</span><span class="ch" style="--i:3">u</span><span class="ch" style="--i:4">s</span></span><span class="h1-sub">Day Spa</span></h1>
+        <p class="hero-lead">Massage, facials and pedicures on Speedway Drive in Fort Wayne. Pampering the city since 1997.</p>
+        <div class="hero-cta">
+          <a class="btn btn-bloom" href="#book">Book a visit</a>
+          <a class="btn btn-glass" href="tel:+12604716090"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="num-m">Call us</span><span class="num-d">(260) 471-6090</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">Unfold<i></i></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Massage</span><span>Facials</span><span>Pedicures</span><span>Since 1997</span><span>4614 Speedway Drive</span><span>Fort Wayne, Indiana</span>
+    <span>Massage</span><span>Facials</span><span>Pedicures</span><span>Since 1997</span><span>4614 Speedway Drive</span><span>Fort Wayne, Indiana</span>
+  </div>
+</div>
+
+<section class="bloom" id="bloom" aria-label="Treatments">
+  <div class="bloom-pin">
+    <div class="bloom-wash" id="bWash"></div>
+    <div class="bloom-glow" id="bGlow"></div>
+    <div class="bloom-head">
+      <p class="kicker">Three ways to unwind</p>
+      <ol class="steps" id="steps">
+        <li class="on">Massage<b><i></i></b></li>
+        <li>Facials<b><i></i></b></li>
+        <li>Pedicures<b><i></i></b></li>
+      </ol>
+    </div>
+    <div class="bloom-stage">
+      <svg class="lotus" id="lotus" viewBox="20 70 360 260" role="img" aria-label="A lotus flower opening">
+        <defs>
+          <linearGradient id="g0" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff6f3"/><stop offset=".55" stop-color="#f4c9d4"/><stop offset="1" stop-color="#d9708f"/></linearGradient>
+          <linearGradient id="g1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fffaf8"/><stop offset=".6" stop-color="#f7d6de"/><stop offset="1" stop-color="#e48aa5"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".65" stop-color="#fbe3e9"/><stop offset="1" stop-color="#eea2b8"/></linearGradient>
+          <linearGradient id="pad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f8a5f"/><stop offset="1" stop-color="#3d5236"/></linearGradient>
+          <radialGradient id="core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".45" stop-color="#f2b84f" stop-opacity=".75"/><stop offset="1" stop-color="#f2b84f" stop-opacity="0"/></radialGradient>
+          <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="250" width="400" height="120"><rect x="0" y="250" width="400" height="120" fill="url(#fadeG)"/></mask>
+        </defs>
+        <ellipse class="rip" cx="200" cy="252" rx="120" ry="14"/>
+        <ellipse class="rip" cx="200" cy="252" rx="120" ry="14"/>
+        <ellipse class="rip" cx="200" cy="252" rx="120" ry="14"/>
+        <g id="pads">
+          <path d="M40 262c10-12 60-16 92-8l-26 8 30 6c-30 10-86 8-96-6z" fill="url(#pad)" opacity=".85"/>
+          <path d="M360 266c-12-12-58-14-88-6l24 7-28 5c28 10 82 8 92-6z" fill="url(#pad)" opacity=".75"/>
+        </g>
+        <g mask="url(#fade)"><use href="#flower" transform="matrix(1 0 0 -.5 0 377)"/></g>
+        <g id="flower">
+          <circle id="coreGlow" cx="200" cy="200" r="70" fill="url(#core)" opacity="0"/>
+          <g class="ring" id="r0"></g>
+          <g class="ring" id="r1"></g>
+          <g class="ring" id="r2"></g>
+        </g>
+      </svg>
+    </div>
+    <div class="bloom-copy" id="bcopy">
+      <article class="bc on">
+        <span class="num">01 / 03</span>
+        <h2>Massage</h2>
+        <p>Unknot the week. Slow, unhurried massage that lets tight shoulders and a busy mind finally let go.</p>
+        <a href="#book" data-treat="Massage">Book a massage <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="bc">
+        <span class="num">02 / 03</span>
+        <h2>Facials</h2>
+        <p>Skin, reset. Calming facials that cleanse, soothe and bring back your glow, whether it is your first or your fiftieth.</p>
+        <a href="#book" data-treat="Facial">Book a facial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="bc">
+        <span class="num">03 / 03</span>
+        <h2>Pedicures</h2>
+        <p>Feet first. A warm soak, soft skin and polished toes. The easiest hour of your week.</p>
+        <a href="#book" data-treat="Pedicure">Book a pedicure <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="light sec" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker rv">The menu</p>
+        <h2 class="split" data-split>Choose your <em>hour</em> of quiet.</h2>
+      </div>
+      <p class="rv" style="--d:.15s">A clear, phone-friendly treatment menu so guests can pick before they call. Treatment names and prices below are placeholders for the spa to fill in.<span class="ph">sample</span></p>
+    </div>
+    <div class="menu">
+      <article class="tc rv">
+        <figure class="tc-media" style="margin:0"><img src="assets/stones.webp" alt="Stock photo: smooth stones resting along a relaxed back during a massage" loading="lazy" width="1000" height="667"><figcaption>Massage</figcaption></figure>
+        <div class="tc-body">
+          <p>Ease tension from head to toe.</p>
+          <ul class="items">
+            <li><span>Relaxation massage<small>60 min</small></span><span class="dots"></span><span class="pr">$70<span class="ph">sample</span></span></li>
+            <li><span>Relaxation massage<small>90 min</small></span><span class="dots"></span><span class="pr">$100<span class="ph">sample</span></span></li>
+            <li><span>Back &amp; shoulders<small>30 min</small></span><span class="dots"></span><span class="pr">$40<span class="ph">sample</span></span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="tc rv" style="--d:.12s">
+        <figure class="tc-media" style="margin:0"><img src="assets/facial.webp" alt="Stock photo: a guest relaxing during a facial with a mask being applied" loading="lazy" width="1000" height="667"><figcaption>Facials</figcaption></figure>
+        <div class="tc-body">
+          <p>Cleanse, calm and glow.</p>
+          <ul class="items">
+            <li><span>Classic facial<small>60 min</small></span><span class="dots"></span><span class="pr">$65<span class="ph">sample</span></span></li>
+            <li><span>Express facial<small>30 min</small></span><span class="dots"></span><span class="pr">$40<span class="ph">sample</span></span></li>
+            <li><span>Facial + massage<small>combo</small></span><span class="dots"></span><span class="pr">$120<span class="ph">sample</span></span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="tc rv" style="--d:.24s">
+        <figure class="tc-media" style="margin:0"><img src="assets/pedicure.webp" alt="Stock photo: feet soaking in warm water with flowers for a pedicure" loading="lazy" width="1000" height="668"><figcaption>Pedicures</figcaption></figure>
+        <div class="tc-body">
+          <p>Soak, smooth and polish.</p>
+          <ul class="items">
+            <li><span>Classic pedicure</span><span class="dots"></span><span class="pr">$40<span class="ph">sample</span></span></li>
+            <li><span>Spa pedicure<small>with massage</small></span><span class="dots"></span><span class="pr">$55<span class="ph">sample</span></span></li>
+            <li><span>Polish change</span><span class="dots"></span><span class="pr">$15<span class="ph">sample</span></span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <p class="menu-note rv">Not sure what to pick? Call <a href="tel:+12604716090">(260) 471-6090</a> and the team will help you choose.</p>
+  </div>
+</section>
+
+<section class="words sec" id="words">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker rv">Kind words</p>
+        <h2 class="split" data-split>In their <em>own</em> words.</h2>
+      </div>
+      <p class="rv" style="--d:.15s;color:#cbb9c3">Real customer reviews, quoted exactly as they appear on Yelp (shown via MapQuest).</p>
+    </div>
+    <div class="quotes">
+      <figure class="q" style="margin:0">
+        <blockquote class="split" data-split>1st time I got a massage and facial here I fell in love. Everyone here is so kind and helpful this was the most relaxing time I have ever had at a salon. I also have had pedicures here and now I...</blockquote>
+        <footer class="rv"><b>Candace K.</b><span class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg></span><span class="src">Customer review &middot; Yelp via MapQuest &middot; Jan 2020</span></footer>
+      </figure>
+      <figure class="q" style="margin:0">
+        <blockquote class="split" data-split>Just had my first facial here. It was amazing. Olivia text me ahead of time to make sure I had the address and even made a special appt for me on her Saturday off. I had a regular facial and I'm...</blockquote>
+        <footer class="rv"><b>Kathryn H.</b><span class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg></span><span class="src">Customer review &middot; Yelp via MapQuest &middot; Feb 2026</span></footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="light sec since" id="since">
+  <svg class="since-petals" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#de86a2" stroke-width=".8"><path d="M100 170C80 130 80 70 100 20c20 50 20 110 0 150z"/><path d="M100 170C60 150 36 110 30 60c40 14 62 56 70 110z"/><path d="M100 170c40-20 64-60 70-110-40 14-62 56-70 110z"/><path d="M100 170C50 166 18 140 6 104c40 0 74 26 94 66z"/><path d="M100 170c50-4 82-30 94-66-40 0-74 26-94 66z"/></g></svg>
+  <div class="wrap">
+    <p class="kicker rv">On Speedway Drive</p>
+    <div class="since-big rv" style="--d:.1s"><span id="yrs" data-to="29">29</span><small>years of quiet afternoons</small></div>
+    <p class="since-copy rv" style="--d:.2s">Lotus Day Spa has been looking after Fort Wayne since <strong>1997</strong>. Same calm, same care, now with a website that feels as good as the visit.</p>
+    <ul class="amen">
+      <li class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><div><span>Free parking</span><small>Park free when you visit</small></div></li>
+      <li class="rv" style="--d:.1s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.8"/><path d="M10 8v6h6l2 5M10 11h5"/><path d="M8.5 10.5a5.5 5.5 0 1 0 6.8 7.9"/></svg><div><span>Wheelchair accessible</span><small>Everyone deserves a spa day</small></div></li>
+      <li class="rv" style="--d:.2s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg><div><span>Cards welcome</span><small>Visa, Mastercard, Discover &amp; major cards</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="gift sec" id="gift">
+  <div class="wrap">
+    <div class="gcard-wrap">
+      <div class="gcard" id="gcard" aria-hidden="true">
+        <div class="gt">Lotus</div>
+        <div class="gs">Day Spa &middot; Gift card</div>
+        <div class="gv">An afternoon, on us</div>
+        <svg viewBox="0 0 200 200"><g fill="none" stroke="#f0b9c6" stroke-width="1.1" opacity=".75"><path d="M100 170C80 130 80 70 100 20c20 50 20 110 0 150z"/><path d="M100 170C60 150 36 110 30 60c40 14 62 56 70 110z"/><path d="M100 170c40-20 64-60 70-110-40 14-62 56-70 110z"/><path d="M100 170C50 166 18 140 6 104c40 0 74 26 94 66z"/><path d="M100 170c50-4 82-30 94-66-40 0-74 26-94 66z"/></g></svg>
+      </div>
+    </div>
+    <div>
+      <p class="kicker rv">Gift cards <span class="ph">sample</span></p>
+      <h2 class="split" data-split>Give someone an <em>afternoon</em> off.</h2>
+      <p class="rv" style="--d:.1s">Birthdays, Mother's Day, a thank-you for the friend who never slows down. A gift card section like this lets people buy a little calm for someone they love.</p>
+      <a class="btn btn-ink rv" style="--d:.2s" href="tel:+12604716090">Call to ask about gift cards</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit sec" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker rv">Visit &amp; book</p>
+        <h2 class="split" data-split>Your hour is <em>waiting.</em></h2>
+      </div>
+      <p class="rv" style="--d:.15s;color:#cbb9c3">Find us at 4614 Speedway Drive in Fort Wayne. Call, email, or send a booking request below.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="panel rv">
+        <h3>Hours</h3>
+        <ul class="hours" id="hours">
+          <li data-d="0"><span>Sunday</span><span>Closed</span></li>
+          <li data-d="1"><span>Monday</span><span>Closed</span></li>
+          <li data-d="2"><span>Tuesday</span><span>10am &ndash; 7pm</span></li>
+          <li data-d="3"><span>Wednesday</span><span>10am &ndash; 7pm</span></li>
+          <li data-d="4"><span>Thursday</span><span>10am &ndash; 7pm</span></li>
+          <li data-d="5"><span>Friday</span><span>10am &ndash; 5pm</span></li>
+          <li data-d="6"><span>Saturday</span><span>9am &ndash; 3pm</span></li>
+        </ul>
+      </div>
+      <div class="panel rv" style="--d:.1s">
+        <h3>Find us</h3>
+        <ul class="contact-list">
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=4614+Speedway+Dr+Fort+Wayne+IN+46825" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Address</small>4614 Speedway Dr, Fort Wayne, IN 46825</span></a></li>
+          <li><a href="tel:+12604716090"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Phone</small>(260) 471-6090</span></a></li>
+          <li><a href="mailto:allaboutyoudayspa@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email</small>allaboutyoudayspa@hotmail.com</span></a></li>
+        </ul>
+        <div class="perks"><span>Free parking</span><span>Wheelchair accessible</span><span>Major cards</span></div>
+      </div>
+      <div class="panel rv" style="--d:.2s" id="book">
+        <h3>Request a visit</h3>
+        <form id="bookForm" novalidate>
+          <label>Your name<input name="name" autocomplete="name" placeholder="First and last name"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(260) 555-0123"></label>
+          <div class="row2">
+            <label>Treatment<select name="treat" id="treat"><option>Massage</option><option>Facial</option><option>Pedicure</option><option>Not sure yet</option></select></label>
+            <label>Day<select name="day"><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></label>
+          </div>
+          <label>Anything we should know?<textarea name="notes" placeholder="First visit, preferred time, gift for someone..."></textarea></label>
+          <button class="btn btn-bloom" type="submit">Send request</button>
+          <p class="sent" id="sent" role="status">This is a preview. On the live site this goes straight to your inbox.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top" aria-label="Lotus Day Spa, back to top"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#f0b9c6" stroke-width="1.6" stroke-linejoin="round"><path d="M32 50C24 40 24 24 32 11c8 13 8 29 0 39z"/><path d="M32 50C21 46 13 36 11 23c12 3 19 13 21 27z"/><path d="M32 50c11-4 19-14 21-27-12 3-19 13-21 27z"/><path d="M14 51c10 3 26 3 36 0" stroke="#f2b84f"/></g></svg><b>Lotus<small>Day Spa</small></b></a>
+      <p style="margin-top:1rem">4614 Speedway Dr, Fort Wayne, IN 46825<br><a href="tel:+12604716090">(260) 471-6090</a> &middot; <a href="mailto:allaboutyoudayspa@hotmail.com">allaboutyoudayspa@hotmail.com</a></p>
+    </div>
+    <div>
+      <p class="fine">Concept preview made for Lotus Day Spa by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website. Photos: Unsplash (stock images, not photos of the spa). Items tagged <span class="ph">sample</span> are placeholders for the owner to confirm. Reviews are quoted from Yelp as shown on MapQuest.</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="tel:+12604716090"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a href="mailto:allaboutyoudayspa@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+  <a class="go" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, w=window;
+  var reduce=w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav=d.getElementById('nav'), mbar=d.getElementById('mbar');
+
+  /* ---------- open / closed status (Fort Wayne time) ---------- */
+  var HOURS={2:[10,19],3:[10,19],4:[10,19],5:[10,17],6:[9,15]};
+  var NAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function fmt(h){var s=h>12?h-12:h;return s+(h>=12?'pm':'am')}
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var o={};parts.forEach(function(p){o[p.type]=p.value});
+    var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday);
+    var hr=(parseInt(o.hour,10)%24)+parseInt(o.minute,10)/60;
+    var st=d.getElementById('status'), txt=st.querySelector('span');
+    var today=HOURS[day];
+    if(today&&hr>=today[0]&&hr<today[1]){st.classList.add('open');txt.textContent='Open now · until '+fmt(today[1]);}
+    else{
+      var n=day,k=0,found=null;
+      if(today&&hr<today[0]) found={d:day,h:today[0],same:true};
+      while(!found&&k<7){n=(n+1)%7;k++;if(HOURS[n])found={d:n,h:HOURS[n][0]};}
+      txt.textContent='Closed now · opens '+(found.same?'today':(k===1?'tomorrow':NAMES[found.d]))+' '+fmt(found.h);
+    }
+    var li=d.querySelector('#hours li[data-d="'+day+'"]'); if(li) li.classList.add('today');
+  }catch(e){}
+
+  /* ---------- motes ---------- */
+  if(!reduce){
+    var motes=d.getElementById('motes');
+    for(var i=0;i<14;i++){var s=d.createElement('span');s.style.left=(8+Math.random()*84)+'%';s.style.animationDelay=(-Math.random()*11)+'s';s.style.animationDuration=(9+Math.random()*7)+'s';s.style.setProperty('--dx',(Math.random()*80-40)+'px');var sc=.5+Math.random()*.9;s.style.width=s.style.height=(4*sc)+'px';motes.appendChild(s);}
+  }
+
+  /* ---------- ripples anchored to the lotus in the photo ---------- */
+  var heroImg=d.getElementById('heroImg'), rip=d.getElementById('ripples'), hero=d.getElementById('top');
+  function placeRipples(){
+    var mob=w.innerWidth<800;
+    // focus point of the water line under the flower, in image fractions
+    var iw=mob?840:1600, ih=mob?1260:1067, fx=mob?.476:.383, fy=.66, px=.5, py=mob?.45:.5;
+    var bw=hero.clientWidth, bh=d.querySelector('.hero-media').clientHeight;
+    var sc=Math.max(bw/iw,bh/ih)*1.04, rw=iw*sc, rh=ih*sc;
+    var ox=(bw-rw)*px, oy=(bh-rh)*py;
+    rip.style.transform='translate3d('+(ox+fx*rw)+'px,'+(oy+fy*rh)+'px,0) scale('+(mob?1:1.6)+')';
+  }
+  placeRipples(); w.addEventListener('resize',placeRipples);
+
+  /* ---------- lotus petals ---------- */
+  var NS='http://www.w3.org/2000/svg';
+  var RINGS=[
+    {id:'r0',g:'g0',L:140,W:40,a:[-88,88,-66,66,-44,44,-22,22]},
+    {id:'r1',g:'g1',L:124,W:38,a:[-60,60,-38,38,-15,15]},
+    {id:'r2',g:'g2',L:104,W:33,a:[-34,34,-14,14,0]}
+  ];
+  var petals=[];
+  function petalPath(L,W){return 'M0 0C'+(-W)+' '+(-L*.3)+' '+(-W*.56)+' '+(-L*.82)+' 0 '+(-L)+'C'+(W*.56)+' '+(-L*.82)+' '+W+' '+(-L*.3)+' 0 0Z'}
+  RINGS.forEach(function(r,ri){
+    var g=d.getElementById(r.id);
+    r.a.forEach(function(a){
+      var wrap=d.createElementNS(NS,'g');wrap.setAttribute('transform','translate(200 250)');
+      var inner=d.createElementNS(NS,'g');
+      var p=d.createElementNS(NS,'path');p.setAttribute('d',petalPath(r.L,r.W));p.setAttribute('fill','url(#'+r.g+')');
+      var v=d.createElementNS(NS,'path');v.setAttribute('class','vein');v.setAttribute('d','M0 -6Q2 '+(-r.L*.5)+' 0 '+(-r.L*.9));
+      inner.appendChild(p);inner.appendChild(v);wrap.appendChild(inner);g.appendChild(wrap);
+      petals.push({el:inner,a:a,ring:ri,L:r.L,seed:Math.random()});
+    });
+  });
+  var core=d.getElementById('coreGlow');
+  function clamp(x){return x<0?0:x>1?1:x}
+  function eo(x){return 1-Math.pow(1-x,3)}
+  function eio(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+
+  var bloom=d.getElementById('bloom'), wash=d.getElementById('bWash'), glow=d.getElementById('bGlow');
+  var steps=d.querySelectorAll('#steps li'), bars=d.querySelectorAll('#steps li i'), bcs=d.querySelectorAll('.bc');
+  var activeIdx=-1, t0=performance.now();
+  // ring windows along the scroll progress
+  var WIN=[[.02,.34],[.33,.64],[.63,.92]];
+  function setBloom(t,now){
+    var breathe=reduce?0:Math.sin((now-t0)/1400)*1.4;
+    for(var i=0;i<petals.length;i++){
+      var pt=petals[i], win=WIN[pt.ring], p=eio(clamp((t-win[0])/(win[1]-win[0])));
+      var closed=.07, ang=pt.a*(closed+(1-closed)*p);
+      var sy=.78+.22*eo(clamp((t-win[0]+.12)/(win[1]-win[0]+.12)));
+      var sx=.55+.45*p;
+      ang+=breathe*(pt.a/90)*p;
+      pt.el.setAttribute('transform','rotate('+ang.toFixed(2)+') scale('+sx.toFixed(3)+' '+sy.toFixed(3)+')');
+    }
+    var fin=clamp((t-.6)/.32);
+    core.setAttribute('opacity',(eo(fin)).toFixed(3));
+    wash.style.opacity=clamp(t*1.4).toFixed(3);
+    glow.style.opacity=(.25+.75*fin).toFixed(3);
+    glow.style.transform='scale('+(.45+.6*eo(clamp(t))).toFixed(3)+')';
+    for(var j=0;j<3;j++){bars[j].style.transform='scaleX('+clamp((t-WIN[j][0])/(WIN[j][1]-WIN[j][0])).toFixed(3)+')';}
+    var idx=t<.335?0:t<.635?1:2;
+    if(idx!==activeIdx){activeIdx=idx;for(var k=0;k<3;k++){bcs[k].classList.toggle('on',k===idx);steps[k].classList.toggle('on',k<=idx);}}
+    bloom.classList.toggle('done',t>.9);
+  }
+
+  /* ---------- scroll loop ---------- */
+  var vh=w.innerHeight, ticking=false, bloomT=0, gcard=d.getElementById('gcard'), drift=d.getElementById('heroDrift');
+  function frame(now){
+    var y=w.scrollY;
+    nav.classList.toggle('solid',y>30);
+    mbar.classList.toggle('show',y>vh*.5);
+    if(!reduce){
+      if(y<vh*1.2) drift.style.transform='translate3d(0,'+(y*.28).toFixed(1)+'px,0)';
+      var r=bloom.getBoundingClientRect(), span=r.height-vh;
+      if(r.top<vh&&r.bottom>0) bloomT=clamp(-r.top/(span>0?span:1));
+      setBloom(bloomT,now||performance.now());
+      var gr=gcard.getBoundingClientRect();
+      if(gr.top<vh&&gr.bottom>0){
+        var gp=clamp(1-(gr.top+gr.height/2)/vh);
+        gcard.style.transform='rotateX('+(18-24*gp).toFixed(2)+'deg) rotateY('+(-24+40*gp).toFixed(2)+'deg) rotateZ('+(4-6*gp).toFixed(2)+'deg)';
+        gcard.style.setProperty('--sh',(-60+120*gp).toFixed(1)+'%');
+      }
+    }
+    ticking=false;
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(frame);}}
+  w.addEventListener('scroll',onScroll,{passive:true});
+  w.addEventListener('resize',function(){vh=w.innerHeight;onScroll();});
+  if(reduce){setBloom(1,0);}
+  else{
+    // gentle breathing while the bloom is on screen
+    var io0=new IntersectionObserver(function(es){es.forEach(function(e){bloomVisible=e.isIntersecting;if(bloomVisible)loop();});});
+    var bloomVisible=false;
+    function loop(){if(!bloomVisible)return;frame(performance.now());requestAnimationFrame(loop);}
+    io0.observe(bloom);
+  }
+  frame(performance.now());
+
+  /* ---------- reveals ---------- */
+  d.querySelectorAll('[data-split]').forEach(function(el){
+    var i=0;
+    (function walk(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(c){
+        if(c.nodeType===3){
+          var frag=d.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function(part){
+            if(!part)return;
+            if(/^\s+$/.test(part)){frag.appendChild(d.createTextNode(' '));return;}
+            var wspan=d.createElement('span');wspan.className='w';var s=d.createElement('span');s.textContent=part;s.style.setProperty('--i',i++);wspan.appendChild(s);frag.appendChild(wspan);
+          });
+          node.replaceChild(frag,c);
+        }else if(c.nodeType===1){walk(c);}
+      });
+    })(el);
+  });
+  var targets=d.querySelectorAll('.rv,[data-split]');
+  if('IntersectionObserver' in w&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.id==='yrs')count(e.target);}});},{rootMargin:'0px 0px -12% 0px',threshold:.08});
+    targets.forEach(function(t){io.observe(t);});
+    var yrs=d.getElementById('yrs');
+    var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting){count(yrs);io2.disconnect();}},{threshold:.5});
+    io2.observe(yrs);
+  }else{targets.forEach(function(t){t.classList.add('in');});}
+  function count(el){
+    var to=+el.getAttribute('data-to'), st=performance.now(), dur=1600;
+    (function tick(n){var p=clamp((n-st)/dur);el.textContent=Math.round(to*eo(p));if(p<1)requestAnimationFrame(tick);})(st);
+  }
+
+  /* ---------- booking ---------- */
+  var treat=d.getElementById('treat');
+  d.querySelectorAll('[data-treat]').forEach(function(a){a.addEventListener('click',function(){treat.value=a.getAttribute('data-treat');});});
+  d.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();var s=d.getElementById('sent');s.classList.remove('show');void s.offsetWidth;s.classList.add('show');});
+})();
+</script>
+</body>
+</html>
