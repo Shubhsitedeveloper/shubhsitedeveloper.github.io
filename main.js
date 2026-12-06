@@ -302,19 +302,19 @@ col*=.94+.06*n(vec2(t*9.,0.));col*=k;col*=1.-.55*pow(length(uv-.5)*1.25,2.2);gl_
   /* ---------------- price calculator ---------------- */
   const CALC = {
     web: { label: 'Website', tiers: [
-      { n: 'Starter', p: 5999, time: '7 working days', pay: '50% · 50%', meta: 'Up to 5 pages', renew: 1999 },
-      { n: 'Business', p: 11999, time: '12 working days', pay: '50% · 50%', meta: 'Up to 10 pages + blog', renew: 4999 },
+      { n: 'Starter', p: 9999, time: '7 working days', pay: '50% · 50%', meta: 'Up to 5 pages', renew: 1999 },
+      { n: 'Business', p: 14999, time: '12 working days', pay: '50% · 50%', meta: 'Up to 10 pages + blog', renew: 4999 },
       { n: 'Online Store', p: 19999, time: '20 working days', pay: '40% · 30% · 30%', meta: 'Up to 30 products', renew: 9999 }],
       addons: [{ n: '5 extra pages', p: 4995 }, { n: 'Online payments', p: 1999, not: [2] }, { n: 'Booking form', p: 1999 }, { n: '25 extra products', p: 999, only: [2] }, { n: 'Hindi or second language', pct: 30 }],
       note: 'Domain, hosting and SSL free for year 1, all in your name.' },
     app: { label: 'Mobile app', tiers: [
-      { n: 'Starter App', p: 24999, time: '3–4 weeks', pay: '40% · 30% · 30%', meta: 'Android + web app, 8 screens', care: 799 },
+      { n: 'Starter App', p: 29999, time: '3–4 weeks', pay: '40% · 30% · 30%', meta: 'Android + web app, 8 screens', care: 799 },
       { n: 'Business App', p: 49999, time: '5–6 weeks', pay: '40% · 30% · 30%', meta: 'Payments, orders, 20 screens', care: 999 },
       { n: 'Pro App', p: 99999, from: true, time: '8–10 weeks', pay: '40% · 30% · 30%', meta: 'Android + iPhone + web', care: 1499 }],
       addons: [{ n: 'iPhone version', p: 30000, not: [2] }, { n: 'Online payments', p: 4999, only: [0] }, { n: 'WhatsApp alerts', p: 4999, only: [0] }, { n: 'Hindi or second language', pct: 30 }],
       note: 'Full source code is yours. Store fees are paid by you: Google Play $25 once, Apple $99 a year.' },
     soft: { label: 'Business software', tiers: [
-      { n: 'Starter', p: 24999, time: '3 weeks', pay: '40% · 30% · 30%', meta: '1 module, 3 staff logins', care: 799 },
+      { n: 'Starter', p: 29999, time: '3 weeks', pay: '40% · 30% · 30%', meta: '1 module, 3 staff logins', care: 799 },
       { n: 'Business', p: 39999, time: '5 weeks', pay: '40% · 30% · 30%', meta: '3 modules, 10 staff logins', care: 999 },
       { n: 'Pro', p: 59999, from: true, time: '6–8 weeks', pay: '40% · 30% · 30%', meta: 'Unlimited modules & branches', care: 1499 }],
       addons: [{ n: 'Android app for staff', p: 24999 }, { n: 'Extra module', p: 9999, not: [2] }, { n: 'WhatsApp reminders', p: 4999, only: [0] }, { n: 'Import old Excel data', p: 2999 }, { n: 'Tally export', p: 4999, not: [2] }],
