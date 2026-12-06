@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Downtown Autobody | Brakes, Exhaust &amp; Body Repair in Fort Wayne, IN</title>
+<meta name="description" content="Downtown Autobody: exhaust and brake specialists with body repair and painting at 432 Pearl St in downtown Fort Wayne, Indiana. In business since 2003. Call (260) 426-2886.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0c0d">
+<meta property="og:title" content="Downtown Autobody | Fort Wayne brakes, exhaust and body work">
+<meta property="og:description" content="Exhaust and brake specialists on Pearl Street, downtown Fort Wayne. Since 2003.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0d'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23b9bec3'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%2333373b'/%3E%3Cpath d='M46 14a24 24 0 0 1 0 36l-5-6a16 16 0 0 0 0-24z' fill='%23ff2d3b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<style>
+:root{
+  --asph:#0b0c0d; --char:#121416; --steel:#1a1d20; --line:#2a2e32; --bone:#efe9de; --mute:#9aa0a6;
+  --concrete:#e7e2d8; --ink:#121314; --ink-mute:#575b60; --ink-line:#d3ccbf;
+  --tail:#ff2d3b; --tail-deep:#c3121f; --ember:#ff7a1a; --heat:#ffb547;
+  --ribbon:40px; --nav:62px; --gut:16px; --wrap:1240px;
+  --ease:cubic-bezier(.2,.75,.15,1); --ease-io:cubic-bezier(.65,0,.35,1);
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif; --body:"Barlow",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ribbon) + var(--nav) + 8px);-webkit-text-size-adjust:100%;background:var(--asph)}
+body{margin:0;background:var(--asph);color:var(--bone);font:400 17px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.005em;line-height:.9}
+h2{font-size:clamp(3rem,12.5vw,6.6rem)}
+h3{font-size:1.9rem;font-weight:800;line-height:.95}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font:700 .78rem/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--tail);margin-bottom:1.1rem}
+.eyebrow::before{content:"";width:22px;height:3px;border-radius:2px;background:currentColor;box-shadow:0 0 12px currentColor}
+.lead{font-size:1.08rem;color:var(--mute);max-width:36rem}
+.ph{background:#fff1a8;color:#4d3d00;border-radius:5px;padding:.05em .4em;font:700 .66rem/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;vertical-align:middle;white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--tail);color:#fff;padding:.7rem 1rem;border-radius:8px;font-weight:700}
+.skip:focus{top:calc(var(--ribbon) + 8px)}
+:focus-visible{outline:3px solid var(--heat);outline-offset:3px;border-radius:6px}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* ribbon */
+.ribbon{position:fixed;inset:0 0 auto 0;height:var(--ribbon);z-index:90;background:#000;color:#cfd3d7;font-size:.72rem;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 12px;border-bottom:1px solid #1f2326}
+.ribbon a{color:var(--tail);font-weight:700;text-decoration:none}
+.ribbon a:hover{text-decoration:underline}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:0 1.4rem;border-radius:6px;border:0;font:700 1rem/1 var(--body);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .2s var(--ease),background-color .2s,box-shadow .25s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn-red{background:var(--tail);color:#fff;box-shadow:0 10px 30px -10px rgba(255,45,59,.85),inset 0 -2px 0 rgba(0,0,0,.18)}
+.btn-red:hover{background:#ff4451;box-shadow:0 16px 40px -10px rgba(255,45,59,1),inset 0 -2px 0 rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--bone);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.26);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--tail)}
+.btn-ink{background:var(--ink);color:var(--bone)}
+.btn-ink:hover{background:#000}
+
+/* nav */
+.nav{position:fixed;top:var(--ribbon);left:0;right:0;z-index:80;height:var(--nav);border-bottom:1px solid transparent;transition:background-color .3s,border-color .3s}
+.nav.solid{background:rgba(11,12,13,.84);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom-color:var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;min-height:44px}
+.logo-mark{width:38px;height:38px;flex:none;transition:transform .8s var(--ease)}
+.logo:hover .logo-mark{transform:rotate(200deg)}
+.logo-text{font:900 1.32rem/.86 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.logo-text small{display:block;font:700 .56rem/1 var(--body);letter-spacing:.3em;color:var(--tail);margin-top:4px}
+.nav-links{display:none;gap:1.9rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--mute);padding:.5rem 0;background:linear-gradient(var(--tail),var(--tail)) 0 100%/0 2px no-repeat;transition:background-size .3s var(--ease),color .2s}
+.nav-links a:hover{color:var(--bone);background-size:100% 2px}
+.nav .btn{min-height:44px;padding:0 1rem;font-size:.88rem}
+.nav .btn .long{display:none}
+
+/* HERO */
+.hero{position:relative;min-height:max(640px,100svh);display:flex;align-items:flex-end;padding:calc(var(--ribbon) + var(--nav) + 20px) 0 calc(40px + env(safe-area-inset-bottom));overflow:hidden;isolation:isolate;background:var(--asph)}
+.hero-media{position:absolute;inset:0;z-index:-2;container-type:size;overflow:hidden}
+.frame{position:absolute;height:118%;aspect-ratio:1600/1064;top:-39%;left:71%;transform:translateX(-71%)}
+.zoom{position:absolute;inset:0;transform-origin:68% 55%;animation:heroIn 2.6s var(--ease) both}
+.zoom img{width:100%;height:100%;object-fit:cover}
+@keyframes heroIn{from{opacity:0;transform:scale(1.14)}to{opacity:1;transform:scale(1)}}
+.tl{position:absolute;border-radius:50%;mix-blend-mode:screen;opacity:0;pointer-events:none;animation:brakeTap 2.4s .9s linear forwards}
+.tl-l{left:53.8%;top:46.3%;width:19.6%;height:18%;background:radial-gradient(closest-side,rgba(255,120,110,.95),rgba(255,40,50,.6) 35%,rgba(255,0,30,.18) 65%,rgba(255,0,30,0))}
+.tl-r{left:72.4%;top:46.7%;width:13%;height:16%;background:radial-gradient(closest-side,rgba(255,120,110,.95),rgba(255,40,50,.6) 35%,rgba(255,0,30,.18) 65%,rgba(255,0,30,0))}
+.tl-f{left:30%;top:66%;width:78%;height:36%;background:radial-gradient(closest-side,rgba(255,30,60,.55),rgba(255,0,40,.2) 55%,rgba(255,0,40,0));animation-name:floorTap}
+@keyframes brakeTap{0%{opacity:0}14%{opacity:1}22%{opacity:.25}34%{opacity:1}100%{opacity:.72}}
+@keyframes floorTap{0%{opacity:0}14%{opacity:.9}22%{opacity:.2}34%{opacity:1}100%{opacity:.6}}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,12,13,.7) 0%,rgba(11,12,13,0) 22%,rgba(11,12,13,0) 40%,rgba(11,12,13,.78) 60%,var(--asph) 82%)}
+.hero-in{position:relative}
+.hero h1{font-size:clamp(4.6rem,22vw,10rem);line-height:.84;margin:0 0 1.2rem;letter-spacing:-.01em}
+.hero h1 .ln{display:block;overflow:hidden;padding:.02em 0 .04em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:lineUp 1.05s var(--ease) both}
+.hero h1 .ln:nth-child(1)>span{animation-delay:.25s}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.37s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.49s}
+.hero h1 .red{color:var(--tail);text-shadow:0 0 30px rgba(255,45,59,.45)}
+@keyframes lineUp{to{transform:none}}
+.rise{opacity:0;transform:translateY(18px);animation:rise .9s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero .eyebrow{animation-delay:.15s}
+.hero .lead{color:#c3c8cd;animation-delay:.75s;margin-bottom:1.5rem}
+.hero .lead strong{color:var(--bone);font-weight:600}
+.hero-cta{display:grid;gap:10px;animation-delay:.9s}
+.hero-cta .btn{width:100%}
+.status{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.2rem;font:600 .8rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#c3c8cd;animation-delay:1.05s}
+.status i{width:9px;height:9px;border-radius:50%;background:#6b7076}
+.status.open i{background:#37d67a;box-shadow:0 0 10px #37d67a;animation:pulse 1.8s infinite}
+.status.closed i{background:var(--tail);box-shadow:0 0 10px var(--tail)}
+@keyframes pulse{50%{opacity:.35}}
+
+/* ticker */
+.ticker{background:var(--tail);color:#fff;overflow:hidden;border-block:1px solid #ff5560;position:relative;z-index:2}
+.ticker-track{display:flex;width:max-content;animation:tick 32s linear infinite}
+.ticker ul{display:flex;align-items:center;list-style:none;margin:0;padding:0}
+.ticker li{display:flex;align-items:center;gap:1.4rem;padding:0 1.4rem 0 0;font:900 1.7rem/1 var(--display);text-transform:uppercase;letter-spacing:.02em;height:64px;white-space:nowrap}
+.ticker li svg{width:22px;height:22px;opacity:.8}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* sections */
+section{position:relative}
+.sec{padding:96px 0}
+.sec-head{margin-bottom:2.6rem}
+.sec-head .lead{margin-top:1.1rem}
+
+/* reveal */
+[data-rv]{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+[data-rv].in{opacity:1;transform:none}
+[data-rv="2"]{transition-delay:.08s}[data-rv="3"]{transition-delay:.16s}[data-rv="4"]{transition-delay:.24s}
+
+/* WORK cards with roll-up doors */
+.work{background:var(--asph)}
+.cards{display:grid;gap:18px;list-style:none;margin:0;padding:0}
+.card{position:relative;border-radius:10px;overflow:hidden;background:var(--steel);border:1px solid var(--line);transition:transform .35s var(--ease),border-color .3s}
+.card a{display:block;text-decoration:none;color:inherit}
+.card:hover{transform:translateY(-3px);border-color:#4a3034}
+.card .pic{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0e0f10}
+.card .pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform .9s var(--ease)}
+.card:hover .pic img{transform:scale(1.08)}
+.door{position:absolute;inset:0;z-index:2;background:repeating-linear-gradient(180deg,#3b4045 0 2px,#5d6369 2px 3px,#4a5056 3px 21px,#2f3438 21px 24px);transform:translateY(0);transition:transform 1.25s var(--ease-io)}
+.door::after{content:"";position:absolute;left:50%;bottom:10px;width:56px;height:8px;margin-left:-28px;border-radius:3px;background:#1d2023;box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+.door::before{content:"";position:absolute;inset:auto 0 0 0;height:5px;background:var(--tail);box-shadow:0 0 12px var(--tail)}
+.card.open .door{transform:translateY(-101%)}
+.card .num{position:absolute;z-index:3;top:12px;left:12px;font:800 .8rem/1 var(--body);letter-spacing:.16em;background:rgba(11,12,13,.75);padding:.5rem .6rem;border-radius:4px;color:var(--bone)}
+.card .body{padding:1.3rem 1.3rem 1.4rem}
+.card h3{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.55rem}
+.card h3 svg{width:26px;height:26px;color:var(--tail);transition:transform .3s var(--ease);flex:none}
+.card:hover h3 svg{transform:translateX(4px)}
+.card p{color:var(--mute);font-size:1rem}
+
+/* BRAKES signature */
+.brakes{background:radial-gradient(120% 80% at 70% 50%,#17191c 0%,var(--asph) 70%);height:330vh}
+.brakes .stage{position:sticky;top:calc(var(--ribbon) + var(--nav));height:calc(100svh - var(--ribbon) - var(--nav));overflow:hidden;display:flex;align-items:center}
+.brakes .stage .wrap{display:grid;grid-template-rows:auto 1fr auto;height:100%;padding-top:18px;padding-bottom:calc(88px + env(safe-area-inset-bottom));gap:8px}
+.b-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.b-top h2{font-size:clamp(2.6rem,11vw,6.2rem)}
+.speedo{text-align:right;flex:none}
+.speedo b{display:block;font:900 clamp(3.4rem,15vw,8rem)/.8 var(--display);color:var(--bone);font-variant-numeric:tabular-nums;min-width:2.2ch}
+.speedo span{font:700 .72rem/1 var(--body);letter-spacing:.24em;color:var(--mute)}
+.rotor-zone{position:relative;display:grid;place-items:center;min-height:0}
+.rotor{position:relative;width:min(84vw,46svh,560px);aspect-ratio:1}
+.rotor>*{position:absolute;inset:0;border-radius:50%}
+.r-base{background:
+  repeating-radial-gradient(circle,rgba(0,0,0,.09) 0 1px,transparent 1px 3.5px),
+  conic-gradient(from 18deg,#585d62,#c8ccd0 10%,#6c7176 24%,#a3a9ae 38%,#4f5459 52%,#d7dbde 66%,#62676c 80%,#9ca2a7 90%,#585d62);
+  -webkit-mask:radial-gradient(circle,transparent 0 33%,#000 33.4%);mask:radial-gradient(circle,transparent 0 33%,#000 33.4%);
+  box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.r-spin{will-change:transform}
+.r-spin svg{width:100%;height:100%;display:block;overflow:visible}
+.r-blur{background:repeating-conic-gradient(rgba(20,22,24,.0) 0 5deg,rgba(20,22,24,.38) 6deg 9deg,rgba(20,22,24,0) 10deg 15deg);-webkit-mask:radial-gradient(circle,transparent 0 40%,#000 41% 93%,transparent 94%);mask:radial-gradient(circle,transparent 0 40%,#000 41% 93%,transparent 94%);opacity:0}
+.r-heat{opacity:0;background:radial-gradient(circle,transparent 0 34%,rgba(90,8,4,.25) 38%,rgba(140,18,6,.62) 52%,rgba(185,32,8,.74) 70%,rgba(140,18,6,.62) 86%,rgba(90,8,4,.3) 93%,transparent 95%)}
+.r-hot{mix-blend-mode:screen;opacity:0;background:radial-gradient(circle,transparent 0 46%,rgba(255,90,20,0) 50%,rgba(255,110,25,.62) 64%,rgba(255,150,45,.55) 72%,rgba(255,80,20,.4) 82%,transparent 91%)}
+.r-bloom{inset:-14%;opacity:0;background:radial-gradient(circle,rgba(255,60,30,.38),rgba(255,40,20,.12) 45%,transparent 70%)}
+.caliper{border-radius:0;inset:auto;right:-9%;top:50%;width:34%;height:58%;margin-top:-29%;transform:translateX(16%);transition:transform .5s var(--ease)}
+.caliper svg{width:100%;height:100%;display:block;filter:drop-shadow(-8px 14px 18px rgba(0,0,0,.6))}
+.brakes.clamp .caliper{transform:translateX(0)}
+.rotor>#sparks{position:absolute;inset:-25%;width:150%;height:150%;border-radius:0;pointer-events:none}
+.b-bottom{position:relative;min-height:122px}
+.sym{position:absolute;inset:0;opacity:0;transform:translateY(14px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.sym.on{opacity:1;transform:none}
+.sym b{display:block;font:900 1.9rem/1 var(--display);text-transform:uppercase;color:var(--heat);margin-bottom:.35rem}
+.sym p{color:#c3c8cd;max-width:30rem}
+.sym .btn{margin-top:.9rem}
+.b-bar{position:absolute;left:0;right:0;top:-18px;height:3px;background:var(--line);overflow:hidden}
+.b-bar i{position:absolute;inset:0;background:linear-gradient(90deg,var(--tail),var(--heat));transform-origin:left;transform:scaleX(0)}
+
+/* EXHAUST */
+.exhaust{background:var(--concrete);color:var(--ink)}
+.exhaust .eyebrow{color:var(--tail-deep)}
+.exhaust .lead{color:var(--ink-mute)}
+.ex-grid{display:grid;gap:40px}
+.ex-left .lead{margin-top:1.1rem}
+.visit h2{font-size:clamp(3rem,13vw,5.4rem);white-space:nowrap}
+.ex-photo{border-radius:10px;overflow:hidden;margin-top:2rem;aspect-ratio:3/2}
+.ex-photo img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.ex-photo:hover img{transform:scale(1.03)}
+.run{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px 1fr;gap:16px;min-height:150px}
+.pipe{position:relative;display:flex;justify-content:center}
+.pipe .tube{position:absolute;top:0;bottom:0;left:50%;width:18px;margin-left:-9px;background:linear-gradient(90deg,#7c8288,#d5d9dc 35%,#9aa0a5 60%,#5f646a);overflow:hidden}
+.st:first-child .tube{top:22px;border-radius:9px 9px 0 0}
+.st:last-child .tube{bottom:30px;border-radius:0 0 4px 4px}
+.tube i{position:absolute;inset:0;background:linear-gradient(180deg,var(--tail),var(--ember) 70%,var(--heat));transform-origin:top;transform:scaleY(0);opacity:.92}
+.tube .puff{position:absolute;left:4px;width:10px;height:10px;border-radius:50%;background:rgba(255,236,210,.85);top:-12px;opacity:0}
+.st.lit .puff{animation:flow 1.6s linear infinite}
+.st.lit .puff:nth-child(3){animation-delay:.53s}.st.lit .puff:nth-child(4){animation-delay:1.06s}
+@keyframes flow{0%{transform:translateY(0);opacity:0}15%{opacity:.9}85%{opacity:.9}100%{transform:translateY(170px);opacity:0}}
+.part{position:relative;z-index:1;margin-top:6px;width:56px;height:56px;border-radius:50%;background:var(--concrete);display:grid;place-items:center;box-shadow:0 0 0 2px var(--ink)}
+.part svg{width:32px;height:32px;color:var(--ink);transition:color .4s}
+.st.lit .part{box-shadow:0 0 0 2px var(--tail),0 0 0 7px rgba(255,45,59,.14)}
+.st.lit .part svg{color:var(--tail-deep)}
+.st .txt{padding:10px 0 34px}
+.st .txt small{font:700 .72rem/1 var(--body);letter-spacing:.2em;color:var(--ink-mute)}
+.st h3{margin:.35rem 0 .45rem;font-size:2.1rem}
+.st p{color:var(--ink-mute);max-width:30rem}
+.tail-out{position:absolute;left:50%;bottom:0;width:0;height:0}
+.tail-out span{position:absolute;left:-14px;top:-30px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,rgba(120,126,132,.5),rgba(120,126,132,0) 70%);opacity:0}
+.st.lit .tail-out span{animation:exhale 2.4s ease-out infinite}
+.st.lit .tail-out span:nth-child(2){animation-delay:.8s}.st.lit .tail-out span:nth-child(3){animation-delay:1.6s}
+@keyframes exhale{0%{transform:translate(0,0) scale(.4);opacity:0}20%{opacity:.9}100%{transform:translate(-10px,70px) scale(3.2);opacity:0}}
+
+/* BODY */
+.body-sec{background:#0a0a0b;overflow:hidden;padding:0}
+.body-media{position:relative;height:72svh;min-height:460px;overflow:hidden}
+.body-media img{width:100%;height:120%;object-fit:cover;object-position:50% 85%;will-change:transform}
+.body-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.6) 0%,rgba(10,10,11,0) 22%,rgba(10,10,11,0) 50%,#0a0a0b 100%)}
+.body-in{position:relative;z-index:1;margin-top:-30svh;padding-top:0;padding-bottom:96px;display:flex;flex-direction:column;justify-content:flex-end}
+.body-in h2 .ember{color:var(--ember)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:1.6rem 0 2.2rem;list-style:none;padding:0}
+.tags li{font:600 .9rem/1 var(--body);padding:.7rem .9rem;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(0,0,0,.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.quote{position:relative;max-width:44rem;margin:0;padding:1.5rem 1.4rem 1.4rem;border-left:4px solid var(--ember);background:rgba(18,20,22,.82);border-radius:0 10px 10px 0;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.quote p{font-size:1.15rem;line-height:1.5;color:var(--bone)}
+.quote footer{margin-top:1rem;font:600 .82rem/1.4 var(--body);letter-spacing:.04em;color:var(--mute)}
+.quote footer b{color:var(--bone);font-weight:700}
+.kind{display:inline-block;font:700 .66rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--heat);margin-bottom:.8rem}
+
+/* MAKES */
+.makes{background:var(--asph);padding:84px 0 70px;overflow:hidden}
+.makes h2{margin-bottom:.6rem}
+.rows{margin-top:2.2rem;display:grid;gap:6px}
+.row{display:flex;width:max-content;animation:tick 60s linear infinite}
+.row.rev{animation-direction:reverse;animation-duration:70s}
+.row span{font:900 clamp(2.6rem,9vw,5rem)/1.05 var(--display);text-transform:uppercase;padding-right:.55em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.2px #4b5157}
+.row span:nth-child(5n+2){color:var(--bone);-webkit-text-stroke:0}
+.row span:nth-child(7n+4){color:var(--tail);-webkit-text-stroke:0}
+
+/* PEOPLE */
+.people{background:var(--concrete);color:var(--ink)}
+.people .eyebrow{color:var(--tail-deep)}
+.pp-grid{display:grid;gap:44px}
+.odo{display:flex;gap:6px;margin:1.6rem 0 .9rem}
+.odo .dg{width:clamp(58px,17vw,96px);height:clamp(84px,24vw,138px);border-radius:8px;background:linear-gradient(180deg,#0b0c0d,#202326 48%,#0b0c0d 52%,#1a1c1f);overflow:hidden;position:relative;box-shadow:inset 0 0 0 1px #000,0 12px 24px -12px rgba(0,0,0,.5)}
+.odo .dg::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.6)}
+.odo .reel{display:flex;flex-direction:column;transition:transform 2.2s var(--ease)}
+.odo .reel span{height:clamp(84px,24vw,138px);display:grid;place-items:center;font:900 clamp(3.4rem,13vw,6rem)/1 var(--display);color:var(--bone)}
+.odo .dg:last-child span{color:var(--heat)}
+.since-note{color:var(--ink-mute);font-size:1rem}
+.big-quote{margin:0;position:relative}
+.big-quote .kind{display:block}
+.big-quote .mark{font:900 6rem/1 var(--display);color:var(--tail);display:block;height:3.4rem;overflow:hidden;margin-top:.2rem}
+.big-quote p{font:700 clamp(1.75rem,6.4vw,2.7rem)/1.1 var(--display);letter-spacing:.005em}
+.big-quote p em{font-style:normal;color:var(--tail-deep)}
+.big-quote footer{margin-top:1.2rem;font:600 .86rem/1.4 var(--body);color:var(--ink-mute)}
+.big-quote footer b{color:var(--ink)}
+.big-quote .kind{color:var(--tail-deep)}
+.ask{margin-top:2rem;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;padding:1.2rem;border-radius:10px;background:#fff;border:1px solid var(--ink-line)}
+.ask b{font:900 1.8rem/1 var(--display);text-transform:uppercase}
+.ask span{color:var(--ink-mute);font-size:.98rem;flex:1 1 200px}
+
+/* VISIT */
+.visit{background:#0a0b0c;overflow:hidden}
+.visit-bg{position:absolute;inset:0;opacity:.16}
+.visit-bg img{width:100%;height:100%;object-fit:cover}
+.visit::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,#0a0b0c 0%,rgba(10,11,12,.6) 30%,#0a0b0c 100%)}
+.visit .wrap{position:relative;z-index:1}
+.v-grid{display:grid;gap:40px}
+.sign-wrap{perspective:700px;margin:0 0 2rem;height:118px}
+.sign{display:inline-block;transform-origin:50% 0;transform:rotateX(-80deg);transition:transform 1.4s cubic-bezier(.3,1.6,.4,1)}
+.sign.in{transform:none}
+.sign .post{width:10px;height:22px;margin:0 auto;background:linear-gradient(90deg,#6b7076,#c3c8cc,#6b7076)}
+.sign .plate{display:flex;align-items:baseline;gap:.6rem;background:#0f6b3a;border:3px solid #f4f4f0;border-radius:8px;padding:.6rem 1.1rem .5rem;box-shadow:0 0 0 2px #0f6b3a,0 18px 30px -12px rgba(0,0,0,.8)}
+.sign .plate b{font:800 2.6rem/1 var(--display);color:#fff;letter-spacing:.04em}
+.sign .plate span{font:700 1rem/1 var(--display);color:#fff;letter-spacing:.06em}
+.info{display:grid;gap:22px;margin-top:1.8rem}
+.info h3{font-size:1.25rem;letter-spacing:.06em;color:var(--mute);margin-bottom:.6rem}
+.addr{font-size:1.25rem;line-height:1.35}
+.hours{width:100%;border-collapse:collapse;max-width:26rem}
+.hours td{padding:.55rem 0;border-bottom:1px solid var(--line);font-size:1.02rem}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:#c3c8cd}
+.hours tr.today td{color:var(--bone);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:.6rem;font:700 .62rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;background:var(--tail);color:#fff;padding:.25rem .4rem;border-radius:3px;vertical-align:middle}
+.pay{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.pay li{font:600 .88rem/1 var(--body);padding:.6rem .8rem;border-radius:6px;background:var(--steel);border:1px solid var(--line)}
+.v-actions{display:grid;gap:10px;margin-top:2rem}
+.v-actions .btn{width:100%}
+.contact-line{display:flex;align-items:center;gap:.6rem;color:#c3c8cd;text-decoration:none;min-height:44px;word-break:break-all}
+.contact-line:hover{color:var(--bone)}
+.contact-line svg{width:20px;height:20px;color:var(--tail);flex:none}
+
+/* form */
+.form{background:var(--bone);color:var(--ink);border-radius:12px;padding:1.5rem 1.2rem;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.form h3{font-size:2.3rem;margin-bottom:.4rem}
+.form .sub{color:var(--ink-mute);margin-bottom:1.3rem;font-size:.98rem}
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld label{font:700 .78rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#3d4146}
+.fld input,.fld select,.fld textarea{width:100%;min-height:50px;padding:.75rem .9rem;border-radius:6px;border:1.5px solid #c9c2b4;background:#fff;font-size:16px;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.fld textarea{min-height:96px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--tail);box-shadow:0 0 0 4px rgba(255,45,59,.15)}
+.two{display:grid;gap:0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:999px;border:1.5px solid #c9c2b4;background:#fff;font:600 .95rem/1 var(--body);text-transform:none;letter-spacing:0;color:var(--ink);cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .15s}
+.chips span:active{transform:scale(.96)}
+.chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--tail);outline-offset:2px}
+.form .btn{width:100%;margin-top:6px}
+.sent{display:none;margin-top:14px;padding:.9rem 1rem;border-radius:8px;background:#e6f6ec;color:#11502b;font-weight:600;border:1px solid #b6e2c6}
+.sent.show{display:block;animation:rise .5s var(--ease)}
+
+/* footer */
+.foot{background:#000;color:#8d9399;padding:56px 0 calc(110px + env(safe-area-inset-bottom));font-size:.94rem}
+.foot .wrap{display:grid;gap:26px}
+.foot .logo-text{color:var(--bone)}
+.foot a{color:#c3c8cd}
+.foot .fine{font-size:.82rem;line-height:1.55;border-top:1px solid #1d2023;padding-top:20px}
+.foot .fine a{color:var(--tail);text-decoration:none;font-weight:700}
+
+/* mobile action bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:85;display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,12,13,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s var(--ease)}
+.mbar.show{transform:none}
+.mbar .btn{min-height:50px;padding:0 .6rem;font-size:.86rem;gap:.45rem}
+.mbar .btn svg{width:18px;height:18px}
+
+@media (min-width:600px){
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-cta .btn{width:auto}
+  .cards{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr 1fr}
+  .v-actions{grid-template-columns:1fr 1fr}
+  .v-actions .btn{width:auto}
+}
+@media (min-width:900px){
+  :root{--gut:40px;--nav:74px;--ribbon:34px}
+  .ribbon{font-size:.8rem}
+  .nav-links{display:flex}
+  .nav .btn .long{display:inline}
+  .frame{height:auto;width:max(100cqw,150.4cqh);top:50%;left:62%;transform:translate(-62%,-50%)}
+  .hero{align-items:center;padding-bottom:70px}
+  .hero-shade{background:linear-gradient(90deg,rgba(11,12,13,.92) 0%,rgba(11,12,13,.55) 36%,rgba(11,12,13,0) 62%),linear-gradient(180deg,rgba(11,12,13,.6) 0%,rgba(11,12,13,0) 25%,rgba(11,12,13,0) 70%,var(--asph) 100%)}
+  .hero h1{font-size:clamp(7rem,10.5vw,10.5rem)}
+  .hero-in{max-width:var(--wrap)}
+  .hero .lead{max-width:30rem}
+  .sec{padding:130px 0}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .card .pic{aspect-ratio:3/4}
+  .brakes .stage .wrap{grid-template-columns:1fr 1.05fr;grid-template-rows:auto 1fr;column-gap:56px;padding-bottom:40px}
+  .b-top{grid-column:1;grid-row:1;flex-direction:column;align-items:flex-start;gap:2rem}
+  .speedo{text-align:left}
+  .rotor-zone{grid-column:2;grid-row:1/3}
+  .rotor{width:min(40vw,68svh,600px)}
+  .b-bottom{grid-column:1;grid-row:2;align-self:start;margin-top:1.4rem;min-height:180px}
+  .ex-grid{grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+  .ex-left{position:sticky;top:calc(var(--ribbon) + var(--nav) + 40px)}
+  .st{grid-template-columns:90px 1fr;gap:28px;min-height:170px}
+  .body-media{position:absolute;inset:0;height:auto}
+  .body-media img{object-position:70% 40%}
+  .body-media::after{background:linear-gradient(90deg,rgba(10,10,11,.88) 0%,rgba(10,10,11,.5) 45%,rgba(10,10,11,.1) 75%),linear-gradient(180deg,rgba(10,10,11,.5),rgba(10,10,11,0) 30%,rgba(10,10,11,.4) 80%,#0a0a0b)}
+  .body-in{margin-top:0;padding-top:160px;padding-bottom:130px;min-height:100svh}
+  .pp-grid{grid-template-columns:.9fr 1.1fr;gap:90px;align-items:center}
+  .v-grid{grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+  .form{padding:2.2rem 2rem}
+  .foot{padding-bottom:56px}
+  .foot .wrap{grid-template-columns:1.2fr 1fr 1fr}
+  .foot .fine{grid-column:1/-1}
+  .mbar{display:none}
+}
+@media (min-width:1200px){
+  .hero h1{font-size:10.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .ticker-track,.row{animation:none!important}
+  [data-rv]{opacity:1;transform:none}
+  .door{display:none}
+  .brakes{height:auto}
+  .brakes .stage{position:relative;top:0;height:auto;min-height:100svh}
+  .sym{position:relative;opacity:1;transform:none;margin-bottom:1rem}
+  .b-bottom{min-height:0}
+  .tube i{transform:none}
+  .tl{opacity:.72}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" role="note"><span>Concept preview made for Downtown Autobody by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Downtown Autobody, back to top">
+      <svg class="logo-mark" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="#b9bec3"/><circle r="46" fill="none" stroke="#7d8287" stroke-width="2"/><g fill="#2a2e32"><circle cx="0" cy="-34" r="3.2"/><circle cx="29.4" cy="-17" r="3.2"/><circle cx="29.4" cy="17" r="3.2"/><circle cx="0" cy="34" r="3.2"/><circle cx="-29.4" cy="17" r="3.2"/><circle cx="-29.4" cy="-17" r="3.2"/></g><circle r="19" fill="#3a3f44"/><circle r="7" fill="#0b0c0d"/><path d="M30-38A48 48 0 0 1 30 38L22 29A36 36 0 0 0 22-29Z" fill="#ff2d3b"/></svg>
+      <span class="logo-text">Downtown<br>Autobody<small>Fort Wayne &middot; Pearl St</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#work">Services</a></li>
+      <li><a href="#brakes">Brakes</a></li>
+      <li><a href="#exhaust">Exhaust</a></li>
+      <li><a href="#body">Body &amp; rust</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-red" href="tel:+12604262886"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call<span class="long">&nbsp;(260) 426-2886</span></a>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="hero-media" id="heroMedia" aria-hidden="true">
+    <div class="frame">
+      <div class="zoom">
+        <img src="assets/hero.webp" alt="" width="1600" height="1064" fetchpriority="high">
+        <i class="tl tl-f"></i><i class="tl tl-l"></i><i class="tl tl-r"></i>
+      </div>
+    </div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow rise">Exhaust &amp; brake specialists</p>
+    <h1 id="h1"><span class="ln"><span>Brakes.</span></span><span class="ln"><span>Exhaust.</span></span><span class="ln"><span class="red">Body.</span></span></h1>
+    <p class="lead rise">Fixing cars since 2003. Downtown at <strong>432 Pearl Street</strong>. Call to schedule and ask for Al.</p>
+    <div class="hero-cta rise">
+      <a class="btn btn-red" href="tel:+12604262886"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (260) 426-2886</a>
+      <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
+    </div>
+    <p class="status rise" id="status"><i></i><span>Mon&ndash;Fri 7&ndash;5 &middot; Sat 7&ndash;12</span></p>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <ul><li>Exhaust<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Brakes<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Body repair<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Painting<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Rust repair<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Auto repair &amp; service<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li></ul>
+    <ul><li>Exhaust<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Brakes<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Body repair<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Painting<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Rust repair<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li><li>Auto repair &amp; service<svg viewBox="-10 -10 20 20"><circle r="9" fill="none" stroke="#fff" stroke-width="2"/><circle r="3" fill="#fff"/></svg></li></ul>
+  </div>
+</div>
+
+<!-- WORK -->
+<section class="work sec" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-rv>What we work on</p>
+      <h2 id="work-h" data-rv="2">Doors up.<br>Bring it in.</h2>
+      <p class="lead" data-rv="3">One downtown shop for the parts of a car that stop it, quiet it and keep it looking right.</p>
+    </div>
+    <ul class="cards">
+      <li class="card" data-door><a href="#brakes">
+        <div class="pic"><img src="assets/wheel.webp" alt="Mechanic removing a wheel with an impact wrench" width="1000" height="666" loading="lazy"><div class="door"></div><span class="num">01</span></div>
+        <div class="body"><h3>Brakes<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Pads, rotors, calipers and lines. If it squeals, grinds or pulls, bring it in.</p></div>
+      </a></li>
+      <li class="card" data-door><a href="#exhaust">
+        <div class="pic"><img src="assets/under.webp" alt="Hands working on the underside of a car" width="1000" height="666" loading="lazy"><div class="door"></div><span class="num">02</span></div>
+        <div class="body"><h3>Exhaust<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Front pipe to tailpipe. Mufflers, hangers, leaks and that new rattle underneath.</p></div>
+      </a></li>
+      <li class="card" data-door><a href="#body">
+        <div class="pic"><img src="assets/weld.webp" alt="Welder at work with sparks flying" width="1200" height="800" loading="lazy"><div class="door"></div><span class="num">03</span></div>
+        <div class="body"><h3>Body &amp; paint<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Dents, panels, rusted-out fender wells and paint.</p></div>
+      </a></li>
+      <li class="card" data-door><a href="#visit">
+        <div class="pic"><img src="assets/hood.webp" alt="Mechanic working under an open hood" width="800" height="1200" loading="lazy"><div class="door"></div><span class="num">04</span></div>
+        <div class="body"><h3>Repair &amp; service<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Hear a noise you can&rsquo;t name? Bring it downtown and get it looked at.</p></div>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- BRAKES: signature -->
+<section class="brakes" id="brakes" aria-labelledby="brakes-h">
+  <div class="stage">
+    <div class="wrap">
+      <div class="b-top">
+        <div>
+          <p class="eyebrow">Brake specialists</p>
+          <h2 id="brakes-h">Sixty to<br>stopped.</h2>
+        </div>
+        <div class="speedo" aria-hidden="true"><b id="mph" class="tnum">60</b><span>MPH</span></div>
+      </div>
+      <div class="rotor-zone" aria-hidden="true">
+        <div class="rotor" id="rotor">
+          <div class="r-bloom" id="rBloom"></div>
+          <div class="r-base"></div>
+          <div class="r-spin" id="rSpin">
+            <svg viewBox="-100 -100 200 200">
+              <defs>
+                <radialGradient id="hatG" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#6d7277"/><stop offset=".6" stop-color="#3a3e42"/><stop offset="1" stop-color="#222528"/></radialGradient>
+                <g id="hole"><circle r="2.7" fill="#121416"/><circle r="2.7" fill="none" stroke="rgba(255,255,255,.35)" stroke-width=".5" transform="translate(.4 .4)"/></g>
+              </defs>
+              <g id="holes"></g>
+              <g fill="none" stroke="rgba(15,17,19,.55)" stroke-width="2.2" stroke-linecap="round" id="slots"></g>
+              <circle r="33.5" fill="url(#hatG)"/>
+              <circle r="33.5" fill="none" stroke="#15171a" stroke-width="1.6"/>
+              <circle r="27" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+              <g id="lugs"></g>
+              <circle r="11" fill="#0b0c0d"/>
+              <circle r="11" fill="none" stroke="#565b60" stroke-width="1.4"/>
+            </svg>
+          </div>
+          <div class="r-blur" id="rBlur"></div>
+          <div class="r-heat" id="rHeat"></div>
+          <div class="r-hot" id="rHot"></div>
+          <div class="caliper">
+            <svg viewBox="0 0 120 200">
+              <defs><linearGradient id="calG" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ff4a4f"/><stop offset=".45" stop-color="#d4121d"/><stop offset="1" stop-color="#7d0a11"/></linearGradient></defs>
+              <path d="M30 6 C80 10 112 50 114 100 C112 150 80 190 30 194 C18 194 10 186 12 174 L18 150 C22 140 30 136 38 128 C48 116 52 108 52 100 C52 92 48 84 38 72 C30 64 22 60 18 50 L12 26 C10 14 18 6 30 6Z" fill="url(#calG)"/>
+              <path d="M34 18 C74 24 100 58 101 100 C100 142 74 176 34 182" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="2"/>
+              <circle cx="34" cy="28" r="7" fill="#2a2d31" stroke="#9aa0a5" stroke-width="2"/>
+              <circle cx="34" cy="172" r="7" fill="#2a2d31" stroke="#9aa0a5" stroke-width="2"/>
+              <rect x="70" y="84" width="30" height="32" rx="6" fill="rgba(0,0,0,.22)"/>
+            </svg>
+          </div>
+          <canvas id="sparks"></canvas>
+        </div>
+      </div>
+      <div class="b-bottom" id="symptoms">
+        <div class="sym" data-at="0"><b>Squeal</b><p>That high whine when you brake is the wear indicator telling you the pads are getting thin.</p></div>
+        <div class="sym" data-at=".22"><b>Grinding</b><p>Metal on metal means the pads are gone and the rotors are taking the hit. Don&rsquo;t wait on this one.</p></div>
+        <div class="sym" data-at=".44"><b>Pulsing pedal</b><p>A pedal that shudders under your foot usually points to worn or warped rotors.</p></div>
+        <div class="sym" data-at=".64"><b>Pulling to one side</b><p>A sticking caliper or uneven pads can tug the car left or right every time you stop.</p></div>
+        <div class="sym" data-at=".84"><b>Stopped. Straight. Quiet.</b><p>That&rsquo;s the job. Call to schedule a brake check.</p><a class="btn btn-red" href="tel:+12604262886">Call (260) 426-2886</a></div>
+        <div class="b-bar"><i id="bBar"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXHAUST -->
+<section class="exhaust sec" id="exhaust" aria-labelledby="ex-h">
+  <div class="wrap ex-grid">
+    <div class="ex-left">
+      <p class="eyebrow" data-rv>Exhaust specialists</p>
+      <h2 id="ex-h" data-rv="2">Front pipe<br>to tailpipe.</h2>
+      <p class="lead" data-rv="3">Louder than it used to be? A rattle under the floor, or fumes you can smell? We follow the whole run until it&rsquo;s sealed and quiet again.</p>
+      <div class="ex-photo" data-rv="4"><img src="assets/wrench.webp" alt="Mechanic&rsquo;s hands turning a wrench" width="1000" height="750" loading="lazy"></div>
+    </div>
+    <ol class="run" id="run">
+      <li class="st"><div class="pipe"><div class="tube"><i></i><span class="puff"></span><span class="puff"></span><span class="puff"></span></div><div class="part"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h6v6M12 8h6v6M20 8h6v6"/><path d="M7 14c0 6 3 8 9 8s9-2 9-8"/><path d="M16 22v6"/></svg></div></div>
+        <div class="txt"><small>01</small><h3>Manifold</h3><p>Where it starts. A cracked manifold or blown gasket ticks under the hood and leaks fumes.</p></div></li>
+      <li class="st"><div class="pipe"><div class="tube"><i></i><span class="puff"></span><span class="puff"></span><span class="puff"></span></div><div class="part"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3v8"/><circle cx="16" cy="18" r="7"/><path d="M9 18h14"/></svg></div></div>
+        <div class="txt"><small>02</small><h3>Pipes &amp; hangers</h3><p>Salted Indiana winters eat hangers and clamps. When they let go, you hear it rattle under the floor.</p></div></li>
+      <li class="st"><div class="pipe"><div class="tube"><i></i><span class="puff"></span><span class="puff"></span><span class="puff"></span></div><div class="part"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 2v5M16 25v5"/><rect x="9" y="7" width="14" height="18" rx="5"/><path d="M13 12v8M16 12v8M19 12v8"/></svg></div></div>
+        <div class="txt"><small>03</small><h3>Converter</h3><p>It cleans up what leaves the engine. A rattle from inside it, or a rotten-egg smell, means it needs a look.</p></div></li>
+      <li class="st"><div class="pipe"><div class="tube"><i></i><span class="puff"></span><span class="puff"></span><span class="puff"></span></div><div class="part"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 2v4M16 26v4"/><rect x="7" y="6" width="18" height="20" rx="8"/><path d="M11 12h10M11 16h10M11 20h10"/></svg></div></div>
+        <div class="txt"><small>04</small><h3>Muffler</h3><p>Rust works from the inside out. A muffler that&rsquo;s rotted through is the usual reason a car suddenly sounds like a truck.</p></div></li>
+      <li class="st"><div class="pipe"><div class="tube"><i></i><span class="puff"></span><span class="puff"></span><span class="puff"></span></div><div class="part"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 2v12"/><path d="M11 14h10l-2 12h-6z"/></svg></div><div class="tail-out"><span></span><span></span><span></span></div></div>
+        <div class="txt"><small>05</small><h3>Tailpipe</h3><p>Sealed, hung tight and quiet. Call to schedule: (260) 426-2886.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- BODY & RUST -->
+<section class="body-sec" id="body" aria-labelledby="body-h">
+  <div class="body-media" id="bodyMedia" aria-hidden="true"><picture><source media="(max-width:899px)" srcset="assets/weld-m.webp"><img src="assets/weld.webp" alt="" width="1200" height="800" loading="lazy"></picture></div>
+  <div class="wrap body-in">
+    <p class="eyebrow" data-rv style="color:var(--ember)">Body, paint &amp; rust</p>
+    <h2 id="body-h" data-rv="2">Rust holes<br>don&rsquo;t fix<br><span class="ember">themselves.</span></h2>
+    <ul class="tags" data-rv="3"><li>Fender wells</li><li>Rust repair</li><li>Tailgates</li><li>Dents &amp; panels</li><li>Paint</li></ul>
+    <blockquote class="quote" data-rv="4">
+      <span class="kind">Customer review</span>
+      <p>&ldquo;I took my 2010 Ford F150 to Downtown Auto Body shop and had Al, the owner look at it tell me what needed to be done. Both rear fender wells were rusted out and in bad shape. Al was upfront and...&rdquo;</p>
+      <footer><b>Bill R.</b> &middot; Yelp review, April 2023, as shown on MapQuest</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- MAKES -->
+<section class="makes" aria-labelledby="makes-h">
+  <div class="wrap">
+    <p class="eyebrow" data-rv>Domestic &amp; import</p>
+    <h2 id="makes-h" data-rv="2">Ford to Volvo.</h2>
+  </div>
+  <div class="rows" aria-hidden="true">
+    <div class="row" id="row1"></div>
+    <div class="row rev" id="row2"></div>
+  </div>
+  <p class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Makes include Acura, Audi, BMW, Buick, Cadillac, Chevrolet, Chrysler, Dodge, Ford, GMC, Honda, Hyundai, Jaguar, Jeep, Kia, Land Rover, Lexus, Lincoln, Mazda, Mercedes-Benz, Mini, Mitsubishi, Nissan, Porsche, Subaru, Tesla, Toyota, Volkswagen and Volvo.</p>
+</section>
+
+<!-- PEOPLE -->
+<section class="people sec" id="reviews" aria-labelledby="pp-h">
+  <div class="wrap pp-grid">
+    <div>
+      <p class="eyebrow" data-rv>In business since</p>
+      <h2 id="pp-h" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">In business since 2003</h2>
+      <div class="odo" id="odo" aria-hidden="true">
+        <div class="dg"><div class="reel" data-to="2"></div></div>
+        <div class="dg"><div class="reel" data-to="0"></div></div>
+        <div class="dg"><div class="reel" data-to="0"></div></div>
+        <div class="dg"><div class="reel" data-to="3"></div></div>
+      </div>
+      <p class="since-note" data-rv="2">Fixing Fort Wayne&rsquo;s cars since 2003. Find us downtown at 432 Pearl Street.</p>
+    </div>
+    <div>
+      <blockquote class="big-quote" data-rv>
+        <span class="kind">Customer review</span>
+        <span class="mark" aria-hidden="true">&ldquo;</span>
+        <p>This is the place to go!! <em>Al and Brandon always get me in</em> for whatever repairs I need. Brakes, bodywork, or just because I can hear a noise going on with my car. I&rsquo;ve been coming here for over 20...</p>
+        <footer><b>Lisa C.</b> &middot; Yelp review, June 2026, as shown on MapQuest</footer>
+      </blockquote>
+      <div class="ask" data-rv="2">
+        <b>Ask for Al.</b>
+        <span>Call ahead to schedule your appointment.</span>
+        <a class="btn btn-ink" href="tel:+12604262886">Call the shop</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit sec" id="visit" aria-labelledby="visit-h">
+  <div class="visit-bg" aria-hidden="true"><img src="assets/tools.webp" alt="" width="1400" height="934" loading="lazy"></div>
+  <div class="wrap v-grid">
+    <div>
+      <div class="sign-wrap" aria-hidden="true"><div class="sign" id="sign"><div class="post"></div><div class="plate"><b>PEARL</b><span>ST</span></div></div></div>
+      <p class="eyebrow">Visit the shop</p>
+      <h2 id="visit-h">432 Pearl St.</h2>
+      <div class="info">
+        <div>
+          <p class="addr">432 Pearl St<br>Fort Wayne, IN 46802</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <table class="hours" id="hours">
+            <tr data-d="1"><td>Monday</td><td>7:00 am &ndash; 5:00 pm</td></tr>
+            <tr data-d="2"><td>Tuesday</td><td>7:00 am &ndash; 5:00 pm</td></tr>
+            <tr data-d="3"><td>Wednesday</td><td>7:00 am &ndash; 5:00 pm</td></tr>
+            <tr data-d="4"><td>Thursday</td><td>7:00 am &ndash; 5:00 pm</td></tr>
+            <tr data-d="5"><td>Friday</td><td>7:00 am &ndash; 5:00 pm</td></tr>
+            <tr data-d="6"><td>Saturday</td><td>7:00 am &ndash; 12:00 pm</td></tr>
+            <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+        <div>
+          <h3>We take</h3>
+          <ul class="pay"><li>Cash</li><li>Debit</li><li>Visa</li><li>Mastercard</li><li>Amex</li><li>Discover</li></ul>
+        </div>
+        <div>
+          <a class="contact-line" href="tel:+12604262886"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(260) 426-2886</a>
+          <a class="contact-line" href="mailto:allen@downtownautobody.comcastbiz.net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>allen@downtownautobody.comcastbiz.net</a>
+        </div>
+      </div>
+      <div class="v-actions">
+        <a class="btn btn-red" href="tel:+12604262886">Call to schedule</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=432+Pearl+St+Fort+Wayne+IN+46802" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+
+    <form class="form" id="book" novalidate>
+      <h3>Request an appointment</h3>
+      <p class="sub">Tell us about the car and what&rsquo;s going on. We&rsquo;ll call you back to set a time.</p>
+      <div class="two">
+        <div class="fld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      </div>
+      <div class="fld"><label for="f-car">Year, make &amp; model</label><input id="f-car" name="vehicle" placeholder="e.g. 2014 Chevy Malibu"></div>
+      <fieldset class="fld" style="border:0;padding:0;margin:0 0 14px">
+        <legend style="font:700 .78rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#3d4146;margin-bottom:8px;padding:0">What&rsquo;s it need?</legend>
+        <div class="chips">
+          <label><input type="radio" name="need" value="Brakes" checked><span>Brakes</span></label>
+          <label><input type="radio" name="need" value="Exhaust"><span>Exhaust</span></label>
+          <label><input type="radio" name="need" value="Body or rust"><span>Body or rust</span></label>
+          <label><input type="radio" name="need" value="A noise"><span>A noise</span></label>
+        </div>
+      </fieldset>
+      <div class="fld"><label for="f-msg">Anything else?</label><textarea id="f-msg" name="message" placeholder="When does it happen? What does it sound like?"></textarea></div>
+      <button class="btn btn-red" type="submit">Send request</button>
+      <p class="sent" id="sent" role="status">This is a preview. On the live site this goes straight to your inbox.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <span class="logo-text">Downtown<br>Autobody<small>Exhaust &amp; brake specialists</small></span>
+    </div>
+    <div>432 Pearl St<br>Fort Wayne, IN 46802<br><a href="tel:+12604262886">(260) 426-2886</a></div>
+    <div>Mon&ndash;Fri 7:00 am &ndash; 5:00 pm<br>Sat 7:00 am &ndash; 12:00 pm<br>Sun closed</div>
+    <p class="fine">Concept preview made for Downtown Autobody by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website. Photos: Unsplash (stock, not the shop or its work). Reviews quoted word for word as shown on MapQuest; &ldquo;...&rdquo; marks where the listing cuts them off.</p>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick contact">
+  <a class="btn btn-red" href="tel:+12604262886"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="btn btn-ghost" href="mailto:allen@downtownautobody.comcastbiz.net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a>
+  <a class="btn btn-ghost" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book</a>
+</nav>
+
+<script>
+(function(){
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function(s,c){return (c||document).querySelector(s)}, $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+
+  /* ---------- build rotor details ---------- */
+  var NS='http://www.w3.org/2000/svg';
+  var holes=$('#holes'), slots=$('#slots'), lugs=$('#lugs');
+  [[46,0],[56,7.5],[66,0],[76,7.5],[86,0]].forEach(function(r){
+    for(var i=0;i<12;i++){var a=(i*30+r[1]+ (r[0]>60?3:0))*Math.PI/180;var u=document.createElementNS(NS,'use');u.setAttribute('href','#hole');u.setAttribute('x',(Math.cos(a)*r[0]).toFixed(2));u.setAttribute('y',(Math.sin(a)*r[0]).toFixed(2));holes.appendChild(u);}
+  });
+  for(var s=0;s<6;s++){var a0=(s*60+15)*Math.PI/180,a1=a0+0.55;var p=document.createElementNS(NS,'path');
+    var x0=Math.cos(a0)*42,y0=Math.sin(a0)*42,x1=Math.cos(a1)*92,y1=Math.sin(a1)*92,cx=Math.cos(a0+0.15)*70,cy=Math.sin(a0+0.15)*70;
+    p.setAttribute('d','M'+x0.toFixed(1)+' '+y0.toFixed(1)+' Q'+cx.toFixed(1)+' '+cy.toFixed(1)+' '+x1.toFixed(1)+' '+y1.toFixed(1));slots.appendChild(p);}
+  for(var l=0;l<5;l++){var b=(l*72-90)*Math.PI/180;var c=document.createElementNS(NS,'circle');c.setAttribute('cx',(Math.cos(b)*21).toFixed(2));c.setAttribute('cy',(Math.sin(b)*21).toFixed(2));c.setAttribute('r','3.8');c.setAttribute('fill','#0e1012');c.setAttribute('stroke','#7c8186');c.setAttribute('stroke-width','1');lugs.appendChild(c);}
+
+  /* ---------- makes rows ---------- */
+  var makes=['Ford','Chevrolet','Toyota','Honda','Jeep','Dodge','GMC','Buick','Nissan','Subaru','Hyundai','Kia','Chrysler','Cadillac','Lincoln','Mazda','Volkswagen','Volvo','Audi','BMW','Mercedes-Benz','Lexus','Acura','Mitsubishi','Land Rover','Jaguar','Porsche','Mini','Tesla'];
+  function fill(el,arr){var h='';for(var k=0;k<2;k++){arr.forEach(function(m){h+='<span>'+m+'</span>'})}el.innerHTML=h;}
+  fill($('#row1'),makes.slice(0,15)); fill($('#row2'),makes.slice(15).concat(makes.slice(0,3)));
+
+  /* ---------- odometer reels ---------- */
+  $$('.reel').forEach(function(r){var h='';for(var i=0;i<=9;i++)h+='<span>'+i+'</span>';r.innerHTML=h+'<span>0</span>';});
+
+  /* ---------- status + today ---------- */
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get=function(t){var o=parts.filter(function(x){return x.type===t})[0];return o?o.value:''};
+    var dmap={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};var d=dmap[get('weekday')];var hr=parseInt(get('hour'),10)%24+parseInt(get('minute'),10)/60;
+    var close=d>=1&&d<=5?17:(d===6?12:0);var open=close&&hr>=7&&hr<close;
+    var st=$('#status');st.classList.add(open?'open':'closed');
+    var nextTxt=function(){ if(d===6&&hr<7) return 'opens 7 am today'; if(d>=1&&d<=5&&hr<7) return 'opens 7 am today'; if(d===5||d===6||d===0) return d===0?'opens Mon 7 am':(d===5?'opens Sat 7 am':'opens Mon 7 am'); return 'opens 7 am tomorrow'; };
+    st.querySelector('span').textContent=open?('Open now · until '+(close===17?'5 pm':'noon')):('Closed now · '+nextTxt());
+    var tr=$('#hours tr[data-d="'+d+'"]'); if(tr) tr.classList.add('today');
+  }catch(e){}
+
+  /* ---------- reveals, doors, odometer, sign ---------- */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;
+      if(t.hasAttribute('data-door')){setTimeout(function(){t.classList.add('open')},120+ (Array.prototype.indexOf.call(t.parentNode.children,t)*160));}
+      else if(t.id==='odo'){$$('.reel',t).forEach(function(r,i){var to=+r.getAttribute('data-to');var n=to+ (i<2?10:0);r.style.transitionDelay=(i*0.14)+'s';var cell=r.firstChild.offsetHeight;r.style.transform='translateY(-'+(to*cell)+'px)';});}
+      else t.classList.add('in');
+      io.unobserve(t);});},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+  if(RM){$$('[data-rv]').forEach(function(e){e.classList.add('in')});$$('[data-door]').forEach(function(e){e.classList.add('open')});$('#sign').classList.add('in');
+    $$('.reel').forEach(function(r){var to=+r.getAttribute('data-to');r.style.transform='translateY(-'+(to*r.firstChild.offsetHeight)+'px)';});}
+  else{$$('[data-rv],[data-door]').forEach(function(e){io.observe(e)});io.observe($('#odo'));io.observe($('#sign'));}
+  window.addEventListener('resize',function(){$$('.reel').forEach(function(r){if(r.style.transform){var to=+r.getAttribute('data-to');r.style.transitionDuration='0s';r.style.transform='translateY(-'+(to*r.firstChild.offsetHeight)+'px)';}})});
+
+  /* ---------- nav + mbar ---------- */
+  var nav=$('#nav'),mbar=$('#mbar'),hero=$('#top');
+
+  /* ---------- brakes signature ---------- */
+  var brakes=$('#brakes'),rSpin=$('#rSpin'),rBlur=$('#rBlur'),rHeat=$('#rHeat'),rHot=$('#rHot'),rBloom=$('#rBloom'),mph=$('#mph'),bBar=$('#bBar');
+  var syms=$$('.sym'),cv=$('#sparks'),ctx=cv.getContext('2d'),rotorEl=$('#rotor');
+  var angle=0,last=performance.now(),prog=0,inView=false,sparks=[],lastMph=-1,dpr=Math.min(window.devicePixelRatio||1,2);
+  function sizeCv(){var r=cv.getBoundingClientRect();cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr);}
+  sizeCv();window.addEventListener('resize',sizeCv);
+  var bio=new IntersectionObserver(function(es){inView=es[0].isIntersecting;if(inView){last=performance.now();requestAnimationFrame(tick);}},{threshold:0});
+  function brakeProgress(){var r=brakes.getBoundingClientRect();var travel=r.height-window.innerHeight*.75;return clamp((-r.top+window.innerHeight*.15)/travel,0,1);}
+  function setSym(p){var idx=0;syms.forEach(function(s,i){if(p>=+s.getAttribute('data-at'))idx=i});syms.forEach(function(s,i){s.classList.toggle('on',i===idx)});}
+  function tick(now){
+    if(!inView)return;
+    var dt=Math.min(.05,(now-last)/1000);last=now;
+    prog=brakeProgress();
+    var p=clamp((prog-.04)/.86,0,1);                 // braking phase
+    var speed=60*Math.pow(1-p,1.35);                  // mph
+    var omega=speed*11;                                // deg per second scale
+    angle=(angle+omega*dt)%360;
+    rSpin.style.transform='rotate('+angle.toFixed(2)+'deg)';
+    rBlur.style.opacity=(speed/60*.9).toFixed(3);
+    var heat=p<.62?p/.62:Math.max(.28,1-(p-.62)/.38*.72);
+    if(prog<.04)heat=0;
+    rHeat.style.opacity=heat.toFixed(3);
+    rHot.style.opacity=clamp((heat-.45)*1.8,0,1).toFixed(3);
+    rBloom.style.opacity=(heat*.95).toFixed(3);
+    brakes.classList.toggle('clamp',prog>.03);
+    var m=Math.round(speed);if(m!==lastMph){mph.textContent=m;lastMph=m;}
+    bBar.style.transform='scaleX('+prog.toFixed(4)+')';
+    setSym(prog);
+    // sparks at the caliper contact point (right edge)
+    var W=cv.width,H=cv.height;ctx.clearRect(0,0,W,H);var R=W/1.5,O=W*.25/1.5;
+    var rate=prog>.04?Math.min(1,heat*1.4)*Math.sqrt(speed/60)*4.5:0;
+    var n=Math.floor(rate+Math.random());
+    for(var i=0;i<n;i++){sparks.push({x:O+R*(.8+Math.random()*.06),y:O+R*(.69+Math.random()*.05),vx:-(Math.random()*.8+.15)*R*.55,vy:(Math.random()*.9+.3)*R*.5,life:1});}
+    ctx.globalCompositeOperation='lighter';
+    for(var j=sparks.length-1;j>=0;j--){var sp=sparks[j];sp.life-=dt*1.8;if(sp.life<=0){sparks.splice(j,1);continue;}
+      sp.vy+=R*1.4*dt;sp.x+=sp.vx*dt;sp.y+=sp.vy*dt;
+      ctx.strokeStyle='rgba(255,'+Math.round(150+sp.life*100)+','+Math.round(80*sp.life)+','+Math.min(1,sp.life*1.3).toFixed(2)+')';ctx.lineWidth=2*dpr;ctx.beginPath();ctx.moveTo(sp.x-sp.vx*.035,sp.y-sp.vy*.035);ctx.lineTo(sp.x,sp.y);ctx.stroke();}
+    requestAnimationFrame(tick);
+  }
+  if(RM){mph.textContent='0';rHeat.style.opacity=.3;brakes.classList.add('clamp');syms.forEach(function(s){s.classList.add('on')});bBar.style.transform='scaleX(1)';}
+  else{bio.observe(brakes);}
+
+  /* ---------- exhaust run ---------- */
+  var sts=$$('#run .st');
+  function exhaust(){
+    var vh=window.innerHeight,line=vh*.62;
+    sts.forEach(function(st){var r=st.getBoundingClientRect();var f=clamp((line-r.top)/r.height,0,1);
+      st.querySelector('.tube i').style.transform='scaleY('+f.toFixed(3)+')';st.classList.toggle('lit',f>.12);});
+  }
+
+  /* ---------- scroll loop ---------- */
+  var bodyImg=$('#bodyMedia img'),bodySec=$('#body'),heroMedia=$('#heroMedia'),ticking=false;
+  function onScroll(){
+    if(ticking)return;ticking=true;
+    requestAnimationFrame(function(){
+      var y=window.scrollY,vh=window.innerHeight;
+      nav.classList.toggle('solid',y>10);
+      mbar.classList.toggle('show',y>hero.offsetHeight*.55);
+      if(!RM){
+        if(y<vh*1.2)heroMedia.style.transform='translateY('+(y*.22).toFixed(1)+'px)';
+        var br=bodySec.getBoundingClientRect();if(br.bottom>0&&br.top<vh){var t=(br.top+br.height/2-vh/2)/(vh+br.height);bodyImg.style.transform='translateY('+(-8+t*-14).toFixed(2)+'%)';}
+        exhaust();
+      }
+      ticking=false;
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);
+  if(RM){sts.forEach(function(s){s.classList.add('lit')});}
+  onScroll();
+
+  /* ---------- form (preview only) ---------- */
+  $('#book').addEventListener('submit',function(e){e.preventDefault();var s=$('#sent');s.classList.remove('show');void s.offsetWidth;s.classList.add('show');});
+})();
+</script>
+</body>
+</html>

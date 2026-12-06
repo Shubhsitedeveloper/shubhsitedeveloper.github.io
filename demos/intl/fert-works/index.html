@@ -77,11 +77,12 @@ p{margin:0}
 
 /* hero */
 .hero{position:relative;min-height:100svh;padding:calc(var(--ribbon) + var(--nav) + 22px) 0 40px;display:flex;align-items:center;overflow:hidden;isolation:isolate}
-.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(2.6rem,5.4vw,5.1rem);line-height:.96;letter-spacing:-.045em}
+.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:clamp(28px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(2.6rem,4vw,4.6rem);line-height:.96;letter-spacing:-.045em}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln>span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--ease)}
 .hero h1 em{font-style:normal;color:var(--blade-hot)}
+@media (min-width:861px){.hero h1 .ln{white-space:nowrap}}
 .hero .lead{margin-top:1.4rem}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
 .hero-facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:2rem;padding:0;list-style:none;color:var(--muted);font-size:.88rem;font-weight:600}
@@ -158,7 +159,9 @@ p{margin:0}
 /* season (signature) */
 .season{position:relative;height:420svh;background:var(--soil)}
 .season-stage{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate}
-#lawn{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+#lawn{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.bigm{position:absolute;left:0;right:0;bottom:clamp(120px,30svh,300px);z-index:0;text-align:center;font:900 clamp(4.5rem,17vw,15rem)/.8 var(--display);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(143,211,101,.22);text-transform:uppercase;white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.bigm.sw{opacity:0}
 .season-ui{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-top:calc(var(--ribbon) + var(--nav) + 30px);align-content:start}
 .season-ui h2{font-size:clamp(1.9rem,4.4vw,3.5rem);max-width:12ch}
 .season-ui .lead{margin-top:1rem;font-size:1rem}
@@ -262,7 +265,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
 
 /* contact / footer */
 .visit{padding:clamp(70px,9vw,120px) 0 40px;background:var(--soil);position:relative;overflow:hidden}
-.visit-big{font:900 clamp(2.4rem,9vw,8.4rem)/.9 var(--display);letter-spacing:-.055em;text-decoration:none;display:block;color:var(--cream);transition:color .3s}
+.visit-big{font:900 min(8.2rem,calc((100vw - 2 * var(--gut)) / 11.2))/.95 var(--display);white-space:nowrap;letter-spacing:-.055em;text-decoration:none;display:block;padding:.45rem 0;color:var(--cream);transition:color .3s}
 .visit-big:hover{color:var(--spread)}
 .visit-big span{color:var(--blade-hot)}
 .visit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:clamp(40px,6vw,70px);border-top:1px solid var(--line);padding-top:30px}
@@ -346,7 +349,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
 </style>
 </head>
 <body>
-<!-- Concept demo for Fert Works Property Maintenance LLC. Facts from YellowPages, BBB (Serving Northern Indiana) and the business's own former site (Wayback Machine, Dec 2021). Photos: the business's own gallery from that site. -->
+<!-- Concept demo for Fert Works Property Maintenance LLC. Facts from YellowPages, BBB Serving Northern Indiana and the business's own published Google business site. Photos: the business's own gallery. -->
 <a class="skip" href="#main">Skip to content</a>
 <div class="ribbon" role="note"><span>Concept preview made for Fert Works by <a href="https://shubhsitedeveloper.github.io/">Shubhsitedeveloper</a>. Not the official website.</span></div>
 
@@ -378,7 +381,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
         <a class="btn btn-ghost" href="#estimate">Get an estimate</a>
       </div>
       <ul class="hero-facts fade" style="transition-delay:.85s">
-        <li>BBB Accredited, A+</li><li>Residential &amp; commercial</li><li>In business since 2019</li>
+        <li>BBB Accredited, A+</li><li>Residential &amp; commercial</li><li>Licensed &amp; insured</li>
       </ul>
     </div>
     <div class="hero-photo">
@@ -426,6 +429,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
 
 <section class="season" id="season" aria-labelledby="season-h">
   <div class="season-stage">
+    <div class="bigm" id="bigm" aria-hidden="true">Mar</div>
     <canvas id="lawn" aria-hidden="true"></canvas>
     <div class="wrap season-ui">
       <div>
@@ -442,7 +446,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
         <li><span class="rn">R5</span><div><h3>Late fall winterizer</h3><p>Roots stock up for winter, so spring green-up comes early.</p></div></li>
       </ol>
     </div>
-    <div class="meter" aria-hidden="true"><span id="mlabel">March</span><span class="bar"><i id="mbarfill"></i></span><span>November</span></div>
+    <div class="meter" aria-hidden="true"><span id="mlabel">March</span><span class="bar"><i id="mbarfill"></i></span><span id="mend">November</span></div>
   </div>
 </section>
 
@@ -450,7 +454,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
   <div class="wrap">
     <div class="sec-head">
       <div><p class="eyebrow">From the Fert Works gallery</p><h2 id="work-h">Lawns with lines.</h2></div>
-      <p class="lead">Real yards from around Fort Wayne, straight from the Fert Works photo gallery.</p>
+      <p class="lead">Real yards, straight from the Fert Works photo gallery. Stripes, clean edges, fresh beds.</p>
     </div>
     <div class="g-grid">
       <figure class="g1 rv"><img src="assets/lawn-wide.webp" width="768" height="768" alt="Wide striped lawn behind a row of homes" loading="lazy"></figure>
@@ -469,8 +473,8 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
     <p class="eyebrow">Customer reviews</p>
     <h2 id="rev-h">What the neighbors said.</h2>
     <div class="rev-grid">
-      <figure class="rev rv" style="margin:0"><q>Great company!!</q><figcaption class="who"><i>T</i><span>Turner E.<small>Customer review</small></span></figcaption></figure>
-      <figure class="rev rv" style="margin:0;--d:.1s"><q>Excellent job with lawn maintenance&hellip;</q><figcaption class="who"><i>H</i><span>Hy P.<small>Customer review</small></span></figcaption></figure>
+      <figure class="rev rv" style="margin:0"><q>Great company!!</q><figcaption class="who"><i>T</i><span>Turner E<small>Customer review</small></span></figcaption></figure>
+      <figure class="rev rv" style="margin:0;--d:.1s"><q>Excellent job with lawn maintenance&hellip;</q><figcaption class="who"><i>H</i><span>Hy P<small>Customer review</small></span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -603,7 +607,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
 
   /* season canvas */
   var season=d.getElementById('season'), cv=d.getElementById('lawn'), ctx=cv.getContext('2d');
-  var lis=d.querySelectorAll('#rounds li'), fill=d.getElementById('mbarfill'), mlabel=d.getElementById('mlabel');
+  var lis=d.querySelectorAll('#rounds li'), fill=d.getElementById('mbarfill'), mlabel=d.getElementById('mlabel'), mend=d.getElementById('mend'), bigm=d.getElementById('bigm');
   var months=['March','April','May','June','July','August','September','October','November'];
   var W=0,H=0,DPR=1,blades=[],weeds=[],grains=[],P=0,curRound=-1,running=false,raf=0,t0=performance.now();
   function rnd(a,b){return a+Math.random()*(b-a);}
@@ -704,7 +708,7 @@ legend{font-weight:700;font-size:.88rem;margin-bottom:8px;padding:0}
       lis.forEach(function(li,i){ li.classList.toggle('on',i===ri); li.classList.toggle('done',i<ri); li.classList.toggle('next',i===ri+1); });
     }
     fill.style.transform='scaleX('+P.toFixed(4)+')';
-    mlabel.textContent=months[Math.min(8,Math.floor(P*9))];
+    var mi=Math.min(8,Math.floor(P*9)); mlabel.textContent=months[mi]; mend.style.opacity=mi===8?0:1; var ab=months[mi].slice(0,3); if(bigm.textContent!==ab){ bigm.textContent=ab; }
   }
   function loop(now){
     if(!running) return;
