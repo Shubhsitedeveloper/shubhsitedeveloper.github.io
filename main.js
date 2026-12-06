@@ -397,6 +397,35 @@ col*=.94+.06*n(vec2(t*9.,0.));col*=k;col*=1.-.55*pow(length(uv-.5)*1.25,2.2);gl_
     card.style.setProperty('--mx', `${e.clientX - r.left}px`); card.style.setProperty('--my', `${e.clientY - r.top}px`);
   }));
 
+  /* ---------------- the archive: filters + show all ---------------- */
+  const arcGrid = $('#arcGrid');
+  if (arcGrid) {
+    const items = $$('.arc__item', arcGrid), more = $('#arcMore'), LIMIT = 12;
+    let filter = 'all', open = false;
+    const match = el => filter === 'all' || (filter === 'feat' ? el.dataset.f === '1' : el.dataset.r === filter);
+    const apply = animate => {
+      const shown = items.filter(match);
+      const visible = open ? shown : shown.slice(0, LIMIT);
+      items.forEach(el => { el.hidden = !visible.includes(el); });
+      more.parentElement.hidden = open || shown.length <= LIMIT;
+      more.textContent = `Show all ${shown.length} websites`;
+      if (animate && hasGSAP && !reduce) gsap.fromTo(visible, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'expo.out', stagger: .025, clearProps: 'transform,opacity' });
+      if (hasGSAP) ScrollTrigger.refresh();
+    };
+    $('#arcFilters').addEventListener('click', e => {
+      const b = e.target.closest('button[data-f]'); if (!b) return;
+      $$('#arcFilters button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      filter = b.dataset.f; open = false; apply(true);
+    });
+    more.addEventListener('click', () => {
+      const next = items.filter(match)[LIMIT];
+      open = true; apply(true);
+      if (next) next.querySelector('a').focus({ preventScroll: true });
+    });
+    apply(false);
+    if (hasGSAP && !reduce) gsap.from('.arc__head > *', { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .1, scrollTrigger: { trigger: '.arc', start: 'top 80%', once: true } });
+  }
+
   /* ---------------- ticket tilt ---------------- */
   if (finePointer && !reduce) $$('.tilt').forEach(el => {
     el.addEventListener('pointermove', e => {

@@ -41,7 +41,7 @@ const titleCard = (() => {
   g.fillText('P R E S E N T S', 800, 640);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 })();
-const slideSrc = ['assets/work/wash-hero.jpg', 'assets/work/sphere-hero.jpg', 'assets/work/film3d.jpg'];
+const slideSrc = ['assets/work/indibix-hero.jpg', 'assets/work/saelle-hero.jpg', 'assets/work/sphere-hero.jpg', 'assets/work/wash-hero.jpg'];
 const slideNames = ['Shubhsitedeveloper presents', 'Quick Wash Motors', 'Shaikh’s Sphere Enterprises', 'The 3D wash film'];
 const slides = [titleCard];
 slideSrc.forEach(src => {
