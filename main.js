@@ -302,65 +302,100 @@ col*=.94+.06*n(vec2(t*9.,0.));col*=k;col*=1.-.55*pow(length(uv-.5)*1.25,2.2);gl_
   /* ---------------- price calculator ---------------- */
   const CALC = {
     web: { label: 'Website', tiers: [
-      { n: 'Launch', p: 14999, f: 11999, time: '10 working days', pay: '50% · 50%', meta: 'Up to 7 pages' },
-      { n: 'Business', p: 34999, f: 27999, time: '15 working days', pay: '50% · 50%', meta: 'Up to 15 pages' },
-      { n: 'E-commerce', p: 69999, f: 55999, time: '25 working days', pay: '40% · 30% · 30%', meta: '50 products' }],
-      addons: [], note: 'Includes 7 days of marketing free.' },
-    '3d': { label: '3D website', tiers: [
-      { n: 'Cinematic Landing', p: 99999, time: '3–4 weeks', pay: '50% · 30% · 20%', meta: '1 page, 1 custom 3D model' },
-      { n: 'Immersive Brand Site', p: 279999, time: '6–8 weeks', pay: '50% · 30% · 20%', meta: '5–8 pages, 3–4 3D scenes' },
-      { n: '3D Experience', p: 549999, from: true, time: '8–12 weeks', pay: '50% · 30% · 20%', meta: 'Configurator or unit explorer' }],
-      addons: [{ n: 'Extra 3D model', p: 14999, from: true }, { n: 'Extra animated section', p: 14999 }, { n: 'AR “view in your room”', p: 24999 }, { n: 'Sound design', p: 19999 }],
-      note: 'Phones get a lighter version so the site stays fast.' },
+      { n: 'Starter', p: 5999, time: '7 working days', pay: '50% · 50%', meta: 'Up to 5 pages', renew: 1999 },
+      { n: 'Business', p: 11999, time: '12 working days', pay: '50% · 50%', meta: 'Up to 10 pages + blog', renew: 4999 },
+      { n: 'Online Store', p: 19999, time: '20 working days', pay: '40% · 30% · 30%', meta: 'Up to 30 products', renew: 9999 }],
+      addons: [{ n: '5 extra pages', p: 4995 }, { n: 'Online payments', p: 1999, not: [2] }, { n: 'Booking form', p: 1999 }, { n: '25 extra products', p: 999, only: [2] }, { n: 'Hindi or second language', pct: 30 }],
+      note: 'Domain, hosting and SSL free for year 1, all in your name.' },
     app: { label: 'Mobile app', tiers: [
-      { n: 'Starter App', p: 74999, f: 59999, time: '4–5 weeks', pay: '50% · 50%', meta: '10 screens, Android + web' },
-      { n: 'Business App', p: 299999, f: 239999, time: '9–11 weeks', pay: '30 · 30 · 30 · 10%', meta: '20 screens, Android + iPhone' },
-      { n: 'Advanced App', p: 799999, from: true, time: '14–20 weeks', pay: '30 · 30 · 30 · 10%', meta: 'Marketplace or delivery platform' }],
-      addons: [], note: 'Full source code is yours.' }
+      { n: 'Starter App', p: 24999, time: '3–4 weeks', pay: '40% · 30% · 30%', meta: 'Android + web app, 8 screens', care: 799 },
+      { n: 'Business App', p: 49999, time: '5–6 weeks', pay: '40% · 30% · 30%', meta: 'Payments, orders, 20 screens', care: 999 },
+      { n: 'Pro App', p: 99999, from: true, time: '8–10 weeks', pay: '40% · 30% · 30%', meta: 'Android + iPhone + web', care: 1499 }],
+      addons: [{ n: 'iPhone version', p: 30000, not: [2] }, { n: 'Online payments', p: 4999, only: [0] }, { n: 'WhatsApp alerts', p: 4999, only: [0] }, { n: 'Hindi or second language', pct: 30 }],
+      note: 'Full source code is yours. Store fees are paid by you: Google Play $25 once, Apple $99 a year.' },
+    soft: { label: 'Business software', tiers: [
+      { n: 'Starter', p: 24999, time: '3 weeks', pay: '40% · 30% · 30%', meta: '1 module, 3 staff logins', care: 799 },
+      { n: 'Business', p: 39999, time: '5 weeks', pay: '40% · 30% · 30%', meta: '3 modules, 10 staff logins', care: 999 },
+      { n: 'Pro', p: 59999, from: true, time: '6–8 weeks', pay: '40% · 30% · 30%', meta: 'Unlimited modules & branches', care: 1499 }],
+      addons: [{ n: 'Android app for staff', p: 24999 }, { n: 'Extra module', p: 9999, not: [2] }, { n: 'WhatsApp reminders', p: 4999, only: [0] }, { n: 'Import old Excel data', p: 2999 }, { n: 'Tally export', p: 4999, not: [2] }],
+      note: 'Prefer no big payment? Rent it: ₹4,999 setup + from ₹999 a month.' }
   };
   const calc = { cat: 'web', tier: 1, addons: new Set(), mkt: false };
   const tiersEl = $('#calcTiers'), addonsEl = $('#calcAddons');
+  const addonOk = (a, tier) => (!a.only || a.only.includes(tier)) && (!a.not || !a.not.includes(tier));
   function renderCalcControls() {
     const c = CALC[calc.cat];
-    tiersEl.setAttribute('aria-label', 'Package'); tiersEl.innerHTML = c.tiers.map((t, i) => `<button type="button" class="tier" role="radio" aria-checked="${i === calc.tier}" tabindex="${i === calc.tier ? 0 : -1}" data-i="${i}"><span class="tier__name">${t.n}</span><span class="tier__price">${t.from ? 'from ' : ''}${inr(t.f || t.p)}</span><span class="tier__meta">${t.meta}</span></button>`).join('');
-    addonsEl.innerHTML = c.addons.map((a, i) => `<button type="button" class="addon" aria-pressed="${calc.addons.has(i)}" data-i="${i}">+ ${a.n} <small>${a.from ? 'from ' : ''}${inr(a.p)}</small></button>`).join('');
+    tiersEl.setAttribute('aria-label', 'Package'); tiersEl.innerHTML = c.tiers.map((t, i) => `<button type="button" class="tier" role="radio" aria-checked="${i === calc.tier}" tabindex="${i === calc.tier ? 0 : -1}" data-i="${i}"><span class="tier__name">${t.n}</span><span class="tier__price">${t.from ? 'from ' : ''}${inr(t.p)}</span><span class="tier__meta">${t.meta}</span></button>`).join('');
+    renderAddons();
+    const care = $('#calcCareWrap'); care.hidden = calc.cat === 'web';
+  }
+  function renderAddons() {
+    const c = CALC[calc.cat];
+    [...calc.addons].forEach(i => { if (!addonOk(c.addons[i], calc.tier)) calc.addons.delete(i); });
+    addonsEl.innerHTML = c.addons.map((a, i) => addonOk(a, calc.tier) ? `<button type="button" class="addon" aria-pressed="${calc.addons.has(i)}" data-i="${i}">+ ${a.n} <small>${a.pct ? '+' + a.pct + '%' : inr(a.p)}</small></button>` : '').join('');
   }
   function updateCalc(animate = true) {
     const c = CALC[calc.cat], t = c.tiers[calc.tier];
-    let total = t.f || t.p, was = t.f ? t.p : 0;
-    c.addons.forEach((a, i) => { if (calc.addons.has(i)) { total += a.p; if (was) was += a.p; } });
-    const anyFrom = t.from || c.addons.some((a, i) => a.from && calc.addons.has(i));
-    const totalEl = $('#calcTotal'), prefix = anyFrom ? 'from ' : '', txt = prefix + inr(total);
+    let total = t.p;
+    c.addons.forEach((a, i) => { if (calc.addons.has(i)) total += a.pct ? Math.round(t.p * a.pct / 100) : a.p; });
+    const prefix = t.from ? 'from ' : '', txt = prefix + inr(total), totalEl = $('#calcTotal');
     if (animate && hasGSAP && !reduce) {
       const cur = parseInt(totalEl.textContent.replace(/[^\d]/g, ''), 10) || 0, o = { v: cur };
       gsap.killTweensOf(totalEl);
       gsap.to(o, { v: total, duration: .6, ease: 'power3.out', onUpdate: () => { totalEl.textContent = prefix + inr(o.v); }, onComplete: () => { totalEl.textContent = txt; } });
     } else totalEl.textContent = txt;
-    const wasEl = $('#calcWas'); wasEl.textContent = was ? inr(was) : ''; wasEl.hidden = !was;
-    $('#calcMonthly').hidden = !calc.mkt;
-    $('#calcTime').textContent = t.time; $('#calcPay').textContent = t.pay; $('#calcNote').textContent = (t.f ? 'Founding price for the first 5 clients, till 31 Dec 2026. ' : '') + c.note;
+    const mon = $('#calcMonthly');
+    if (calc.cat === 'web') { mon.hidden = false; mon.innerHTML = `Renews at <b>${inr(t.renew)}</b>/year from year 2`; }
+    else { mon.hidden = !calc.mkt; mon.innerHTML = `+ <b>${inr(t.care)}</b>/month care plan`; $('#calcCareSmall').textContent = `${inr(t.care)}/month: hosting, backups, fixes and small changes`; }
+    $('#calcTime').textContent = t.time; $('#calcPay').textContent = t.pay;
+    $('#calcNote').textContent = c.note + ' First 5 clients get a free logo till 31 Dec 2026.';
     const picked = c.addons.filter((a, i) => calc.addons.has(i)).map(a => a.n);
-    const text = `Hi Shubhsitedeveloper! I’d like a quote for:\n\n${c.label}: ${t.n} (${t.from ? 'from ' : ''}${inr(t.f || t.p)})${picked.length ? `\nAdd-ons: ${picked.join(', ')}` : ''}${calc.mkt ? '\nMonthly marketing: Local Starter (₹9,999/mo)' : ''}\nEstimate: ${txt} + taxes\n\nCan we discuss this?`;
+    const monthly = calc.cat === 'web' ? `\nRenewal from year 2: ${inr(t.renew)}/year` : (calc.mkt ? `\nCare plan: ${inr(t.care)}/month` : '');
+    const text = `Hi Shubhsitedeveloper! I’d like a quote for:\n\n${c.label}: ${t.n} (${prefix}${inr(t.p)})${picked.length ? `\nAdd-ons: ${picked.join(', ')}` : ''}${monthly}\nEstimate: ${txt} + taxes\n\nCan we discuss this?`;
     $('#calcSend').href = wa(text);
     clearTimeout(updateCalc.t); updateCalc.t = setTimeout(() => { $('#calcLive').textContent = `Estimate ${txt} plus taxes`; }, 700);
   }
+  function setCalcCat(cat) {
+    $$('#calcTabs button').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.cat === cat)));
+    calc.cat = cat; calc.tier = cat === 'web' ? 1 : (cat === 'app' ? 1 : 1); calc.addons.clear(); calc.mkt = false; $('#calcMkt').checked = false;
+    renderCalcControls(); updateCalc();
+  }
   $('#calcTabs').addEventListener('click', e => {
     const b = e.target.closest('button[data-cat]'); if (!b) return;
-    $$('#calcTabs button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-    calc.cat = b.dataset.cat; calc.tier = calc.cat === 'web' ? 1 : 0; calc.addons.clear();
-    renderCalcControls(); updateCalc();
+    setCalcCat(b.dataset.cat);
   });
   tiersEl.addEventListener('keydown', e => {
     const k = e.key; if (!['ArrowRight', 'ArrowDown', 'ArrowLeft', 'ArrowUp'].includes(k)) return;
     e.preventDefault(); const n = CALC[calc.cat].tiers.length;
     calc.tier = (calc.tier + (k === 'ArrowRight' || k === 'ArrowDown' ? 1 : n - 1)) % n;
     $$('.tier', tiersEl).forEach((x, i) => { x.setAttribute('aria-checked', String(i === calc.tier)); x.tabIndex = i === calc.tier ? 0 : -1; });
-    $$('.tier', tiersEl)[calc.tier].focus(); updateCalc();
+    renderAddons(); $$('.tier', tiersEl)[calc.tier].focus(); updateCalc();
   });
-  tiersEl.addEventListener('click', e => { const b = e.target.closest('.tier'); if (!b) return; calc.tier = +b.dataset.i; $$('.tier', tiersEl).forEach(x => { x.setAttribute('aria-checked', String(x === b)); x.tabIndex = x === b ? 0 : -1; }); updateCalc(); });
+  tiersEl.addEventListener('click', e => { const b = e.target.closest('.tier'); if (!b) return; calc.tier = +b.dataset.i; $$('.tier', tiersEl).forEach(x => { x.setAttribute('aria-checked', String(x === b)); x.tabIndex = x === b ? 0 : -1; }); renderAddons(); updateCalc(); });
   addonsEl.addEventListener('click', e => { const b = e.target.closest('.addon'); if (!b) return; const i = +b.dataset.i; calc.addons.has(i) ? calc.addons.delete(i) : calc.addons.add(i); b.setAttribute('aria-pressed', String(calc.addons.has(i))); updateCalc(); });
   $('#calcMkt').addEventListener('change', e => { calc.mkt = e.target.checked; updateCalc(false); });
   renderCalcControls(); updateCalc(false);
+
+  /* ---------------- pricing tabs: websites / apps / software ---------------- */
+  const PAY_NOTE = {
+    web: 'Prices exclude applicable taxes. Valid till 31 Mar 2027. Websites: 50% to start, 50% at launch (Online Store 40 · 30 · 30).',
+    app: 'Prices exclude applicable taxes. Valid till 31 Mar 2027. Apps: 40% to start, 30% at the first build, 30% at launch. iPhone on Starter or Business +₹30,000.',
+    soft: 'Prices exclude applicable taxes. Valid till 31 Mar 2027. Software: 40% to start, 30% at the first build, 30% at launch.'
+  };
+  function showPriceGroup(g, animate = true) {
+    $$('#priceTabs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.g === g)));
+    $$('.tickets[data-group]').forEach(t => { t.hidden = t.dataset.group !== g; });
+    $('#rentStrip').hidden = g !== 'soft';
+    $('#priceNote').textContent = PAY_NOTE[g];
+    if (animate && hasGSAP && !reduce) gsap.fromTo(`#tickets-${g} .ticket`, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .8, ease: 'expo.out', stagger: .07, clearProps: 'transform' });
+    if (hasGSAP) ScrollTrigger.refresh();
+  }
+  $('#priceTabs').addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if (b) { showPriceGroup(b.dataset.g); if (CALC[b.dataset.g] && calc.cat !== b.dataset.g) setCalcCat(b.dataset.g); } });
+  $$('.tri__go[data-g]').forEach(a => a.addEventListener('click', () => { showPriceGroup(a.dataset.g, false); setCalcCat(a.dataset.g); }));
+  $$('.tri').forEach(card => card.addEventListener('pointermove', e => {
+    const r = card.getBoundingClientRect();
+    card.style.setProperty('--mx', `${e.clientX - r.left}px`); card.style.setProperty('--my', `${e.clientY - r.top}px`);
+  }));
 
   /* ---------------- ticket tilt ---------------- */
   if (finePointer && !reduce) $$('.tilt').forEach(el => {
@@ -374,7 +409,7 @@ col*=.94+.06*n(vec2(t*9.,0.));col*=k;col*=1.-.55*pow(length(uv-.5)*1.25,2.2);gl_
 
   /* ---------------- services floating preview ---------------- */
   const float = $('#svcFloat'), floatImg = $('#svcFloatImg');
-  if (finePointer) {
+  if (finePointer && float && $$('.svc__row').length) {
     let fx = 0, fy = 0, tx = 0, ty = 0;
     $$('.svc__row').forEach(row => {
       row.addEventListener('pointerenter', () => { floatImg.src = row.dataset.img; float.classList.add('is-on'); });
@@ -557,7 +592,7 @@ col*=.94+.06*n(vec2(t*9.,0.));col*=k;col*=1.-.55*pow(length(uv-.5)*1.25,2.2);gl_
       gsap.from(el, { y: 40, opacity: 0, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
     });
     gsap.from('.ind', { opacity: 0, y: 60, scale: .96, duration: 1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: '.ind-grid', start: 'top 80%', once: true } });
-    gsap.from('.svc__row', { y: 50, opacity: 0, duration: 1, ease: 'expo.out', stagger: .1, scrollTrigger: { trigger: '.svc', start: 'top 80%', once: true } });
+    gsap.from('.tri', { y: 80, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .12, scrollTrigger: { trigger: '.tri-grid', start: 'top 82%', once: true } });
     gsap.from('.promise', { clipPath: 'inset(100% 0 0 0)', duration: 1.2, ease: 'expo.inOut', stagger: .1, scrollTrigger: { trigger: '.promises__grid', start: 'top 80%', once: true } });
     gsap.from('.ticket', { y: 120, rotateX: -25, opacity: 0, transformOrigin: '50% 100%', duration: 1.4, ease: 'expo.out', stagger: .12, clearProps: 'transform',
       scrollTrigger: { trigger: '.tickets', start: 'top 85%', once: true } });
