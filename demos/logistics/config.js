@@ -3,9 +3,9 @@ export const BRAND = {
   name: 'MANDEEPA',             // brand word (truck livery, logo, footer)
   full: 'Mandeepa Logistics Hub', // display name
   tagline: 'LOGISTICS HUB',
-  hubCity: 'Prayagraj',
-  hubArea: 'Naini Industrial Area',
-  address: 'Naini Industrial Area, Prayagraj, Uttar Pradesh', // PLACEHOLDER
+  hubCity: 'Mumbai',
+  hubArea: '',
+  address: 'Mumbai, Maharashtra', // PLACEHOLDER: exact office / godown address
   whatsapp: '919935270943',     // PLACEHOLDER: replace with the client's WhatsApp number
   phoneDisplay: '+91 99352 70943',
   hours: 'Booking desk 8 am to 10 pm, every day', // PLACEHOLDER
