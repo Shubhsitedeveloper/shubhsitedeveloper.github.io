@@ -387,7 +387,7 @@ export function mountNetwork(container, { hub, cities = [], onSelect } = {}) {
     hubW1 = ctx.measureText(hubLabel).width;
     ctx.font = font(500, fs);
     setLS(ctx, 0.1, fs);
-    const hw = hubW1 + ctx.measureText(' · HUB').width;
+    const hw = hubW1 + ctx.measureText(' · FROM').width;
     hubBox = null;
     for (const c of slots(hx, hy, hw, fs + 1, 180, 12)) {
       if (inside(c) && !collides(c, boxes, null)) {
@@ -800,7 +800,7 @@ export function mountNetwork(container, { hub, cities = [], onSelect } = {}) {
       haloText(hubLabel, b.x, base, col('signal', 1));
       ctx.font = font(500, fs);
       setLS(ctx, 0.1, fs);
-      haloText(' · HUB', b.x + hubW1, base, col('muted', 1));
+      haloText(' · FROM', b.x + hubW1, base, col('muted', 1));
     }
   }
 

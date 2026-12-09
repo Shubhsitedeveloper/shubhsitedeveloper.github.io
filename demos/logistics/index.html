@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mandeepa Logistics Hub: truck transport, part load and warehousing from Mumbai</title>
-<meta name="description" content="Full truckload, part load, warehousing and house shifting from Mumbai to cities across India. GPS on every truck, proof of delivery on WhatsApp.">
+<title>Mandeepa Logistics Hub: truck transport, part load and warehousing across India</title>
+<meta name="description" content="Full truckload, part load, warehousing and house shifting from your place to anywhere in India. GPS on every truck, proof of delivery on WhatsApp.">
 <meta name="theme-color" content="#07090d">
 <meta property="og:title" content="Mandeepa Logistics Hub, Mumbai">
-<meta property="og:description" content="Freight that runs while you sleep. Full truck, part load and warehousing from Mumbai.">
+<meta property="og:description" content="Freight that runs while you sleep. Full truck, part load and warehousing, from your place to all India.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://shubhsitedeveloper.github.io/demos/logistics/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -31,7 +31,7 @@
 <div class="loader" id="loader" aria-hidden="true">
   <div class="label">
     <div class="label__top"><b class="label__brand">MANDEEPA</b><span>CONSIGNMENT NOTE</span></div>
-    <div class="label__row"><span>FROM</span><b>MUMBAI · MAHARASHTRA</b></div>
+    <div class="label__row"><span>FROM</span><b>YOUR PLACE</b></div>
     <div class="label__row"><span>TO</span><b class="label__to" id="loaderTo">ALL INDIA</b></div>
     <div class="label__bars" id="loaderBars"></div>
     <div class="label__foot"><span id="loaderLr">LR MLH-000000</span><span class="label__pct" id="loaderPct">0%</span></div>
@@ -75,22 +75,22 @@
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
   <div class="wrap hero__in">
-    <p class="eyebrow hero__eyebrow" data-hero><span class="dot"></span>Truck transport &amp; logistics · Mumbai, Maharashtra</p>
+    <p class="eyebrow hero__eyebrow" data-hero><span class="dot"></span>Truck transport &amp; logistics · All India</p>
     <h1 class="hero__title" data-hero aria-label="Freight that runs while you sleep.">
       <span class="line"><span>Freight that</span></span>
       <span class="line"><span>runs while</span></span>
       <span class="line"><span>you <em>sleep.</em></span></span>
     </h1>
-    <p class="hero__lead" data-hero>Full truckload, part load, warehousing and house shifting from Mumbai to cities across India. GPS on every truck, proof of delivery on your WhatsApp.</p>
+    <p class="hero__lead" data-hero>Full truckload, part load, warehousing and house shifting, from your place to anywhere in India. GPS on every truck, proof of delivery on your WhatsApp.</p>
     <div class="hero__cta" data-hero>
       <a class="btn btn--signal btn--lg" href="#quote"><span>Get a freight quote</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <a class="btn btn--ghost btn--lg" href="#tools" data-goto-track><span>Track a consignment</span></a>
     </div>
   </div>
 
-  <div class="board" data-hero aria-label="Routes we run from Mumbai">
+  <div class="board" data-hero aria-label="Routes we run across India">
     <div class="wrap board__in">
-      <p class="board__title"><span class="blink"></span>Routes from Mumbai hub</p>
+      <p class="board__title"><span class="blink"></span>From your place to</p>
       <div class="board__rows" id="board">
         <!-- filled by app.js: split-flap rows -->
       </div>
@@ -128,7 +128,7 @@
       </ol>
 
       <aside class="odo" aria-hidden="true">
-        <p class="odo__route"><span>MUMBAI</span><i></i><span>AHMEDABAD</span></p>
+        <p class="odo__route"><span>YOUR PLACE</span><i></i><span>ALL INDIA</span></p>
         <p class="odo__km"><b id="odoKm">0000</b><small>km</small></p>
         <div class="odo__bar"><i id="odoBar"></i></div>
         <ul class="odo__steps">
@@ -188,10 +188,11 @@
   <div class="wrap network__in">
     <div class="network__copy">
       <p class="eyebrow">Route network</p>
-      <h2 class="sec__title">One hub.<br>Every direction.</h2>
-      <p class="sec__lead">From Mumbai, NH48 runs north to Ahmedabad and Delhi and south to Bengaluru, and the Samruddhi expressway heads east to Nagpur. Pick a city to see the distance and how long a full truck takes.</p>
+      <h2 class="sec__title">Any city.<br>Every direction.</h2>
+      <p class="sec__lead">Choose where your goods start, then tap any city on the map to see the road distance and how long a full truck takes.</p>
       <div class="dest" id="dest" aria-live="polite">
-        <p class="dest__label">Mumbai <span>→</span></p>
+        <label class="dest__from"><span>From</span><select id="destFrom" aria-label="Starting city"></select></label>
+        <p class="dest__label">To</p>
         <p class="dest__city" id="destCity">Delhi NCR</p>
         <p class="dest__state" id="destState">Delhi</p>
         <dl class="dest__stats">
@@ -263,7 +264,7 @@
             <p class="trk__lr" id="trkLr">MLH-482913</p>
             <p class="trk__status" id="trkStatus">In transit</p>
           </div>
-          <div class="trk__route"><span id="trkFrom">MUMBAI</span><div class="trk__line"><i id="trkFill"></i><b id="trkTruck"><svg viewBox="0 0 28 14" aria-hidden="true"><path d="M1 3h15v8H1zM16 6h6l4 3v2H16z" fill="currentColor"/><circle cx="6" cy="12" r="2" fill="#07090d" stroke="currentColor"/><circle cx="21" cy="12" r="2" fill="#07090d" stroke="currentColor"/></svg></b></div><span id="trkTo">MUMBAI</span></div>
+          <div class="trk__route"><span id="trkFrom">PUNE</span><div class="trk__line"><i id="trkFill"></i><b id="trkTruck"><svg viewBox="0 0 28 14" aria-hidden="true"><path d="M1 3h15v8H1zM16 6h6l4 3v2H16z" fill="currentColor"/><circle cx="6" cy="12" r="2" fill="#07090d" stroke="currentColor"/><circle cx="21" cy="12" r="2" fill="#07090d" stroke="currentColor"/></svg></b></div><span id="trkTo">MUMBAI</span></div>
           <ol class="trk__steps" id="trkSteps"></ol>
         </div>
         <div class="track__idle" id="trackIdle">
@@ -336,7 +337,7 @@
       </div>
       <label class="field"><span>Company (optional)</span><input name="company" autocomplete="organization" placeholder="Business name"></label>
       <div class="field2">
-        <label class="field"><span>Pickup city</span><input name="pickup" required value="Mumbai" list="cityList"></label>
+        <label class="field"><span>Pickup city</span><input name="pickup" required placeholder="Your city" list="cityList"></label>
         <label class="field"><span>Drop city</span><input name="drop" required placeholder="e.g. Delhi" list="cityList"></label>
       </div>
       <div class="field2">

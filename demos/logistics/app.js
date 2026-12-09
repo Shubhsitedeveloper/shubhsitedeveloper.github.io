@@ -136,7 +136,7 @@ chaps.forEach((c) => {
   $$('.w', t).forEach((w, i) => (w.style.transitionDelay = `${i * 45}ms`));
 });
 const odoKm = $('#odoKm'), odoBar = $('#odoBar'), odoClock = $('#odoClock'), odoSteps = $$('.odo__steps li');
-const ROUTE_KM = 530; // Mumbai -> Ahmedabad overnight run
+const ROUTE_KM = 530; // one overnight run
 let activeChap = -1;
 function setRun(r) {
   scene?.setProgress(r);
@@ -149,7 +149,7 @@ function setRun(r) {
   const h = Math.floor(mins / 60) % 24, m = Math.floor(mins % 60);
   odoClock.textContent = `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
 }
-$('.odo__route span:last-child').textContent = 'AHMEDABAD';
+
 
 function initRun() {
   ScrollTrigger.create({
@@ -209,10 +209,9 @@ function initBoard(cities) {
   let k = 0;
   const show = (row, i) => {
     const c = list[(k * 3 + i) % list.length];
-    const d = Math.max(1, Math.ceil(c.km / 450));
-    flapTo(row, short(c.name), `<b>${fmt(c.km)} km</b>`, `${vehicles[(k + i) % vehicles.length]} · ${d} ${d > 1 ? 'DAYS' : 'DAY'}`);
+    flapTo(row, short(c.name), `<b>${c.state ? c.state.toUpperCase() : 'INDIA'}</b>`, `${vehicles[(k + i) % vehicles.length]} · FTL / PTL`);
     row.dataset.city = c.name;
-    row.setAttribute('aria-label', `Price a truck from ${BRAND.hubCity} to ${c.name}, ${fmt(c.km)} km`);
+    row.setAttribute('aria-label', `Price a truck to ${c.name}`);
   };
   rows.forEach((r, i) => show(r, i));
   rows.forEach((r) => r.addEventListener('click', () => { calcApi?.setTo(r.dataset.city); goTo('#tools'); }));
@@ -230,24 +229,37 @@ function initTitles() {
 
 /* ---------------- network ---------------- */
 let calcApi = null;
+const roadKm = (a, b) => Math.round(haversine(a, b) * 1.25 / 10) * 10;
 async function initNetwork({ hub, cities }) {
   const el = $('#networkMap');
   if (!cities.length) return;
   try {
     const { mountNetwork } = await import('./network.js');
-    const dest = $('#dest');
-    let current = null;
-    const net = mountNetwork(el, {
-      hub, cities,
-      onSelect: (c) => {
-        current = c;
-        $('#destCity').textContent = c.name; $('#destState').textContent = c.state || '';
-        $('#destKm').textContent = fmt(c.km); $('#destDays').textContent = c.days; $('#destDaysUnit').textContent = c.days > 1 ? 'days' : 'day';
-        dest.classList.remove('is-swap'); void dest.offsetWidth; dest.classList.add('is-swap');
-      },
-    });
-    setTimeout(() => net?.select?.('Delhi NCR'), 0);
-    $('#destQuote').addEventListener('click', () => { if (current) calcApi?.setTo(current.name); goTo('#tools'); });
+    const dest = $('#dest'), fromSel = $('#destFrom');
+    const places = [{ ...hub, state: hub.state || 'Maharashtra' }, ...cities].sort((a, b) => a.name.localeCompare(b.name));
+    fromSel.innerHTML = places.map((c) => `<option value="${c.name}">${c.name}</option>`).join('');
+    fromSel.value = hub.name;
+    let current = null, net = null, origin = hub.name;
+    const mount = (name, keepTo) => {
+      origin = name;
+      const o = places.find((c) => c.name === name);
+      const list = places.filter((c) => c.name !== name).map((c) => ({ ...c, km: name === hub.name ? c.km : (c.name === hub.name ? (cities.find((x) => x.name === name)?.km ?? roadKm(o, c)) : roadKm(o, c)) }));
+      net?.destroy();
+      net = mountNetwork(el, {
+        hub: o, cities: list,
+        onSelect: (c) => {
+          current = c;
+          $('#destCity').textContent = c.name; $('#destState').textContent = c.state || '';
+          $('#destKm').textContent = fmt(c.km); $('#destDays').textContent = c.days; $('#destDaysUnit').textContent = c.days > 1 ? 'days' : 'day';
+          dest.classList.remove('is-swap'); void dest.offsetWidth; dest.classList.add('is-swap');
+        },
+      });
+      const want = keepTo && keepTo !== name ? keepTo : (name === 'Delhi NCR' ? 'Mumbai' : 'Delhi NCR');
+      setTimeout(() => net?.select?.(want), 0);
+    };
+    mount(hub.name);
+    fromSel.addEventListener('change', () => mount(fromSel.value, current?.name));
+    $('#destQuote').addEventListener('click', () => { if (current) calcApi?.setTo(current.name, origin); goTo('#tools'); });
   } catch (e) { console.warn('network', e); }
 }
 
@@ -325,7 +337,7 @@ function initCalc({ hub, cities, fleet }) {
     open(wa(`Hello ${BRAND.full}, I want to book freight.\nFrom: ${last.a.name}\nTo: ${last.b.name}\n${what}\nWebsite estimate: Rs ${fmt(last.L)} to ${fmt(last.H)}`), '_blank', 'noopener');
   });
   compute();
-  calcApi = { setTo(name) { if (byName(name)) { from.value = hub.name; to.value = name; compute(); } } };
+  calcApi = { setTo(name, origin) { if (byName(name)) { if (origin && byName(origin)) from.value = origin; if (from.value === name) from.value = name === hub.name ? cities[0].name : hub.name; to.value = name; compute(); } } };
 }
 
 /* ---------------- tracking demo ---------------- */
@@ -339,20 +351,23 @@ function initTrack({ hub, cities }) {
     if (v.replace(/[^A-Z0-9]/g, '').length < 4) { err.hidden = false; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
     err.hidden = true; input.removeAttribute('aria-invalid');
     let h = 0; for (const ch of v) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-    const dest = pool.length ? pool[h % pool.length] : { name: 'Delhi NCR', km: 1420 };
+    const dest = pool.length ? pool[h % pool.length] : { name: 'Delhi NCR', km: 1420, lat: 28.61, lon: 77.21 };
+    const src0 = cities[(h >>> 7) % cities.length];
+    const src = !src0 || src0.name === dest.name ? hub : src0;
+    const routeKm = src.name === hub.name ? dest.km : roadKm(src, dest);
     const stage = 1 + (h >>> 3) % 5; // 1..5
     const now = new Date();
     const t = (hoursAgo) => { const d = new Date(now - hoursAgo * 3600e3); return d.toLocaleString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }); };
-    const left = Math.round(dest.km * (1 - [0, .05, .45, 1, 1, 1][stage]));
+    const left = Math.round(routeKm * (1 - [0, .05, .45, 1, 1, 1][stage]));
     const steps = [
-      ['Picked up and LR issued', `${hub.name}${hub.area ? ` (${hub.area})` : ' hub'}`, 30],
+      ['Picked up and LR issued', `${src.name}, from your gate`, 30],
       ['Left the hub, seal locked', 'On NH', 26],
       ['On the highway', `${fmt(left)} km to ${dest.name}`, 12],
       ['Reached destination', dest.name, 4],
       ['Out for delivery', 'Driver on the way', 1.5],
       ['Delivered, POD sent', 'Signed proof on WhatsApp', 0],
     ];
-    $('#trkLr').textContent = v; $('#trkFrom').textContent = hub.name.toUpperCase(); $('#trkTo').textContent = dest.name.toUpperCase();
+    $('#trkLr').textContent = v; $('#trkFrom').textContent = src.name.toUpperCase(); $('#trkTo').textContent = dest.name.toUpperCase();
     const st = $('#trkStatus'); const done = stage >= 5;
     st.textContent = done ? 'Delivered' : steps[stage][0]; st.classList.toggle('is-done', done);
     const ol = $('#trkSteps');
