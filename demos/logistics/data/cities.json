@@ -1,0 +1,220 @@
+{
+ "hub": {
+  "name": "Prayagraj",
+  "area": "Naini",
+  "lat": 25.4358,
+  "lon": 81.8463
+ },
+ "cities": [
+  {
+   "name": "Delhi NCR",
+   "state": "Delhi",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "km": 680
+  },
+  {
+   "name": "Mumbai",
+   "state": "Maharashtra",
+   "lat": 19.076,
+   "lon": 72.8777,
+   "km": 1350
+  },
+  {
+   "name": "Kolkata",
+   "state": "West Bengal",
+   "lat": 22.5726,
+   "lon": 88.3639,
+   "km": 790
+  },
+  {
+   "name": "Chennai",
+   "state": "Tamil Nadu",
+   "lat": 13.0827,
+   "lon": 80.2707,
+   "km": 1650
+  },
+  {
+   "name": "Bengaluru",
+   "state": "Karnataka",
+   "lat": 12.9716,
+   "lon": 77.5946,
+   "km": 1700
+  },
+  {
+   "name": "Hyderabad",
+   "state": "Telangana",
+   "lat": 17.385,
+   "lon": 78.4867,
+   "km": 1170
+  },
+  {
+   "name": "Ahmedabad",
+   "state": "Gujarat",
+   "lat": 23.0225,
+   "lon": 72.5714,
+   "km": 1270
+  },
+  {
+   "name": "Pune",
+   "state": "Maharashtra",
+   "lat": 18.5204,
+   "lon": 73.8567,
+   "km": 1250
+  },
+  {
+   "name": "Lucknow",
+   "state": "Uttar Pradesh",
+   "lat": 26.8467,
+   "lon": 80.9462,
+   "km": 200
+  },
+  {
+   "name": "Kanpur",
+   "state": "Uttar Pradesh",
+   "lat": 26.4499,
+   "lon": 80.3319,
+   "km": 200
+  },
+  {
+   "name": "Varanasi",
+   "state": "Uttar Pradesh",
+   "lat": 25.3176,
+   "lon": 82.9739,
+   "km": 125
+  },
+  {
+   "name": "Agra",
+   "state": "Uttar Pradesh",
+   "lat": 27.1767,
+   "lon": 78.0081,
+   "km": 450
+  },
+  {
+   "name": "Gorakhpur",
+   "state": "Uttar Pradesh",
+   "lat": 26.7606,
+   "lon": 83.3732,
+   "km": 280
+  },
+  {
+   "name": "Patna",
+   "state": "Bihar",
+   "lat": 25.5941,
+   "lon": 85.1376,
+   "km": 340
+  },
+  {
+   "name": "Ranchi",
+   "state": "Jharkhand",
+   "lat": 23.3441,
+   "lon": 85.3096,
+   "km": 480
+  },
+  {
+   "name": "Jamshedpur",
+   "state": "Jharkhand",
+   "lat": 22.8046,
+   "lon": 86.2029,
+   "km": 640
+  },
+  {
+   "name": "Jaipur",
+   "state": "Rajasthan",
+   "lat": 26.9124,
+   "lon": 75.7873,
+   "km": 700
+  },
+  {
+   "name": "Indore",
+   "state": "Madhya Pradesh",
+   "lat": 22.7196,
+   "lon": 75.8577,
+   "km": 750
+  },
+  {
+   "name": "Bhopal",
+   "state": "Madhya Pradesh",
+   "lat": 23.2599,
+   "lon": 77.4126,
+   "km": 570
+  },
+  {
+   "name": "Nagpur",
+   "state": "Maharashtra",
+   "lat": 21.1458,
+   "lon": 79.0882,
+   "km": 780
+  },
+  {
+   "name": "Raipur",
+   "state": "Chhattisgarh",
+   "lat": 21.2514,
+   "lon": 81.6296,
+   "km": 650
+  },
+  {
+   "name": "Guwahati",
+   "state": "Assam",
+   "lat": 26.1445,
+   "lon": 91.7362,
+   "km": 1260
+  },
+  {
+   "name": "Siliguri",
+   "state": "West Bengal",
+   "lat": 26.7271,
+   "lon": 88.3953,
+   "km": 940
+  },
+  {
+   "name": "Ludhiana",
+   "state": "Punjab",
+   "lat": 30.901,
+   "lon": 75.8573,
+   "km": 960
+  },
+  {
+   "name": "Chandigarh",
+   "state": "Chandigarh",
+   "lat": 30.7333,
+   "lon": 76.7794,
+   "km": 850
+  },
+  {
+   "name": "Dehradun",
+   "state": "Uttarakhand",
+   "lat": 30.3165,
+   "lon": 78.0322,
+   "km": 780
+  },
+  {
+   "name": "Surat",
+   "state": "Gujarat",
+   "lat": 21.1702,
+   "lon": 72.8311,
+   "km": 1300
+  },
+  {
+   "name": "Coimbatore",
+   "state": "Tamil Nadu",
+   "lat": 11.0168,
+   "lon": 76.9558,
+   "km": 1900
+  },
+  {
+   "name": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "lat": 17.6868,
+   "lon": 83.2185,
+   "km": 1100
+  },
+  {
+   "name": "Bhubaneswar",
+   "state": "Odisha",
+   "lat": 20.2961,
+   "lon": 85.8245,
+   "km": 1000
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "pickup",
+  "name": "Small pickup (Tata Ace class)",
+  "type": "pickup",
+  "length_ft": 7.5,
+  "payload_t": 0.75,
+  "body": "open",
+  "axles": 2,
+  "bestFor": "City deliveries, 40-60 cartons"
+ },
+ {
+  "id": "lcv14",
+  "name": "14 ft LCV",
+  "type": "lcv",
+  "length_ft": 14,
+  "payload_t": 3.5,
+  "body": "closed",
+  "axles": 2,
+  "bestFor": "Retail restocking and small-business loads, up to 3.5 t"
+ },
+ {
+  "id": "mcv19",
+  "name": "17-19 ft medium truck",
+  "type": "mcv",
+  "length_ft": 19,
+  "payload_t": 6,
+  "body": "closed",
+  "axles": 2,
+  "bestFor": "Part-load consignments, FMCG and appliances between cities"
+ },
+ {
+  "id": "mcv22",
+  "name": "20-22 ft truck",
+  "type": "mcv",
+  "length_ft": 22,
+  "payload_t": 9,
+  "body": "closed",
+  "axles": 2,
+  "bestFor": "Full loads of 8-10 t, bulky cartons and machinery parts"
+ },
+ {
+  "id": "sxl32",
+  "name": "32 ft single-axle container (SXL)",
+  "type": "container",
+  "length_ft": 32,
+  "payload_t": 7,
+  "body": "container",
+  "axles": 2,
+  "bestFor": "Light but voluminous cargo: e-commerce, garments, packed FMCG"
+ },
+ {
+  "id": "mxl32",
+  "name": "32 ft multi-axle container (MXL)",
+  "type": "container",
+  "length_ft": 32,
+  "payload_t": 14,
+  "body": "container",
+  "axles": 3,
+  "bestFor": "Long-haul full truckloads up to 14 t, sealed and weatherproof"
+ },
+ {
+  "id": "trailer40",
+  "name": "40 ft trailer",
+  "type": "trailer",
+  "length_ft": 40,
+  "payload_t": 25,
+  "body": "flatbed",
+  "axles": 3,
+  "bestFor": "Heavy, over-dimensional and project cargo, up to 25 t"
+ }
+]
