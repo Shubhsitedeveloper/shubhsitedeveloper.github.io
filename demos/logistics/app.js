@@ -10,7 +10,7 @@ const isDesktop = () => innerWidth > 960 && matchMedia('(pointer: fine)').matche
 if (isDesktop()) document.documentElement.classList.add('is-desktop');
 
 /* ---------------- data ---------------- */
-const FALLBACK_HUB = { name: 'Prayagraj', area: 'Naini', lat: 25.4358, lon: 81.8463 };
+const FALLBACK_HUB = { name: 'Mumbai', area: '', lat: 19.076, lon: 72.8777 };
 async function loadJSON(url, fallback) {
   try { const r = await fetch(url); if (!r.ok) throw 0; return await r.json(); } catch { return fallback; }
 }
@@ -46,7 +46,7 @@ function setLoad(p) {
   $('#loaderPct').textContent = Math.round(loadPct * 100) + '%';
   $('#loaderLr').textContent = 'LR ' + lrNo.slice(0, 4 + Math.ceil(loadPct * 6)).padEnd(10, '0');
 }
-const tos = ['ALL INDIA', 'DELHI NCR', 'MUMBAI', 'KOLKATA', 'BENGALURU', 'ALL INDIA'];
+const tos = ['ALL INDIA', 'DELHI NCR', 'BENGALURU', 'KOLKATA', 'CHENNAI', 'ALL INDIA'];
 let toI = 0;
 const toTimer = setInterval(() => { toI = (toI + 1) % tos.length; $('#loaderTo').textContent = tos[toI]; }, 380);
 let fake = 0;
@@ -136,7 +136,7 @@ chaps.forEach((c) => {
   $$('.w', t).forEach((w, i) => (w.style.transitionDelay = `${i * 45}ms`));
 });
 const odoKm = $('#odoKm'), odoBar = $('#odoBar'), odoClock = $('#odoClock'), odoSteps = $$('.odo__steps li');
-const ROUTE_KM = 680; // Prayagraj -> Delhi NCR overnight run
+const ROUTE_KM = 530; // Mumbai -> Ahmedabad overnight run
 let activeChap = -1;
 function setRun(r) {
   scene?.setProgress(r);
@@ -149,7 +149,7 @@ function setRun(r) {
   const h = Math.floor(mins / 60) % 24, m = Math.floor(mins % 60);
   odoClock.textContent = `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
 }
-$('.odo__route span:last-child').textContent = 'DELHI NCR';
+$('.odo__route span:last-child').textContent = 'AHMEDABAD';
 
 function initRun() {
   ScrollTrigger.create({
@@ -202,7 +202,7 @@ function flapTo(row, word, meta1, meta2) {
   metas[0].innerHTML = meta1; metas[1].innerHTML = meta2;
 }
 function initBoard(cities) {
-  const list = cities.length ? cities.filter((c) => c.km >= 150) : [{ name: 'Delhi', km: 680 }, { name: 'Mumbai', km: 1350 }, { name: 'Kolkata', km: 800 }];
+  const list = cities.length ? cities.filter((c) => c.km >= 150) : [{ name: 'Delhi', km: 1420 }, { name: 'Bengaluru', km: 985 }, { name: 'Kolkata', km: 1980 }];
   const short = (n) => n.replace(/ NCR| \(.*\)/, '').replace('Visakhapatnam', 'Vizag').replace('Thiruvananthapuram', 'Trivandrum');
   const rows = [boardRow(), boardRow(), boardRow()];
   const vehicles = ['32 FT MXL', '22 FT CLOSED', '19 FT OPEN', '32 FT SXL', '14 FT LCV', '40 FT TRAILER'];
@@ -212,7 +212,7 @@ function initBoard(cities) {
     const d = Math.max(1, Math.ceil(c.km / 450));
     flapTo(row, short(c.name), `<b>${fmt(c.km)} km</b>`, `${vehicles[(k + i) % vehicles.length]} · ${d} ${d > 1 ? 'DAYS' : 'DAY'}`);
     row.dataset.city = c.name;
-    row.setAttribute('aria-label', `Price a truck from Prayagraj to ${c.name}, ${fmt(c.km)} km`);
+    row.setAttribute('aria-label', `Price a truck from ${BRAND.hubCity} to ${c.name}, ${fmt(c.km)} km`);
   };
   rows.forEach((r, i) => show(r, i));
   rows.forEach((r) => r.addEventListener('click', () => { calcApi?.setTo(r.dataset.city); goTo('#tools'); }));
@@ -237,7 +237,7 @@ async function initNetwork({ hub, cities }) {
     const { mountNetwork } = await import('./network.js');
     const dest = $('#dest');
     let current = null;
-    mountNetwork(el, {
+    const net = mountNetwork(el, {
       hub, cities,
       onSelect: (c) => {
         current = c;
@@ -246,6 +246,7 @@ async function initNetwork({ hub, cities }) {
         dest.classList.remove('is-swap'); void dest.offsetWidth; dest.classList.add('is-swap');
       },
     });
+    setTimeout(() => net?.select?.('Delhi NCR'), 0);
     $('#destQuote').addEventListener('click', () => { if (current) calcApi?.setTo(current.name); goTo('#tools'); });
   } catch (e) { console.warn('network', e); }
 }
@@ -338,13 +339,13 @@ function initTrack({ hub, cities }) {
     if (v.replace(/[^A-Z0-9]/g, '').length < 4) { err.hidden = false; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
     err.hidden = true; input.removeAttribute('aria-invalid');
     let h = 0; for (const ch of v) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-    const dest = pool.length ? pool[h % pool.length] : { name: 'Mumbai', km: 1350 };
+    const dest = pool.length ? pool[h % pool.length] : { name: 'Delhi NCR', km: 1420 };
     const stage = 1 + (h >>> 3) % 5; // 1..5
     const now = new Date();
     const t = (hoursAgo) => { const d = new Date(now - hoursAgo * 3600e3); return d.toLocaleString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }); };
     const left = Math.round(dest.km * (1 - [0, .05, .45, 1, 1, 1][stage]));
     const steps = [
-      ['Picked up and LR issued', `${hub.name} (${hub.area || 'hub'})`, 30],
+      ['Picked up and LR issued', `${hub.name}${hub.area ? ` (${hub.area})` : ' hub'}`, 30],
       ['Left the hub, seal locked', 'On NH', 26],
       ['On the highway', `${fmt(left)} km to ${dest.name}`, 12],
       ['Reached destination', dest.name, 4],

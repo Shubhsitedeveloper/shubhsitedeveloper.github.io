@@ -10,7 +10,7 @@ Static site, no build. Serve over http (ES modules). Live path: /demos/logistics
 - `data/fleet.json`: vehicles the client actually runs.
 
 ## Placeholders to confirm with the client
-- Brand name ROUTEX, hub Naini Industrial Area, Prayagraj.
+- Brand Mandeepa Logistics Hub, hub Mumbai, Maharashtra (exact address still needed). Road km in data/cities.json are approximate from Mumbai.
 - WhatsApp/phone (currently the agency's own number so the demo form works).
 - Promises: GPS on every truck, POD photo on WhatsApp the same morning, e-way bill check, transit insurance, single booking manager, booking desk hours.
 - Rates in config.js are typical market figures, not the client's.
