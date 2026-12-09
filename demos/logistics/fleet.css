@@ -1,0 +1,447 @@
+/* ROUTEX · fleet.css — fleet blueprints (pairs with fleet.js)
+   All cards share one width, so every drawing has the same px-per-ft. */
+
+.fleet {
+  --fleet-card-w: clamp(296px, 86vw, 460px);
+  --fleet-gap: 16px;
+  --fleet-paper: var(--ink);
+  --fleet-u: 1px; /* SVG user units per CSS px; set by fleet.js */
+  --fleet-ease: cubic-bezier(0.65, 0.05, 0.36, 1);
+  position: relative;
+  color: var(--text);
+}
+
+/* ---------- legend + nav ---------- */
+.fleet__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+
+.fleet__legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.fleet__nw {
+  white-space: nowrap;
+}
+
+.fleet__sq {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--muted);
+  background:
+    linear-gradient(var(--line), var(--line)) 50% 0 / 1px 100% no-repeat,
+    linear-gradient(var(--line), var(--line)) 0 50% / 100% 1px no-repeat;
+  opacity: 0.9;
+}
+
+.fleet__nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.fleet__count {
+  margin-right: 8px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.fleet__count b {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.fleet__btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.25s ease, background-color 0.25s ease, opacity 0.25s ease;
+}
+
+.fleet__btn svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fleet__btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.fleet__btn:focus-visible,
+.fleet__track:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+.fleet.is-static .fleet__nav {
+  visibility: hidden;
+}
+
+/* ---------- track ---------- */
+.fleet__track {
+  display: flex;
+  gap: var(--fleet-gap);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding: 4px 2px 16px;
+  margin: -4px -2px 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+.fleet__track::-webkit-scrollbar {
+  height: 4px;
+}
+
+.fleet__track::-webkit-scrollbar-track {
+  background: var(--line);
+  border-radius: 999px;
+}
+
+.fleet__track::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: 999px;
+}
+
+/* ---------- card ---------- */
+.fleet__card {
+  flex: 0 0 var(--fleet-card-w);
+  width: var(--fleet-card-w);
+  display: flex;
+  flex-direction: column;
+  scroll-snap-align: start;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.35s ease;
+}
+
+.fleet__fig {
+  position: relative;
+  margin: 6px 6px 0;
+  border-radius: 9px;
+  background: var(--fleet-paper);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.fleet__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.fleet__tags {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.fleet__info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 18px 20px;
+}
+
+.fleet__name {
+  margin: 0;
+  font-family: Archivo, system-ui, sans-serif;
+  font-weight: 800;
+  font-stretch: 125%;
+  font-size: clamp(16px, 0.55vw + 13px, 20px);
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.fleet__specs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 16px 0 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.fleet__spec {
+  min-width: 0;
+  padding: 10px 8px 11px 10px;
+  border-left: 1px solid var(--line);
+}
+
+.fleet__spec:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.fleet__spec dt {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.fleet__spec dd {
+  margin: 6px 0 0;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.fleet__best {
+  margin: 14px 0 0;
+  font-family: Archivo, system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.fleet__best-k {
+  margin-right: 4px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text);
+  opacity: 0.8;
+}
+
+/* ---------- drawing ---------- */
+.fleet__grid1,
+.fleet__grid5 {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: calc(var(--fleet-u) * 1);
+  shape-rendering: crispEdges;
+}
+
+.fleet__grid1 {
+  opacity: 0.035;
+}
+
+.fleet__grid5 {
+  opacity: 0.075;
+}
+
+.fleet__s {
+  fill: none;
+  stroke-width: calc(var(--fleet-u) * 1.25);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fleet__s--v { stroke: var(--text); opacity: 0.72; }
+.fleet__s--vf { stroke: var(--text); opacity: 0.4; stroke-width: calc(var(--fleet-u) * 1); }
+.fleet__s--w { stroke: var(--text); opacity: 0.72; fill: var(--fleet-paper); }
+.fleet__s--b { stroke: var(--signal); }
+.fleet__s--bd { stroke: var(--signal); opacity: 0.5; stroke-width: calc(var(--fleet-u) * 1); }
+.fleet__s--bdf { stroke: var(--signal); opacity: 0.28; stroke-width: calc(var(--fleet-u) * 1); }
+.fleet__s--d { stroke: var(--muted); stroke-width: calc(var(--fleet-u) * 1); }
+.fleet__s--ds { stroke: var(--signal); opacity: 0.9; stroke-width: calc(var(--fleet-u) * 1); }
+.fleet__s--dx { stroke: var(--muted); opacity: 0.4; stroke-width: calc(var(--fleet-u) * 1); }
+.fleet__s--g { stroke: var(--muted); opacity: 0.7; stroke-width: calc(var(--fleet-u) * 1); }
+.fleet__s--c {
+  stroke: var(--muted);
+  opacity: 0.45;
+  stroke-width: calc(var(--fleet-u) * 0.9);
+  stroke-dasharray: calc(var(--fleet-u) * 9) calc(var(--fleet-u) * 3) calc(var(--fleet-u) * 1.5) calc(var(--fleet-u) * 3);
+}
+
+.fleet__knock {
+  fill: var(--fleet-paper);
+}
+
+.fleet__t {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-weight: 500;
+  font-size: calc(var(--fleet-u) * 10);
+  letter-spacing: calc(var(--fleet-u) * 0.6);
+  paint-order: stroke;
+  stroke: var(--fleet-paper);
+  stroke-width: calc(var(--fleet-u) * 5);
+  stroke-linejoin: round;
+}
+
+.fleet__t--s {
+  fill: var(--signal);
+  font-size: calc(var(--fleet-u) * 11.5);
+  font-weight: 600;
+}
+
+.fleet__t--m {
+  fill: var(--muted);
+}
+
+/* ---------- motion ---------- */
+@keyframes fleet-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes fleet-fade {
+  from { opacity: 0; }
+}
+
+.fleet.is-armed .fleet__stroke {
+  stroke-dasharray: 1 1;
+}
+
+.fleet.is-armed .fleet__card:not(.is-seen) .fleet__stroke {
+  stroke-dashoffset: 1;
+}
+
+.fleet.is-armed .fleet__card:not(.is-seen) .fleet__fade {
+  visibility: hidden;
+}
+
+.fleet__card.is-drawing .fleet__stroke {
+  animation: fleet-draw 0.9s var(--fleet-ease) both;
+}
+
+.fleet__card.is-drawing .fleet__g--chassis .fleet__stroke,
+.fleet__card.is-drawing .fleet__g--veh .fleet__stroke,
+.fleet__card.is-drawing .fleet__g--wheel .fleet__stroke {
+  animation-duration: 0.75s;
+}
+
+.fleet__card.is-drawing .fleet__g--body .fleet__stroke,
+.fleet__card.is-drawing .fleet__g--bodyd .fleet__stroke {
+  animation-delay: 0.12s;
+  animation-duration: 0.78s;
+}
+
+.fleet__card.is-drawing .fleet__g--over .fleet__stroke,
+.fleet__card.is-drawing .fleet__g--dim .fleet__stroke {
+  animation-delay: 0.42s;
+  animation-duration: 0.48s;
+}
+
+.fleet__card.is-drawing .fleet__fade {
+  animation: fleet-fade 0.45s ease-out 0.45s both;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .fleet__card:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--text) 20%, transparent);
+  }
+
+  .fleet__btn:not(:disabled):hover {
+    border-color: var(--muted);
+    background: var(--panel-2);
+  }
+}
+
+/* Page-level horizontal pin/scrub (app.js translates the container on .is-desktop):
+   let the row overflow instead of scrolling, and drop the arrow buttons. */
+@media (prefers-reduced-motion: no-preference) {
+  .is-desktop .fleet__track {
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .is-desktop .fleet__nav {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .fleet {
+    --fleet-gap: 12px;
+  }
+
+  .fleet__bar {
+    margin-bottom: 14px;
+  }
+
+  .fleet__legend {
+    font-size: 10px;
+  }
+
+  .fleet__sep {
+    display: none;
+  }
+
+  .fleet__nw {
+    display: block;
+    color: var(--text);
+  }
+
+  .fleet__count {
+    display: none;
+  }
+
+  .fleet__info {
+    padding: 16px 16px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fleet__card,
+  .fleet__btn {
+    transition: none;
+  }
+
+  .fleet__card.is-drawing .fleet__stroke,
+  .fleet__card.is-drawing .fleet__fade {
+    animation: none;
+  }
+}

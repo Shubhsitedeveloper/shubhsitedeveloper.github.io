@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mandeepa Logistics Hub: truck transport, part load and warehousing from Prayagraj</title>
+<meta name="description" content="Full truckload, part load, warehousing and house shifting from Naini, Prayagraj to cities across India. GPS on every truck, proof of delivery on WhatsApp.">
+<meta name="theme-color" content="#07090d">
+<meta property="og:title" content="Mandeepa Logistics Hub, Prayagraj">
+<meta property="og:description" content="Freight that runs while you sleep. Full truck, part load and warehousing from Naini, Prayagraj.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://shubhsitedeveloper.github.io/demos/logistics/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jbmono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="network.css">
+<link rel="stylesheet" href="fleet.css">
+<script type="importmap">
+{ "imports": { "three": "./assets/three/three.module.js", "three/addons/": "./assets/three/addons/" } }
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MovingCompany","name":"Mandeepa Logistics Hub","areaServed":"IN","address":{"@type":"PostalAddress","streetAddress":"Naini Industrial Area","addressLocality":"Prayagraj","addressRegion":"Uttar Pradesh","addressCountry":"IN"}}
+</script>
+</head>
+<body class="is-loading">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Loader: a shipping label printing -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="label">
+    <div class="label__top"><b class="label__brand">MANDEEPA</b><span>CONSIGNMENT NOTE</span></div>
+    <div class="label__row"><span>FROM</span><b>PRAYAGRAJ · NAINI</b></div>
+    <div class="label__row"><span>TO</span><b class="label__to" id="loaderTo">ALL INDIA</b></div>
+    <div class="label__bars" id="loaderBars"></div>
+    <div class="label__foot"><span id="loaderLr">LR MLH-000000</span><span class="label__pct" id="loaderPct">0%</span></div>
+    <div class="label__stamp">DISPATCHED</div>
+  </div>
+</div>
+
+<!-- The 3D stage sits behind the hero and the run chapters -->
+<div class="stage" id="stage" aria-hidden="true">
+  <canvas id="stageCanvas"></canvas>
+  <div class="stage__fallback"></div>
+  <div class="stage__shade"></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top" aria-label="Mandeepa Logistics Hub, back to top">
+      <svg class="brand__mark" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#ff5b14"/><path d="M9 26V11l9 9 9-9v15" fill="none" stroke="#07090d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="27" r="2.3" fill="#07090d"/></svg>
+      <span class="brand__word"><b data-brand>MANDEEPA</b><small>Logistics Hub</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#network">Network</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#tools">Rates &amp; tracking</a>
+      <a href="#quote">Contact</a>
+    </nav>
+    <a class="btn btn--signal nav__cta" href="#quote"><span>Get a quote</span></a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <nav class="sheet__links" aria-label="Mobile">
+    <a href="#services">Services</a><a href="#network">Network</a><a href="#fleet">Fleet</a><a href="#tools">Rates &amp; tracking</a><a href="#quote">Contact</a>
+  </nav>
+  <a class="btn btn--signal sheet__cta" href="#quote"><span>Get a freight quote</span></a>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero__in">
+    <p class="eyebrow hero__eyebrow" data-hero><span class="dot"></span>Truck transport &amp; logistics · Naini, Prayagraj</p>
+    <h1 class="hero__title" data-hero aria-label="Freight that runs while you sleep.">
+      <span class="line"><span>Freight that</span></span>
+      <span class="line"><span>runs while</span></span>
+      <span class="line"><span>you <em>sleep.</em></span></span>
+    </h1>
+    <p class="hero__lead" data-hero>Full truckload, part load, warehousing and house shifting from Prayagraj to cities across India. GPS on every truck, proof of delivery on your WhatsApp.</p>
+    <div class="hero__cta" data-hero>
+      <a class="btn btn--signal btn--lg" href="#quote"><span>Get a freight quote</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn--ghost btn--lg" href="#tools" data-goto-track><span>Track a consignment</span></a>
+    </div>
+  </div>
+
+  <div class="board" data-hero aria-label="Routes we run from Prayagraj">
+    <div class="wrap board__in">
+      <p class="board__title"><span class="blink"></span>Routes from Naini hub</p>
+      <div class="board__rows" id="board">
+        <!-- filled by app.js: split-flap rows -->
+      </div>
+    </div>
+  </div>
+
+  <a class="scrollcue" href="#run" aria-label="Scroll to the journey"><span></span></a>
+</section>
+
+<!-- ============ THE RUN (pinned, drives the 3D camera) ============ -->
+<section class="run" id="run" aria-label="How a shipment travels with us">
+  <div class="run__pin">
+    <div class="wrap run__in">
+      <ol class="run__chapters">
+        <li class="chap" data-chap="0">
+          <p class="chap__no">01 / Pickup</p>
+          <h2 class="chap__title">Picked up<br>at your gate.</h2>
+          <p class="chap__text">The truck reaches your factory or godown at the slot you booked. We count the cartons with you, load them and hand over the LR copy on the spot.</p>
+        </li>
+        <li class="chap" data-chap="1">
+          <p class="chap__no">02 / Line haul</p>
+          <h2 class="chap__title">Sealed and<br>on the highway.</h2>
+          <p class="chap__text">Doors are locked with a numbered seal before we leave. On long routes two drivers take turns, so the truck keeps moving through the night.</p>
+        </li>
+        <li class="chap" data-chap="2">
+          <p class="chap__no">03 / Tracking</p>
+          <h2 class="chap__title">Tracked<br>all night.</h2>
+          <p class="chap__text">Every truck carries GPS. Send your customer the LR number and they can see where their goods are without calling anyone.</p>
+        </li>
+        <li class="chap" data-chap="3">
+          <p class="chap__no">04 / Delivery</p>
+          <h2 class="chap__title">Delivered<br>at sunrise.</h2>
+          <p class="chap__text">Unloaded, counted and signed for. A photo of the signed proof of delivery reaches your WhatsApp the same morning.</p>
+        </li>
+      </ol>
+
+      <aside class="odo" aria-hidden="true">
+        <p class="odo__route"><span>PRAYAGRAJ</span><i></i><span>MUMBAI</span></p>
+        <p class="odo__km"><b id="odoKm">0000</b><small>km</small></p>
+        <div class="odo__bar"><i id="odoBar"></i></div>
+        <ul class="odo__steps">
+          <li>Pickup</li><li>Highway</li><li>Tracking</li><li>Delivered</li>
+        </ul>
+        <p class="odo__clock" id="odoClock">21:30</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services sec" id="services">
+  <div class="ticker" aria-hidden="true"><div class="ticker__track"><div><span>Full truckload</span><i>✦</i><span>Part load</span><i>✦</i><span>Warehousing</span><i>✦</i><span>Packers &amp; movers</span><i>✦</i><span>Express parcel</span><i>✦</i><span>Project cargo</span><i>✦</i></div><div><span>Full truckload</span><i>✦</i><span>Part load</span><i>✦</i><span>Warehousing</span><i>✦</i><span>Packers &amp; movers</span><i>✦</i><span>Express parcel</span><i>✦</i><span>Project cargo</span><i>✦</i></div></div></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow">What we move</p>
+      <h2 class="sec__title">Six ways to move<br>your goods.</h2>
+      <p class="sec__lead">From one carton to a 40 ft trailer. Tell us what you are sending and we pick the right one.</p>
+    </div>
+    <div class="svc">
+      <a class="svc__card svc__card--big" href="#quote" data-service="Full truckload (FTL)">
+        <figure class="svc__img"><img src="assets/img/svc-ftl.webp" srcset="assets/img/svc-ftl-800.webp 800w, assets/img/svc-ftl.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy"></figure>
+        <div class="svc__body">
+          <p class="svc__no">01</p>
+          <h3>Full truckload</h3>
+          <p>A whole truck for your load, straight from your gate to the buyer’s. No transhipment, no mixing with other goods.</p>
+          <ul class="tags"><li>FTL</li><li>7 ft to 40 ft</li><li>Door to door</li></ul>
+        </div>
+      </a>
+      <a class="svc__card" href="#quote" data-service="Part load (PTL)">
+        <figure class="svc__img"><img src="assets/img/svc-ptl-800.webp" alt="" loading="lazy"></figure>
+        <div class="svc__body"><p class="svc__no">02</p><h3>Part load</h3><p>Pay only for the space your cartons take. Good for 100 kg to 3 tonnes.</p><ul class="tags"><li>PTL</li><li>Per kg</li></ul></div>
+      </a>
+      <a class="svc__card" href="#quote" data-service="Warehousing">
+        <figure class="svc__img"><img src="assets/img/svc-warehouse-800.webp" alt="" loading="lazy"></figure>
+        <div class="svc__body"><p class="svc__no">03</p><h3>Warehousing</h3><p>Covered storage at Naini with racks, stock counts and dispatch on your call.</p><ul class="tags"><li>Storage</li><li>Pick &amp; pack</li></ul></div>
+      </a>
+      <a class="svc__card" href="#quote" data-service="Packers and movers">
+        <figure class="svc__img"><img src="assets/img/svc-movers-800.webp" alt="" loading="lazy"></figure>
+        <div class="svc__body"><p class="svc__no">04</p><h3>Packers &amp; movers</h3><p>House and office shifting with bubble wrap, cartons and a closed truck.</p><ul class="tags"><li>Home</li><li>Office</li></ul></div>
+      </a>
+      <a class="svc__card" href="#quote" data-service="Express parcel">
+        <figure class="svc__img"><img src="assets/img/svc-express-800.webp" alt="" loading="lazy"></figure>
+        <div class="svc__body"><p class="svc__no">05</p><h3>Express parcel</h3><p>Urgent cartons and spare parts on the next truck out of the hub.</p><ul class="tags"><li>Next departure</li></ul></div>
+      </a>
+      <a class="svc__card" href="#quote" data-service="Heavy and project cargo (ODC)">
+        <figure class="svc__img"><img src="assets/img/svc-project-800.webp" alt="" loading="lazy"></figure>
+        <div class="svc__body"><p class="svc__no">06</p><h3>Heavy &amp; project cargo</h3><p>Machines, steel and over-size loads on trailers, with route survey and permits.</p><ul class="tags"><li>ODC</li><li>Trailers</li></ul></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NETWORK ============ -->
+<section class="network sec" id="network">
+  <div class="wrap network__in">
+    <div class="network__copy">
+      <p class="eyebrow">Route network</p>
+      <h2 class="sec__title">One hub.<br>Every direction.</h2>
+      <p class="sec__lead">Prayagraj sits where the roads to Delhi, Kolkata, Mumbai and the South meet. Pick a city to see the distance and how long a full truck takes.</p>
+      <div class="dest" id="dest" aria-live="polite">
+        <p class="dest__label">Prayagraj <span>→</span></p>
+        <p class="dest__city" id="destCity">Mumbai</p>
+        <p class="dest__state" id="destState">Maharashtra</p>
+        <dl class="dest__stats">
+          <div><dt>Road distance</dt><dd><b id="destKm">1,350</b> km</dd></div>
+          <div><dt>Full truck</dt><dd><b id="destDays">3</b> <span id="destDaysUnit">days</span></dd></div>
+        </dl>
+        <button class="btn btn--signal" type="button" id="destQuote"><span>Price this route</span></button>
+      </div>
+    </div>
+    <div class="network__map" id="networkMap"></div>
+  </div>
+</section>
+
+<!-- ============ FLEET ============ -->
+<section class="fleet-sec sec" id="fleet">
+  <div class="fleet-sec__pin">
+    <div class="wrap">
+      <div class="sec__head sec__head--row">
+        <div>
+          <p class="eyebrow">Fleet</p>
+          <h2 class="sec__title">Pick the truck<br>that fits the load.</h2>
+        </div>
+        <p class="sec__lead">Every drawing below is to the same scale, so you can see how much more a 32 ft container takes than a pickup.</p>
+      </div>
+    </div>
+    <div class="fleet-track" id="fleetTrack"></div>
+  </div>
+</section>
+
+<!-- ============ TOOLS: estimate + tracking ============ -->
+<section class="tools sec" id="tools">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow">Rates &amp; tracking</p>
+      <h2 class="sec__title">Know the price.<br>Watch the truck.</h2>
+    </div>
+    <div class="tools__grid">
+      <!-- Estimate -->
+      <form class="panel calc" id="calc" novalidate>
+        <div class="panel__head"><h3>Freight estimate</h3><span class="chip">Indicative</span></div>
+        <div class="seg" role="radiogroup" aria-label="Load type">
+          <label><input type="radio" name="mode" value="ftl" checked><span>Full truck</span></label>
+          <label><input type="radio" name="mode" value="ptl"><span>Part load</span></label>
+        </div>
+        <div class="field2">
+          <label class="field"><span>From</span><select name="from" id="calcFrom"></select></label>
+          <label class="field"><span>To</span><select name="to" id="calcTo"></select></label>
+        </div>
+        <label class="field" data-mode="ftl"><span>Vehicle</span><select name="vehicle" id="calcVehicle"></select></label>
+        <label class="field" data-mode="ptl" hidden><span>Weight (kg)</span><input name="kg" id="calcKg" type="number" inputmode="numeric" min="50" max="9000" step="10" value="500"></label>
+        <div class="calc__out" aria-live="polite">
+          <p class="calc__label">Estimated freight</p>
+          <p class="calc__price"><span>₹</span><b id="calcLow">0</b><i>to</i><b id="calcHigh">0</b></p>
+          <p class="calc__meta"><span id="calcKm">0 km</span><span id="calcDays">0 days</span></p>
+        </div>
+        <button class="btn btn--signal btn--block" type="submit"><span>Confirm this rate on WhatsApp</span></button>
+        <p class="fine">Final rate depends on the load, route, toll and season. GST extra.</p>
+      </form>
+
+      <!-- Tracking -->
+      <form class="panel track" id="track" novalidate>
+        <div class="panel__head"><h3>Track a consignment</h3><span class="chip chip--live"><i></i>Live</span></div>
+        <label class="field field--lr"><span>LR / docket number</span>
+          <span class="lr"><input id="trackInput" name="lr" aria-describedby="trackErr" autocomplete="off" spellcheck="false" placeholder="MLH-482913" maxlength="12"><button class="btn btn--signal" type="submit"><span>Track</span></button></span>
+        </label>
+        <p class="field__err" id="trackErr" hidden>Enter the LR number printed on your consignment note.</p>
+        <div class="trk" id="trk" hidden>
+          <div class="trk__top">
+            <p class="trk__lr" id="trkLr">MLH-482913</p>
+            <p class="trk__status" id="trkStatus">In transit</p>
+          </div>
+          <div class="trk__route"><span id="trkFrom">PRAYAGRAJ</span><div class="trk__line"><i id="trkFill"></i><b id="trkTruck"><svg viewBox="0 0 28 14" aria-hidden="true"><path d="M1 3h15v8H1zM16 6h6l4 3v2H16z" fill="currentColor"/><circle cx="6" cy="12" r="2" fill="#07090d" stroke="currentColor"/><circle cx="21" cy="12" r="2" fill="#07090d" stroke="currentColor"/></svg></b></div><span id="trkTo">MUMBAI</span></div>
+          <ol class="trk__steps" id="trkSteps"></ol>
+        </div>
+        <div class="track__idle" id="trackIdle">
+          <p>Your LR number is printed at the top right of the consignment note we hand over at pickup.</p>
+          <p class="fine">Demo: type any number to see how tracking looks.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES (hover reveal) ============ -->
+<section class="ind sec" id="industries">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow">Who ships with a transporter like us</p>
+        <h2 class="sec__title">Built for the goods<br>you send.</h2>
+      </div>
+      <p class="sec__lead">Each kind of cargo needs a different truck, a different packing and a different kind of care.</p>
+    </div>
+    <ul class="ind__list" id="indList">
+      <li><a href="#quote" data-img="assets/img/ind-fmcg-800.webp" data-service="FMCG distribution"><span class="ind__no">01</span><span class="ind__name">FMCG &amp; distributors</span><span class="ind__what">Daily stock runs to stockists and super stockists</span></a></li>
+      <li><a href="#quote" data-img="assets/img/ind-pharma-800.webp" data-service="Pharma cargo"><span class="ind__no">02</span><span class="ind__name">Pharma &amp; healthcare</span><span class="ind__what">Closed bodies, careful stacking, batch-wise counts</span></a></li>
+      <li><a href="#quote" data-img="assets/img/ind-ecom-800.webp" data-service="E-commerce stock"><span class="ind__no">03</span><span class="ind__name">E-commerce sellers</span><span class="ind__what">Stock transfers to fulfilment centres</span></a></li>
+      <li><a href="#quote" data-img="assets/img/ind-industrial-800.webp" data-service="Industrial goods"><span class="ind__no">04</span><span class="ind__name">Industrial &amp; auto parts</span><span class="ind__what">Raw material in, finished goods out of Naini and beyond</span></a></li>
+      <li><a href="#quote" data-img="assets/img/svc-project-800.webp" data-service="Building material"><span class="ind__no">05</span><span class="ind__name">Steel &amp; building material</span><span class="ind__what">Open bodies and trailers for heavy, long loads</span></a></li>
+      <li><a href="#quote" data-img="assets/img/svc-movers-800.webp" data-service="House shifting"><span class="ind__no">06</span><span class="ind__name">Families shifting home</span><span class="ind__what">Packed, loaded and set up in the new city</span></a></li>
+    </ul>
+  </div>
+  <div class="ind__float" id="indFloat" aria-hidden="true"><img alt=""></div>
+</section>
+
+<!-- ============ PROMISES ============ -->
+<section class="promise sec" id="promise">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow">In writing</p>
+      <h2 class="sec__title">Six things you can<br>hold us to.</h2>
+    </div>
+    <ol class="promise__grid">
+      <li><span class="promise__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 8h20v16H6z M6 13h20 M11 18h6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><h3>One clear bill</h3><p>Freight, loading, toll and GST shown line by line before the truck moves.</p></li>
+      <li><span class="promise__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4c5 0 9 4 9 9 0 7-9 15-9 15S7 20 7 13c0-5 4-9 9-9z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><h3>GPS on every truck</h3><p>Live location for you and your buyer, from pickup to delivery.</p></li>
+      <li><span class="promise__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 4h11l5 5v19H9z M20 4v5h5 M13 16h8 M13 21h8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><h3>E-way bill help</h3><p>We check your invoice and e-way bill before loading, so the truck is not stopped on the road.</p></li>
+      <li><span class="promise__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4 6 8v7c0 7 4 11 10 13 6-2 10-6 10-13V8z M12 16l3 3 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><h3>Transit insurance</h3><p>Cover for your goods on the road, arranged with the booking if you need it.</p></li>
+      <li><span class="promise__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 9h22v16H5z M5 9l11 9 11-9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><h3>Proof of delivery</h3><p>Signed POD photo on WhatsApp, the original with your next bill.</p></li>
+      <li><span class="promise__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="11" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 27c1-6 5-9 10-9s9 3 10 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><h3>One person to call</h3><p>The same booking manager from quote to POD. No call centre loop.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="quote sec" id="quote">
+  <div class="quote__bg" aria-hidden="true"><img src="assets/img/road-dawn.webp" alt="" loading="lazy"></div>
+  <div class="wrap quote__in">
+    <div class="quote__copy">
+      <p class="eyebrow">Book a truck</p>
+      <h2 class="sec__title">Tell us the load.<br>Get a rate today.</h2>
+      <p class="sec__lead">Send the details and the booking desk replies on WhatsApp with a rate and the earliest pickup slot.</p>
+      <ul class="contact">
+        <li><span>WhatsApp</span><a href="#" data-wa id="waLink">+91 99352 70943</a></li>
+        <li><span>Hub</span><b id="hubAddr">Naini Industrial Area, Prayagraj</b></li>
+        <li><span>Hours</span><b id="hubHours">Booking desk 8 am to 10 pm, every day</b></li>
+      </ul>
+    </div>
+    <form class="panel qform" id="qform" novalidate aria-describedby="qErr">
+      <div class="field2">
+        <label class="field"><span>Your name</span><input name="name" autocomplete="name" required placeholder="Full name"></label>
+        <label class="field"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="10-digit mobile"></label>
+      </div>
+      <label class="field"><span>Company (optional)</span><input name="company" autocomplete="organization" placeholder="Business name"></label>
+      <div class="field2">
+        <label class="field"><span>Pickup city</span><input name="pickup" required value="Prayagraj" list="cityList"></label>
+        <label class="field"><span>Drop city</span><input name="drop" required placeholder="e.g. Mumbai" list="cityList"></label>
+      </div>
+      <div class="field2">
+        <label class="field"><span>Service</span>
+          <select name="service" id="qService">
+            <option>Full truckload (FTL)</option><option>Part load (PTL)</option><option>Warehousing</option><option>Packers and movers</option><option>Express parcel</option><option>Heavy and project cargo (ODC)</option>
+          </select>
+        </label>
+        <label class="field"><span>Pickup date</span><input name="date" type="date"></label>
+      </div>
+      <label class="field"><span>What are you sending?</span><input name="goods" placeholder="e.g. 400 cartons of biscuits, about 6 tonnes"></label>
+      <datalist id="cityList"></datalist>
+      <p class="field__err" id="qErr" hidden>Please fill your name, a 10-digit phone number and the drop city.</p>
+      <button class="btn btn--signal btn--lg btn--block" type="submit"><span>Send on WhatsApp</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <p class="foot__line">Freight that runs while you sleep.</p>
+      <a class="btn btn--signal" href="#quote"><span>Get a quote</span></a>
+    </div>
+    <p class="foot__word" aria-hidden="true" data-brand>MANDEEPA</p>
+    <div class="foot__bottom">
+      <p>© <span id="year">2026</span> <span data-brand-full>Mandeepa Logistics Hub</span> · Naini, Prayagraj</p>
+      <p id="credits">Photos: Adrian Sulyok, Arum Visuals, Bernd Dittrich, CHUTTERSNAP, Jason Leung, Johan Putter, Josiah Farrow, Man Chung, Michal Balog, Ridham Nagralawala, Ruchindra Gunasekara, Sara Calado (Unsplash)</p>
+      <p>Website by <a href="https://shubhsitedeveloper.github.io/" target="_blank" rel="noopener">Shubhsitedeveloper</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="#" data-wa aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c0-.2-.3-.3-.6-.5z"/></svg></a>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
