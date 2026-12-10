@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jay Shree Steel Overseas · Steel supply from Mumbai</title>
+<meta name="description" content="TMT bars, structural steel, pipes, sheets, coils and stainless steel from Mumbai. Send your list and get a rate. Open 9 AM to 8 PM.">
+<meta name="theme-color" content="#0a0b0c">
+<meta property="og:title" content="Jay Shree Steel Overseas">
+<meta property="og:description" content="Steel that holds the city up. TMT, structural, pipes, sheets, coils and stainless steel from Mumbai.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="share.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./assets/three/three.module.js", "three/addons/": "./assets/three/addons/" } }
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Jay Shree Steel Overseas","email":"jayshreesteeloverseas26@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressRegion":"Maharashtra","addressCountry":"IN"},"openingHours":"Mo-Su 09:00-20:00"}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader-in">
+    <div class="loader-temp"><span data-loader-num>0</span><small>°C</small></div>
+    <div class="loader-bar"><i></i></div>
+    <div class="loader-label">Heating the billet</div>
+  </div>
+</div>
+
+<canvas id="stage" class="stage" aria-hidden="true"></canvas>
+<div class="stage-fallback" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" data-nav>
+  <a class="brand" href="#top" aria-label="Jay Shree Steel Overseas, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><circle cx="32" cy="32" r="7"/><circle cx="46" cy="32" r="7"/><circle cx="18" cy="32" r="7"/><circle cx="25" cy="20" r="7"/><circle cx="39" cy="20" r="7"/><circle cx="25" cy="44" r="7"/><circle cx="39" cy="44" r="7"/></g><circle class="mark-core" cx="32" cy="32" r="4.2"/></svg>
+    <span class="brand-word"><b>Jay Shree</b> Steel Overseas</span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#process">Process</a>
+    <a href="#range">Range</a>
+    <a href="#calculator">Calculator</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <span class="status" data-status><i></i><span data-status-text>Mumbai</span></span>
+  <a class="btn btn-hot btn-sm" href="#enquiry">Get a rate</a>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <p class="eyebrow reveal-up">Mumbai, Maharashtra <span class="dot"></span> Steel supply for India and overseas</p>
+    <h1 class="hero-title" aria-label="Steel that holds the city up.">
+      <span class="line"><span>Steel that</span></span>
+      <span class="line"><span>holds the <em>city</em></span></span>
+      <span class="line"><span>up.</span></span>
+    </h1>
+    <p class="hero-sub reveal-up">TMT bars, structural sections, pipes, sheets, coils and stainless steel. One Mumbai desk for builders, fabricators and overseas buyers.</p>
+    <div class="hero-cta reveal-up">
+      <a class="btn btn-hot" href="#enquiry">Send your steel list <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="#calculator">Weight calculator</a>
+    </div>
+  </div>
+  <div class="hero-foot reveal-up">
+    <div class="hud-mini"><span class="k">Bar surface</span><span class="v"><b data-temp-hero>940</b>°C</span></div>
+    <div class="scroll-cue"><span>Scroll to watch a bar being made</span><i></i></div>
+    <div class="hud-mini right"><span class="k">Open today</span><span class="v">9 AM to 8 PM</span></div>
+  </div>
+</section>
+
+<!-- STORY (pinned 3D) -->
+<section class="story" id="process" aria-label="How a TMT bar is made">
+  <div class="story-sticky">
+    <div class="hud" aria-hidden="true">
+      <div class="hud-row"><span>Surface</span><b data-t-surface>0</b><small>°C</small></div>
+      <div class="hud-gauge"><i data-g-surface></i></div>
+      <div class="hud-row"><span>Core</span><b data-t-core>0</b><small>°C</small></div>
+      <div class="hud-gauge core"><i data-g-core></i></div>
+    </div>
+    <ol class="chapters-nav" aria-hidden="true">
+      <li data-chip="0"><span>01</span>Heat</li>
+      <li data-chip="1"><span>02</span>Quench</li>
+      <li data-chip="2"><span>03</span>Temper</li>
+      <li data-chip="3"><span>04</span>Load</li>
+    </ol>
+    <div class="chapter" data-ch="0">
+      <p class="ch-num">01 · Heat</p>
+      <h2>Good steel starts at about <span class="hotword">1,100°C</span>.</h2>
+      <p>The billet is reheated and rolled until it moves almost like clay. That is when the ribs are pressed in, the ribs that grip the concrete. Then the hot saw cuts it to length.</p>
+    </div>
+    <div class="chapter" data-ch="1">
+      <p class="ch-num">02 · Quench</p>
+      <h2>A water spray hardens the skin in <span class="coolword">seconds</span>.</h2>
+      <p>The outside turns hard. The core stays red hot. Look at the cut ends: a dark ring around a glowing centre. That difference is the whole idea of a TMT bar.</p>
+    </div>
+    <div class="chapter" data-ch="2">
+      <p class="ch-num">03 · Temper</p>
+      <h2>The core's own heat tempers the skin.</h2>
+      <p>Heat climbs back out of the core and toughens the outer ring. Hard outside, bendable inside. Then the bars cool, get counted, wired into bundles and tagged with grade and size.</p>
+    </div>
+    <div class="chapter" data-ch="3">
+      <p class="ch-num">04 · Load</p>
+      <h2>Then it goes where you need it.</h2>
+      <p>To your site in Mumbai and across Maharashtra, or packed in a container for the port. One desk handles the rate, the loading and the paperwork.</p>
+      <a class="btn btn-hot" href="#enquiry">Get a rate for your list <span class="arr">→</span></a>
+    </div>
+    <div class="story-progress" aria-hidden="true"><i data-story-bar></i></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Fe 500D</span><span>Fe 550D</span><span>IS 2062 E250</span><span>ISMB</span><span>ISMC</span><span>ERW</span><span>GI</span><span>HR</span><span>CR</span><span>GP</span><span>SS 304</span><span>SS 316</span><span>SHS / RHS</span><span>Chequered plate</span>
+  </div>
+</div>
+
+<!-- RANGE -->
+<section class="range" id="range">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The range</p>
+      <h2 class="sec-title">Six kinds of steel. <em>One</em> phone call.</h2>
+      <p class="sec-sub">Drawn as sections, the way a fabricator sees them. Ask for the grade and size you need.</p>
+    </div>
+    <div class="products">
+      <article class="product" data-product="TMT bars">
+        <div class="p-draw">
+          <svg viewBox="0 0 220 160" aria-hidden="true">
+            <g class="ink"><circle cx="110" cy="78" r="46"/><path d="M64 78a46 46 0 0 1 2-13M156 78a46 46 0 0 1-2 13"/>
+            <path class="rib" d="M70 50l10 4M78 40l10 6M90 34l8 8M104 32l6 9M118 32l3 10M132 36l-1 10M144 44l-4 9M151 56l-6 7"/>
+            <path class="rib" d="M70 106l10-4M78 116l10-6M90 122l8-8M104 124l6-9M118 124l3-10M132 120l-1-10M144 112l-4-9M151 100l-6-7"/></g>
+            <g class="dim"><path d="M64 146h92M64 140v12M156 140v12"/><text x="110" y="141">Ø 8 to 32</text></g>
+          </svg>
+        </div>
+        <div class="p-body">
+          <p class="p-num">01</p>
+          <h3>TMT bars</h3>
+          <dl><dt>Grades</dt><dd>Fe 500, 500D, 550D</dd><dt>Sizes</dt><dd>Ø 8 to 32 mm, 12 m</dd><dt>For</dt><dd>Slabs, columns, footings</dd></dl>
+        </div>
+      </article>
+      <article class="product" data-product="Structural steel">
+        <div class="p-draw">
+          <svg viewBox="0 0 220 160" aria-hidden="true">
+            <g class="ink"><path d="M58 26h76v12h-32v84h32v12H58v-12h32V38H58z"/><path d="M150 46h38v10h-28v48h28v10h-38z"/></g>
+            <g class="dim"><path d="M44 26v108M38 26h12M38 134h12"/><text x="30" y="84" transform="rotate(-90 30 84)">ISMB</text><text x="169" y="138">ISMC</text></g>
+          </svg>
+        </div>
+        <div class="p-body">
+          <p class="p-num">02</p>
+          <h3>Structural steel</h3>
+          <dl><dt>Sections</dt><dd>Beams, channels, angles, flats</dd><dt>Grade</dt><dd>IS 2062 E250, E350</dd><dt>For</dt><dd>Sheds, frames, mezzanines</dd></dl>
+        </div>
+      </article>
+      <article class="product" data-product="Pipes and tubes">
+        <div class="p-draw">
+          <svg viewBox="0 0 220 160" aria-hidden="true">
+            <g class="ink"><circle cx="78" cy="80" r="44"/><circle cx="78" cy="80" r="36"/><rect x="138" y="46" width="66" height="66" rx="7"/><rect x="146" y="54" width="50" height="50" rx="3"/></g>
+            <g class="dim"><path d="M34 140h88M34 134v12M122 134v12"/><text x="78" y="135">OD</text><text x="171" y="134">SHS</text></g>
+          </svg>
+        </div>
+        <div class="p-body">
+          <p class="p-num">03</p>
+          <h3>Pipes and tubes</h3>
+          <dl><dt>Types</dt><dd>ERW black, GI, square, rectangular</dd><dt>Standards</dt><dd>IS 1239, IS 4923</dd><dt>For</dt><dd>Fabrication, railings, plumbing</dd></dl>
+        </div>
+      </article>
+      <article class="product" data-product="Sheets and plates">
+        <div class="p-draw">
+          <svg viewBox="0 0 220 160" aria-hidden="true">
+            <g class="ink"><path d="M30 96l80-40 80 40-80 40z"/><path d="M30 96v8l80 40 80-40v-8"/><path d="M110 136v8"/><path d="M42 80l68-34 68 34" opacity=".55"/><path d="M54 66l56-28 56 28" opacity=".3"/></g>
+            <g class="dim"><path d="M198 96v12M194 96h8M194 108h8"/><text x="206" y="106" text-anchor="start">t</text></g>
+          </svg>
+        </div>
+        <div class="p-body">
+          <p class="p-num">04</p>
+          <h3>Sheets and plates</h3>
+          <dl><dt>Types</dt><dd>HR, CR, chequered</dd><dt>Thickness</dt><dd>0.5 to 50 mm</dd><dt>For</dt><dd>Tanks, flooring, fabrication</dd></dl>
+        </div>
+      </article>
+      <article class="product" data-product="Coils">
+        <div class="p-draw">
+          <svg viewBox="0 0 220 160" aria-hidden="true">
+            <g class="ink"><path d="M110 80m-8 0a8 8 0 1 1 16 0a14 14 0 1 1-28 0a20 20 0 1 1 40 0a26 26 0 1 1-52 0a32 32 0 1 1 64 0a38 38 0 1 1-76 0a44 44 0 1 1 88 0a50 50 0 1 1-100 0"/></g>
+            <g class="dim"><path d="M60 146h100M60 140v12M160 140v12"/><text x="110" y="141">ID / OD</text></g>
+          </svg>
+        </div>
+        <div class="p-body">
+          <p class="p-num">05</p>
+          <h3>Coils</h3>
+          <dl><dt>Types</dt><dd>HR, CR, GP, GI</dd><dt>Form</dt><dd>Full coils or cut to length</dd><dt>For</dt><dd>Roofing, panels, re-rolling</dd></dl>
+        </div>
+      </article>
+      <article class="product" data-product="Stainless steel">
+        <div class="p-draw">
+          <svg viewBox="0 0 220 160" aria-hidden="true">
+            <g class="ink"><circle cx="66" cy="80" r="34"/><path class="shine" d="M46 66a24 24 0 0 1 14-14"/><path d="M118 40h76v80h-76z"/><path class="shine" d="M128 112l60-60M140 116l52-52M128 96l44-44"/></g>
+            <g class="dim"><text x="66" y="140">ROD</text><text x="156" y="140">304 / 316</text></g>
+          </svg>
+        </div>
+        <div class="p-body">
+          <p class="p-num">06</p>
+          <h3>Stainless steel</h3>
+          <dl><dt>Grades</dt><dd>202, 304, 316</dd><dt>Forms</dt><dd>Sheets, pipes, rods</dd><dt>For</dt><dd>Kitchens, pharma, railings</dd></dl>
+        </div>
+      </article>
+    </div>
+    <p class="fine">Sample range for this demo website. Brands, grades and stock to be confirmed by Jay Shree Steel Overseas.</p>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="calc" id="calculator">
+  <div class="wrap calc-grid">
+    <div class="calc-copy">
+      <p class="eyebrow">Steel weight calculator</p>
+      <h2 class="sec-title">Know the <em>weight</em> before you ask the rate.</h2>
+      <p class="sec-sub">Steel is sold by weight. Pick a section, put in the size, and add it to your list. Your list goes straight into the enquiry form below.</p>
+      <div class="bar-scale">
+        <svg viewBox="0 0 360 90" data-bar-scale></svg>
+        <p class="bar-scale-cap">TMT sizes drawn to one scale. Tap a size to load it.</p>
+      </div>
+    </div>
+    <div class="calc-card" data-calc>
+      <div class="tabs" role="tablist" aria-label="Section type">
+        <button role="tab" aria-selected="true" data-shape="round">TMT / Round</button>
+        <button role="tab" aria-selected="false" data-shape="pipe">Pipe</button>
+        <button role="tab" aria-selected="false" data-shape="hollow">Square / Rect tube</button>
+        <button role="tab" aria-selected="false" data-shape="plate">Sheet / Plate</button>
+        <i class="tab-ind" aria-hidden="true"></i>
+      </div>
+      <div class="fields" data-fields></div>
+      <div class="material">
+        <span>Material</span>
+        <label><input type="radio" name="mat" value="7.85" checked> Mild steel</label>
+        <label><input type="radio" name="mat" value="7.93"> Stainless</label>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="res-main"><b data-res-kg>0</b><span>kg total</span></div>
+        <div class="res-side">
+          <p><span>Per piece</span><b data-res-piece>0 kg</b></p>
+          <p><span>Per metre</span><b data-res-m>0 kg</b></p>
+          <p><span>In tonnes</span><b data-res-t>0 t</b></p>
+          <p data-res-extra-wrap><span data-res-extra-k>Bars per tonne</span><b data-res-extra>0</b></p>
+        </div>
+      </div>
+      <div class="calc-actions">
+        <button class="btn btn-hot" data-add>Add to my list <span class="arr">+</span></button>
+        <p class="formula" data-formula></p>
+      </div>
+      <div class="list" data-list hidden>
+        <p class="list-h">My list <button class="link" data-clear>Clear</button></p>
+        <ol data-list-items></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How an order works</p>
+      <h2 class="sec-title">From your list to your <em>site</em> or your port.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step"><span class="s-n">01</span><h3>Send your list</h3><p>Sizes, grades and quantity. By email or the form below. Even a photo of a handwritten list is fine.</p></li>
+      <li class="step"><span class="s-n">02</span><h3>Get a written rate</h3><p>Rate per kg or per tonne, weight, taxes and delivery terms, in one reply.</p></li>
+      <li class="step"><span class="s-n">03</span><h3>Confirm and load</h3><p>Material is checked against your order and loaded. Photos before the truck leaves.</p></li>
+      <li class="step"><span class="s-n">04</span><h3>Site or port</h3><p>Delivery across Mumbai and Maharashtra, or export packing for overseas orders.</p></li>
+    </ol>
+    <svg class="steps-line" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10H1000" data-steps-line/></svg>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="visit" id="contact">
+  <div class="wrap visit-grid">
+    <div class="visit-info">
+      <p class="eyebrow">Visit or write</p>
+      <h2 class="sec-title">Open <em>9 AM to 8 PM</em>.</h2>
+      <div class="clock">
+        <svg viewBox="0 0 220 220" data-clock aria-hidden="true"></svg>
+        <div class="clock-read">
+          <p class="clock-time" data-clock-time>--:--</p>
+          <p class="clock-state" data-clock-state>Mumbai time</p>
+        </div>
+      </div>
+      <ul class="contact-list">
+        <li><span>Email</span><a data-email href="mailto:jayshreesteeloverseas26@gmail.com">jayshreesteeloverseas26@gmail.com</a><button class="copy" data-copy="jayshreesteeloverseas26@gmail.com" aria-label="Copy email">Copy</button></li>
+        <li><span>Address</span><p>Mumbai, Maharashtra, India</p></li>
+        <li><span>Hours</span><p>9:00 AM to 8:00 PM</p></li>
+        <li data-wa-row><span>WhatsApp</span><p class="muted">Number coming soon</p></li>
+      </ul>
+    </div>
+    <form class="enquiry" id="enquiry" data-form novalidate>
+      <p class="eyebrow">Enquiry</p>
+      <h3>Tell us what you need.</h3>
+      <div class="row2">
+        <label class="f"><span>Your name</span><input name="name" autocomplete="name" required></label>
+        <label class="f"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>Company <i>(optional)</i></span><input name="company" autocomplete="organization"></label>
+        <label class="f"><span>Your email <i>(optional)</i></span><input name="email" type="email" autocomplete="email"></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>Product</span>
+          <select name="product">
+            <option>TMT bars</option><option>Structural steel</option><option>Pipes and tubes</option><option>Sheets and plates</option><option>Coils</option><option>Stainless steel</option><option>Mixed list</option>
+          </select>
+        </label>
+        <label class="f"><span>Quantity</span><input name="qty" placeholder="e.g. 12 tonnes"></label>
+      </div>
+      <label class="f"><span>Deliver to</span><input name="where" placeholder="Site area, city, or port and country"></label>
+      <label class="f"><span>Your list / message</span><textarea name="msg" rows="5" placeholder="16 mm Fe 550D, 3 t&#10;ISMB 200, 40 m"></textarea></label>
+      <p class="form-err" data-err role="alert"></p>
+      <div class="form-actions">
+        <button class="btn btn-hot" type="submit">Send by Gmail <span class="arr">→</span></button>
+        <a class="btn btn-ghost" data-mailto href="#">Use mail app</a>
+        <a class="btn btn-wa" data-wa href="#" hidden>WhatsApp</a>
+      </div>
+      <p class="form-note">Opens your email with everything filled in. Nothing is stored on this website.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-word" aria-hidden="true">JAY SHREE STEEL OVERSEAS</p>
+    <div class="foot-row">
+      <p>© <span data-year>2026</span> Jay Shree Steel Overseas · Mumbai, Maharashtra, India</p>
+      <p><a href="mailto:jayshreesteeloverseas26@gmail.com">jayshreesteeloverseas26@gmail.com</a></p>
+      <p class="credit">Demo website by <a href="https://shubhsitedeveloper.github.io/" target="_blank" rel="noopener">Shubhsitedeveloper</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
