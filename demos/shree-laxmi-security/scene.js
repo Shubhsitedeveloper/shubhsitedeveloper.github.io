@@ -226,6 +226,25 @@ export function createScene(canvas, opts = {}) {
     nb.position.set(B.x + 4, B.stilt + 0.65, B.z + B.d / 2 + 0.01); bldg.add(nb);
   }
 
+  // rooftop searchlight: a slow sweep across the night sky
+  const search = new THREE.Group(); search.position.set(B.x + 6.5, bTop + 1.0, B.z + 3.2); scene.add(search);
+  {
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.45, 0.9, 12), M.pole); base.position.y = 0.45; search.add(base);
+  }
+  const searchHead = new THREE.Group(); searchHead.position.y = 1.1; search.add(searchHead);
+  {
+    const drum = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.36, 0.7, 16), M.pole); drum.rotation.x = Math.PI / 2; searchHead.add(drum);
+    const lensS = new THREE.Mesh(new THREE.CircleGeometry(0.38, 20), glowMat(0xfff4dc, 6)); lensS.position.z = -0.36; lensS.rotation.y = Math.PI; searchHead.add(lensS); searchHead.userData.lens = lensS;
+    const sg = new THREE.CylinderGeometry(0.4, 7.5, 90, 32, 1, true); sg.translate(0, -45, 0); sg.rotateX(-Math.PI / 2);
+    const sm = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, fog: false,
+      uniforms: { uA: { value: 0.0 } },
+      vertexShader: `varying vec2 vUv; varying vec3 vN; varying vec3 vV; void main(){ vUv = uv; vN = normalize(normalMatrix*normal); vec4 mv = modelViewMatrix*vec4(position,1.); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
+      fragmentShader: `uniform float uA; varying vec2 vUv; varying vec3 vN; varying vec3 vV; void main(){ float along = pow(vUv.y, 2.2); float edge = pow(abs(dot(vN, vV)), 2.0); gl_FragColor = vec4(vec3(0.85,0.9,1.0), along * edge * uA); }`,
+    });
+    const sb = new THREE.Mesh(sg, sm); sb.position.z = -0.4; searchHead.add(sb); searchHead.userData.beam = sb;
+  }
+
   // windows (instanced, each with its own lights-off time)
   const winGeo = new THREE.PlaneGeometry(1.5, 1.55);
   const winMat = new THREE.MeshBasicMaterial({ toneMapped: false });
@@ -506,7 +525,7 @@ export function createScene(canvas, opts = {}) {
   const tmpA = new THREE.Vector3(), tmpB = new THREE.Vector3(), tmpV = new THREE.Vector3();
   const followPos = new THREE.Vector3(), followTgt = new THREE.Vector3();
   const KEYS = [
-    { p: 0.0, pos: [44, 14, 52], tgt: [0, 13, -3] },
+    { p: 0.0, pos: [44, 14, 52], tgt: [-7, 13, -3] },
     { p: 0.07, pos: [24, 5, 34], tgt: [8, 2, 14] },
     { p: 0.15, pos: [20, 3.6, 27.5], tgt: [9.5, 1.5, 15.5] },
     { p: 0.24, pos: [21, 6.5, 24], tgt: [6, 1.5, 8] },
@@ -540,9 +559,10 @@ export function createScene(canvas, opts = {}) {
   let progress = 0, shown = 0, active = true, running = true;
   const pointer = new THREE.Vector2(), pSm = new THREE.Vector2();
   const clock = new THREE.Clock();
-  let time = 0, frames = 0, fpsT = 0, lowered = false;
+  let time = 0, frames = 0, fpsT = 0, lowered = false, intro = 0;
+  const introOff = new THREE.Vector3(26, 34, 30);
   let last = null;
-  const guardFwd = new THREE.Vector3();
+  const guardFwd = new THREE.Vector3(), toCenter = new THREE.Vector3();
 
   function resize() {
     const w = canvas.clientWidth || innerWidth, h = canvas.clientHeight || innerHeight;
@@ -551,7 +571,7 @@ export function createScene(canvas, opts = {}) {
     bloom.resolution.set(w / 2, h / 2);
     camera.aspect = w / h; camera.fov = small2 ? 55 : 36;
     // desktop: push the subject right so the copy on the left stays readable
-    if (!small2) camera.setViewOffset(w, h, -w * 0.13, 0, w, h); else camera.clearViewOffset();
+    if (!small2) camera.setViewOffset(w, h, -w * 0.19, 0, w, h); else camera.clearViewOffset();
     camera.updateProjectionMatrix();
   }
   addEventListener('resize', resize); resize();
@@ -585,6 +605,11 @@ export function createScene(canvas, opts = {}) {
     const litWins = updateWindows(s.h, s.dawn);
     if (litWins !== undefined) bldg.userData.lit = litWins;
     bldg.userData.red.material.color.setRGB(5 * (0.5 + 0.5 * Math.sin(time * 3.2)) * (1 - s.dawn * 0.6), 0.3, 0.2);
+
+    // searchlight sweep (night only)
+    searchHead.rotation.set(0.62, Math.sin(time * 0.22) * 1.3 + 0.6, 0, 'YXZ');
+    searchHead.userData.beam.material.uniforms.uA.value = 0.32 * s.night * (1 - seg(shown, 0.3, 0.5) * 0.4);
+    searchHead.userData.lens.material.color.setRGB(6 * s.night + 0.3, 5.8 * s.night + 0.3, 5.2 * s.night + 0.3);
 
     // visitor car
     car.visible = shown > 0.025 && shown < 0.4;
@@ -648,14 +673,18 @@ export function createScene(canvas, opts = {}) {
 
     // follow camera (over the guard's shoulder, night round)
     guardFwd.set(-Math.sin(guard.rotation.y), 0, -Math.cos(guard.rotation.y));
-    followPos.copy(guard.position).addScaledVector(guardFwd, -9.5).add(tmpV.set(0, 4.4, 0));
-    followPos.x += 2.2 * Math.cos(guard.rotation.y); followPos.z -= 2.2 * Math.sin(guard.rotation.y);
-    followTgt.copy(guard.position).addScaledVector(guardFwd, 5).add(tmpV.set(0, 1.0, 0));
+    toCenter.set(-guard.position.x, 0, B.z - guard.position.z).normalize();
+    followPos.copy(guard.position).addScaledVector(guardFwd, -6.5).addScaledVector(toCenter, 2.5).add(tmpV.set(0, 11, 0));
+    followTgt.copy(guard.position).addScaledVector(guardFwd, 3.5).add(tmpV.set(0, 0.5, 0));
 
     cameraAt(shown);
     pSm.lerp(pointer, Math.min(1, dt * 3));
     const drift = snap ? 0 : Math.sin(time * 0.22) * 0.5;
     camera.position.copy(camPos).add(tmpV.set(pSm.x * 1.2 + drift, -pSm.y * 0.6, 0));
+    // opening shot: a slow crane down into the first frame
+    intro = snap ? 1 : Math.min(1, intro + dt / 3.6);
+    const iE = 1 - Math.pow(1 - intro, 3);
+    camera.position.addScaledVector(introOff, 1 - iE);
     camera.lookAt(camTgt);
 
     composer.render();
