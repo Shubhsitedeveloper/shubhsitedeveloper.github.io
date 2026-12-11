@@ -37,7 +37,7 @@ if (!reduce && window.Lenis) {
 }
 $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
   const id = a.getAttribute('href');
-  if (id.length < 2 || a.hasAttribute('data-wa') && !a.hasAttribute('data-plan-send')) return;
+  if (!id.startsWith('#') || id.length < 2) return;
   const el = $(id); if (!el) return;
   e.preventDefault();
   if (lenis) lenis.scrollTo(el, { offset: id === '#top' ? 0 : -60, duration: 1.6 });
@@ -270,3 +270,25 @@ if (finePointer && !reduce) {
 // test hook: ?p=0.5 jumps the story to that point (for screenshots)
 const pq = /[?&]p=([\d.]+)/.exec(location.search);
 if (pq) sceneReady.then(() => { const y = story.offsetTop + (story.offsetHeight - innerHeight) * Number(pq[1]); window.scrollTo(0, y); ScrollTrigger.update(); });
+
+// ---------------------------------------------------------------- bouncers
+{
+  const range = $('[data-bnc-range]'), outG = $('[data-bnc-guests]'), outN = $('[data-bnc-num]'), send = $('[data-bnc-send]');
+  let shownB = 4;
+  const calc = () => {
+    const guests = Number(range.value);
+    const type = $('[data-bnc-type] input:checked').value;
+    // rule of thumb: 2 on the door, then about 1 per 100 guests on the floor (more for club nights and pandals)
+    const per = /club|Ganpati/.test(type) ? 75 : 100;
+    const n = Math.max(2, 2 + Math.ceil(Math.max(0, guests - 100) / per));
+    outG.textContent = guests.toLocaleString('en-IN');
+    gsap.to({ v: shownB }, { v: n, duration: reduce ? 0 : 0.5, ease: 'power2.out', onUpdate() { outN.textContent = Math.round(this.targets()[0].v); } });
+    shownB = n;
+    send.href = waLink(`Namaste ${BRAND.short} Security, we need bouncers.\nEvent: ${type}\nGuests: about ${guests}\nSuggested on your website: ${n} bouncers\nDate: ___\nVenue / area in Mumbai: ___`);
+    send.target = '_blank'; send.rel = 'noopener';
+  };
+  range.addEventListener('input', calc);
+  $$('[data-bnc-type] input').forEach((i) => i.addEventListener('change', calc));
+  calc();
+  if (!reduce) gsap.from('.bnc-title .bt-line > span', { yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: 0.12, scrollTrigger: { trigger: '.bnc-title', start: 'top 85%', once: true } });
+}

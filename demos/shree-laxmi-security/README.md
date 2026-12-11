@@ -12,7 +12,8 @@ Facts given by the client (via user, 11 Dec 2026): name "Shree Laxmi Security & 
 Placeholders / to confirm with the client:
 - Exact business name spelling (Facility vs Faculty) and logo (shield mark is a demo mark).
 - Services list: lady guards, supervisors, housekeeping, event security, short-notice cover.
-- Areas list (Dombivli, Ulhasnagar, Ambernath, Titwala, Bhiwandi, Thane) and radar positions (approximate).
+- Areas: user said (11 Dec) they work ONLY in Mumbai. Area list (Kalyan, Dombivli, Thane, Mulund, Navi Mumbai, Ghatkopar, Andheri, Borivali, Dadar, South Mumbai) is a sample; radar positions approximate.
+- Bouncers: user confirmed (11 Dec) they provide bouncers. Bouncer suggestion rule (2 on the door + 1 per 100 guests, 1 per 75 for club nights and pandals) is a rule of thumb, not the client's.
 - Process promises: site visit, written rate, checkpoint rounds, supervisor visits, relief guard. Duty kit items.
 - Planner rule of thumb: 1 relief guard per 6 shift duties (weekly offs). No prices are shown anywhere.
 - Society name "SAI KRUPA CHS" on the 3D building is a generic sample, not a client.
